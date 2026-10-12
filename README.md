@@ -1,0 +1,1 @@
+# akilli-rota-ve-seyahat-planlama-asistani
