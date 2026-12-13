@@ -264,30 +264,32 @@ class TransportCalculator:
             road_km = max(35, int(round(air_km * ROAD_TORTUOSITY_FACTOR)))
             routes: list[TransportRoute] = []
 
-            # Kişisel araç (yakıt + otoyol)
+            # Kişisel araç (2026 yakıt ~4.0 TL/km + otoyol tahmini)
+            toll = 350 if road_km > 350 else (150 if road_km > 200 else 0)
             car_price = max(
-                250.0,
-                float(round((road_km * 3.4 + (150 if road_km > 250 else 0)) / 50) * 50),
+                300.0,
+                float(round((road_km * 4.0 + toll) / 50) * 50),
             )
             routes.append(
                 TransportRoute(
                     departure_city=dep_prov.name,
                     mode=TransportMode.ARAC,
                     one_way_price_try=car_price,
-                    duration_hours=round(max(0.6, road_km / 82.0), 1),
+                    duration_hours=round(max(0.6, road_km / 84.0), 1),
                     distance_km=road_km,
                     provider="Kişisel Araç (Yakıt + Geçiş Tahmini)",
                 )
             )
 
-            # Şehirlerarası otobüs (81 ilin tamamı arasında mevcut)
-            bus_price = max(250.0, float(round((180 + road_km * 1.15) / 50) * 50))
+            # Şehirlerarası otobüs (2026 Obilet tarife kalibrasyonu: 450 TL taban + 1.05 TL/km)
+            bus_price = max(450.0, float(round((450 + road_km * 1.05) / 25) * 25))
+            bus_extra = 0.5 if road_km > 350 else 0.1
             routes.append(
                 TransportRoute(
                     departure_city=dep_prov.name,
                     mode=TransportMode.OTOBUS,
                     one_way_price_try=bus_price,
-                    duration_hours=round(road_km / 68.0 + 0.5, 1),
+                    duration_hours=round(road_km / 74.0 + bus_extra, 1),
                     distance_km=road_km,
                     provider="Şehirlerarası Otobüs",
                 )
@@ -295,7 +297,7 @@ class TransportCalculator:
 
             # İç hat uçuş (her iki ilde de havalimanı varsa ve mesafe uygunsa)
             if dep_prov.has_airport and dest_prov.has_airport and air_km >= 240:
-                flight_price = float(round((1250 + air_km * 1.05) / 50) * 50)
+                flight_price = float(round((1650 + air_km * 1.15) / 50) * 50)
                 routes.append(
                     TransportRoute(
                         departure_city=dep_prov.name,
@@ -307,20 +309,20 @@ class TransportCalculator:
                     )
                 )
 
-            # Demiryolu (YHT, Doğu Ekspresi veya Ana Hat)
+            # Demiryolu (2026 TCDD YHT, Klasik Doğu Ekspresi veya Ana Hat tarifesi)
             if dep_prov.has_train and dest_prov.has_train and road_km >= 90:
                 if dep_prov.id in YHT_CORRIDOR_IDS and dest_prov.id in YHT_CORRIDOR_IDS:
                     train_provider = "TCDD Yüksek Hızlı Tren (YHT)"
                     train_duration = round(road_km / 145.0 + 0.3, 1)
-                    train_price = max(250.0, float(round((150 + road_km * 1.25) / 50) * 50))
+                    train_price = max(350.0, float(round((300 + road_km * 1.55) / 10) * 10))
                 elif dep_prov.id in DOGU_EKSPRESI_IDS and dest_prov.id in DOGU_EKSPRESI_IDS:
-                    train_provider = "TCDD Doğu Ekspresi"
+                    train_provider = "TCDD Doğu Ekspresi (Pulman)"
                     train_duration = round(road_km / 52.0, 1)
-                    train_price = max(350.0, float(round((200 + road_km * 0.65) / 50) * 50))
+                    train_price = max(450.0, float(round((350 + road_km * 0.65) / 25) * 25))
                 else:
                     train_provider = "TCDD Ana Hat Treni"
                     train_duration = round(road_km / 58.0, 1)
-                    train_price = max(200.0, float(round((120 + road_km * 0.70) / 50) * 50))
+                    train_price = max(300.0, float(round((220 + road_km * 0.72) / 25) * 25))
 
                 routes.append(
                     TransportRoute(

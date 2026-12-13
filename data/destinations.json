@@ -24,15 +24,15 @@
       },
       "daily_local_transport_try": 160,
       "transport_routes": [
-        {"departure_city": "İstanbul", "mode": "ucak", "one_way_price_try": 1850, "duration_hours": 1.25, "distance_km": 695, "provider": "THY / Pegasus / AJet"},
-        {"departure_city": "İstanbul", "mode": "otobus", "one_way_price_try": 1050, "duration_hours": 10.5, "distance_km": 695, "provider": "Pamukkale / Kamil Koç"},
-        {"departure_city": "İstanbul", "mode": "arac", "one_way_price_try": 2400, "duration_hours": 8.0, "distance_km": 695, "provider": "Kişisel Araç (Yakıt + Geçiş)"},
-        {"departure_city": "Ankara", "mode": "ucak", "one_way_price_try": 1650, "duration_hours": 1.0, "distance_km": 480, "provider": "AJet / SunExpress"},
-        {"departure_city": "Ankara", "mode": "otobus", "one_way_price_try": 750, "duration_hours": 7.0, "distance_km": 480, "provider": "Kamil Koç / Metro"},
-        {"departure_city": "Ankara", "mode": "arac", "one_way_price_try": 1650, "duration_hours": 5.5, "distance_km": 480, "provider": "Kişisel Araç (Yakıt)"},
-        {"departure_city": "İzmir", "mode": "ucak", "one_way_price_try": 1550, "duration_hours": 1.0, "distance_km": 450, "provider": "SunExpress / Pegasus"},
-        {"departure_city": "İzmir", "mode": "otobus", "one_way_price_try": 700, "duration_hours": 6.5, "distance_km": 450, "provider": "Pamukkale Turizm"},
-        {"departure_city": "İzmir", "mode": "arac", "one_way_price_try": 1500, "duration_hours": 5.5, "distance_km": 450, "provider": "Kişisel Araç (Yakıt)"}
+        {"departure_city": "İstanbul", "mode": "ucak", "one_way_price_try": 2250, "duration_hours": 1.25, "distance_km": 695, "provider": "THY / Pegasus / AJet"},
+        {"departure_city": "İstanbul", "mode": "otobus", "one_way_price_try": 1200, "duration_hours": 10.5, "distance_km": 695, "provider": "Pamukkale / Kamil Koç"},
+        {"departure_city": "İstanbul", "mode": "arac", "one_way_price_try": 3100, "duration_hours": 8.0, "distance_km": 695, "provider": "Kişisel Araç (Yakıt + Geçiş)"},
+        {"departure_city": "Ankara", "mode": "ucak", "one_way_price_try": 2050, "duration_hours": 1.0, "distance_km": 480, "provider": "AJet / SunExpress"},
+        {"departure_city": "Ankara", "mode": "otobus", "one_way_price_try": 900, "duration_hours": 7.5, "distance_km": 480, "provider": "Kamil Koç / Metro"},
+        {"departure_city": "Ankara", "mode": "arac", "one_way_price_try": 2150, "duration_hours": 5.5, "distance_km": 480, "provider": "Kişisel Araç (Yakıt)"},
+        {"departure_city": "İzmir", "mode": "ucak", "one_way_price_try": 1950, "duration_hours": 1.0, "distance_km": 450, "provider": "SunExpress / Pegasus"},
+        {"departure_city": "İzmir", "mode": "otobus", "one_way_price_try": 850, "duration_hours": 6.5, "distance_km": 450, "provider": "Pamukkale Turizm"},
+        {"departure_city": "İzmir", "mode": "arac", "one_way_price_try": 1950, "duration_hours": 5.5, "distance_km": 450, "provider": "Kişisel Araç (Yakıt)"}
       ],
       "hotels": [
         {"name": "Kaleiçi Butik Pansiyon", "tier": "ekonomik", "nightly_price_try": 1600, "rating": 4.2, "district": "Kaleiçi", "breakfast_included": true, "amenities": ["Wi-Fi", "Klima", "Kahvaltı"]},
@@ -67,8 +67,8 @@
         {"departure_city": "İstanbul", "mode": "ucak", "one_way_price_try": 1950, "duration_hours": 1.25, "distance_km": 730, "provider": "THY / Pegasus (NAV/ASR)"},
         {"departure_city": "İstanbul", "mode": "otobus", "one_way_price_try": 1100, "duration_hours": 10.5, "distance_km": 730, "provider": "Nevşehir Seyahat / Süha"},
         {"departure_city": "İstanbul", "mode": "arac", "one_way_price_try": 2500, "duration_hours": 8.0, "distance_km": 730, "provider": "Kişisel Araç (Yakıt + Otoyol)"},
-        {"departure_city": "Ankara", "mode": "otobus", "one_way_price_try": 550, "duration_hours": 4.0, "distance_km": 285, "provider": "Metro / Kamil Koç"},
-        {"departure_city": "Ankara", "mode": "arac", "one_way_price_try": 1050, "duration_hours": 3.25, "distance_km": 285, "provider": "Kişisel Araç (Yakıt + Otoyol)"},
+        {"departure_city": "Ankara", "mode": "otobus", "one_way_price_try": 725, "duration_hours": 4.0, "distance_km": 285, "provider": "Metro / Kamil Koç"},
+        {"departure_city": "Ankara", "mode": "arac", "one_way_price_try": 1300, "duration_hours": 3.25, "distance_km": 285, "provider": "Kişisel Araç (Yakıt + Otoyol)"},
         {"departure_city": "İzmir", "mode": "ucak", "one_way_price_try": 2100, "duration_hours": 1.4, "distance_km": 760, "provider": "SunExpress (Kayseri)"},
         {"departure_city": "İzmir", "mode": "otobus", "one_way_price_try": 1150, "duration_hours": 11.5, "distance_km": 760, "provider": "Süha Turizm"},
         {"departure_city": "İzmir", "mode": "arac", "one_way_price_try": 2600, "duration_hours": 9.0, "distance_km": 760, "provider": "Kişisel Araç (Yakıt)"}
@@ -103,13 +103,13 @@
       },
       "daily_local_transport_try": 150,
       "transport_routes": [
-        {"departure_city": "İstanbul", "mode": "ucak", "one_way_price_try": 1650, "duration_hours": 1.1, "distance_km": 480, "provider": "THY / Pegasus / AJet"},
-        {"departure_city": "İstanbul", "mode": "otobus", "one_way_price_try": 850, "duration_hours": 6.5, "distance_km": 480, "provider": "Pamukkale / Kamil Koç"},
-        {"departure_city": "İstanbul", "mode": "arac", "one_way_price_try": 2100, "duration_hours": 5.0, "distance_km": 480, "provider": "Kişisel Araç (Yakıt + Otoyol)"},
-        {"departure_city": "Ankara", "mode": "ucak", "one_way_price_try": 1700, "duration_hours": 1.15, "distance_km": 585, "provider": "AJet / Pegasus"},
-        {"departure_city": "Ankara", "mode": "otobus", "one_way_price_try": 800, "duration_hours": 8.0, "distance_km": 585, "provider": "Pamukkale / Nilüfer"},
-        {"departure_city": "Ankara", "mode": "tren", "one_way_price_try": 520, "duration_hours": 13.5, "distance_km": 620, "provider": "TCDD İzmir Mavi Treni"},
-        {"departure_city": "Ankara", "mode": "arac", "one_way_price_try": 1950, "duration_hours": 6.5, "distance_km": 585, "provider": "Kişisel Araç (Yakıt)"}
+        {"departure_city": "İstanbul", "mode": "ucak", "one_way_price_try": 2050, "duration_hours": 1.1, "distance_km": 480, "provider": "THY / Pegasus / AJet"},
+        {"departure_city": "İstanbul", "mode": "otobus", "one_way_price_try": 950, "duration_hours": 6.5, "distance_km": 480, "provider": "Pamukkale / Kamil Koç"},
+        {"departure_city": "İstanbul", "mode": "arac", "one_way_price_try": 2450, "duration_hours": 5.0, "distance_km": 480, "provider": "Kişisel Araç (Yakıt + Otoyol)"},
+        {"departure_city": "Ankara", "mode": "ucak", "one_way_price_try": 2100, "duration_hours": 1.15, "distance_km": 585, "provider": "AJet / Pegasus"},
+        {"departure_city": "Ankara", "mode": "otobus", "one_way_price_try": 1000, "duration_hours": 8.0, "distance_km": 585, "provider": "Pamukkale / Nilüfer"},
+        {"departure_city": "Ankara", "mode": "tren", "one_way_price_try": 680, "duration_hours": 13.5, "distance_km": 620, "provider": "TCDD İzmir Mavi Treni"},
+        {"departure_city": "Ankara", "mode": "arac", "one_way_price_try": 2500, "duration_hours": 6.5, "distance_km": 585, "provider": "Kişisel Araç (Yakıt)"}
       ],
       "hotels": [
         {"name": "Alsancak City Pansiyon", "tier": "ekonomik", "nightly_price_try": 1500, "rating": 4.2, "district": "Alsancak", "breakfast_included": true, "amenities": ["Wi-Fi", "Merkezi Konum"]},
@@ -141,12 +141,12 @@
       },
       "daily_local_transport_try": 180,
       "transport_routes": [
-        {"departure_city": "İstanbul", "mode": "ucak", "one_way_price_try": 1900, "duration_hours": 1.65, "distance_km": 1065, "provider": "THY / Pegasus / AJet"},
-        {"departure_city": "İstanbul", "mode": "otobus", "one_way_price_try": 1350, "duration_hours": 15.0, "distance_km": 1065, "provider": "Ali Osman Ulusoy / Lüks Karadeniz"},
-        {"departure_city": "İstanbul", "mode": "arac", "one_way_price_try": 3500, "duration_hours": 12.5, "distance_km": 1065, "provider": "Kişisel Araç (Yakıt + Otoyol)"},
-        {"departure_city": "Ankara", "mode": "ucak", "one_way_price_try": 1750, "duration_hours": 1.2, "distance_km": 735, "provider": "AJet / THY"},
-        {"departure_city": "Ankara", "mode": "otobus", "one_way_price_try": 1050, "duration_hours": 10.5, "distance_km": 735, "provider": "Ali Osman Ulusoy / Kamil Koç"},
-        {"departure_city": "İzmir", "mode": "ucak", "one_way_price_try": 2150, "duration_hours": 1.85, "distance_km": 1310, "provider": "SunExpress / Pegasus"}
+        {"departure_city": "İstanbul", "mode": "ucak", "one_way_price_try": 2400, "duration_hours": 1.65, "distance_km": 1065, "provider": "THY / Pegasus / AJet"},
+        {"departure_city": "İstanbul", "mode": "otobus", "one_way_price_try": 1550, "duration_hours": 15.0, "distance_km": 1065, "provider": "Ali Osman Ulusoy / Lüks Karadeniz"},
+        {"departure_city": "İstanbul", "mode": "arac", "one_way_price_try": 4600, "duration_hours": 12.5, "distance_km": 1065, "provider": "Kişisel Araç (Yakıt + Otoyol)"},
+        {"departure_city": "Ankara", "mode": "ucak", "one_way_price_try": 2200, "duration_hours": 1.2, "distance_km": 735, "provider": "AJet / THY"},
+        {"departure_city": "Ankara", "mode": "otobus", "one_way_price_try": 1250, "duration_hours": 10.5, "distance_km": 735, "provider": "Ali Osman Ulusoy / Kamil Koç"},
+        {"departure_city": "İzmir", "mode": "ucak", "one_way_price_try": 2650, "duration_hours": 1.85, "distance_km": 1310, "provider": "SunExpress / Pegasus"}
       ],
       "hotels": [
         {"name": "Meydan Park Pansiyon", "tier": "ekonomik", "nightly_price_try": 1400, "rating": 4.1, "district": "Ortahisar", "breakfast_included": true, "amenities": ["Wi-Fi", "Karadeniz Kahvaltısı"]},
