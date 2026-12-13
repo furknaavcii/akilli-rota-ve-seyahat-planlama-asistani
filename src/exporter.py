@@ -6,6 +6,7 @@ import html
 from pathlib import Path
 from urllib.parse import quote_plus
 
+from src.data_loader import normalize_text
 from src.models import TripPlan
 
 MODE_LABELS: dict[str, str] = {
@@ -400,8 +401,11 @@ class TripExporter:
         dual_total_str = self._format_dual_currency(b.total_try, plan)
         flights_url = f"https://www.google.com/travel/flights?q={quote_plus(f'Flights from {t.departure_city} to {plan.city.name}')}&curr=TRY&hl=tr"
         hotels_url = f"https://www.google.com/travel/hotels?q={quote_plus(f'{plan.city.name} otelleri')}&curr=TRY&hl=tr"
+        dep_slug = normalize_text(t.departure_city.split("(")[0]).replace(" ", "-")
+        dest_slug = normalize_text(plan.city.name.split("(")[0]).replace(" ", "-")
+        obilet_url = f"https://www.obilet.com/otobus-bileti/{dep_slug}-{dest_slug}"
         obilet_btn = (
-            f"<a class='btn secondary' style='background:#b91c1c' href='https://www.obilet.com/otobus-bileti' target='_blank' rel='noopener'>Obilet'te Otobüs Saatlerini Gör</a>"
+            f"<a class='btn secondary' style='background:#b91c1c' href='{esc(obilet_url)}' target='_blank' rel='noopener'>Obilet'te {esc(t.departure_city)} → {esc(plan.city.name.split(' (')[0])} Otobüsleri</a>"
             if plan.city.is_domestic
             else ""
         )

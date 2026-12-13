@@ -38,6 +38,28 @@ YHT_CORRIDOR_IDS = {
 
 DOGU_EKSPRESI_IDS = {"ankara", "kirikkale", "kayseri", "sivas", "erzincan", "erzurum", "kars"}
 MAJOR_INTL_HUBS = {"istanbul", "ankara", "izmir", "antalya"}
+EXPRESS_BUS_HUBS = {
+    "istanbul",
+    "ankara",
+    "izmir",
+    "antalya",
+    "bursa",
+    "adana",
+    "konya",
+    "kayseri",
+    "eskisehir",
+    "gaziantep",
+    "mersin",
+    "samsun",
+    "trabzon",
+    "kocaeli",
+    "sakarya",
+    "denizli",
+    "erzurum",
+    "diyarbakir",
+    "malatya",
+    "sivas",
+}
 SUNEXPRESS_HUBS = {"izmir", "antalya", "mugla", "fethiye", "trabzon", "gaziantep", "kayseri", "adana"}
 
 # Türkiye havalimanları ve yurt dışı destinasyonlar için IATA kodları
@@ -261,7 +283,13 @@ class TransportCalculator:
         """Haversine mesafesi, havalimanı ve demiryolu verisine göre ulaşım seçenekleri üretir."""
         if city.is_domestic and dest_prov is not None:
             air_km = haversine_km(dep_prov.lat, dep_prov.lon, dest_prov.lat, dest_prov.lon)
-            road_km = max(35, int(round(air_km * ROAD_TORTUOSITY_FACTOR)))
+            same_region = dep_prov.region == dest_prov.region
+            both_express = dep_prov.id in EXPRESS_BUS_HUBS and dest_prov.id in EXPRESS_BUS_HUBS
+            is_cross_regional_secondary = (not same_region) and (not both_express) and air_km >= 280
+
+            # Dağlık/bölgeler arası ara güzergahlarda (örn. Kayseri -> Bartın) karayolu daha dolambaçlıdır.
+            tortuosity = 1.38 if is_cross_regional_secondary else ROAD_TORTUOSITY_FACTOR
+            road_km = max(35, int(round(air_km * tortuosity)))
             routes: list[TransportRoute] = []
 
             # Kişisel araç (2026 yakıt ~4.0 TL/km + otoyol tahmini)
@@ -275,21 +303,26 @@ class TransportCalculator:
                     departure_city=dep_prov.name,
                     mode=TransportMode.ARAC,
                     one_way_price_try=car_price,
-                    duration_hours=round(max(0.6, road_km / 84.0), 1),
+                    duration_hours=round(max(0.6, road_km / 82.0), 1),
                     distance_km=road_km,
                     provider="Kişisel Araç (Yakıt + Geçiş Tahmini)",
                 )
             )
 
-            # Şehirlerarası otobüs (2026 Obilet tarife kalibrasyonu: 450 TL taban + 1.05 TL/km)
-            bus_price = max(450.0, float(round((450 + road_km * 1.05) / 25) * 25))
-            bus_extra = 0.5 if road_km > 350 else 0.1
+            # Şehirlerarası otobüs (2026 Obilet tarife kalibrasyonu; ara bölgelerde aktarmalı güzergah payı)
+            if is_cross_regional_secondary:
+                bus_price = max(900.0, float(round((500 + road_km * 1.60 + 450) / 25) * 25))
+                bus_duration = round(road_km / 62.0 + 0.8, 1)
+            else:
+                bus_price = max(450.0, float(round((450 + road_km * 1.05) / 25) * 25))
+                bus_extra = 0.5 if road_km > 350 else 0.1
+                bus_duration = round(road_km / 74.0 + bus_extra, 1)
             routes.append(
                 TransportRoute(
                     departure_city=dep_prov.name,
                     mode=TransportMode.OTOBUS,
                     one_way_price_try=bus_price,
-                    duration_hours=round(road_km / 74.0 + bus_extra, 1),
+                    duration_hours=bus_duration,
                     distance_km=road_km,
                     provider="Şehirlerarası Otobüs",
                 )
@@ -343,11 +376,11 @@ class TransportCalculator:
 
         if dep_prov.has_airport:
             is_hub = dep_prov.id in MAJOR_INTL_HUBS
-            flight_price = float(round((3000 + air_km * 1.95 + (0 if is_hub else 900)) / 100) * 100)
+            flight_price = float(round((1400 + air_km * 1.25 + (0 if is_hub else 600)) / 100) * 100)
             duration = round(air_km / 740.0 + (0.6 if is_hub else 2.2), 1)
             provider = "THY / Pegasus / AJet" if is_hub else "THY / Pegasus / AJet (Aktarmalı)"
         else:
-            flight_price = float(round((3600 + air_km * 1.95) / 100) * 100)
+            flight_price = float(round((2200 + air_km * 1.25) / 100) * 100)
             duration = round(air_km / 740.0 + 3.0, 1)
             provider = "En Yakın Havalimanı Transfer + Uçak"
 
