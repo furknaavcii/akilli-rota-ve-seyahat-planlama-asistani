@@ -4,6 +4,7 @@
     "TRY": 1.0,
     "EUR": 38.5,
     "USD": 35.8,
+    "CZK": 1.54,
     "RSD": 0.33
   },
   "cities": [
@@ -330,6 +331,113 @@
         {"name": "Knez Mihailova Caddesi", "category": "alisveris", "entry_fee_try": 0, "duration_hours": 2.0, "rating": 4.7, "district": "Stari Grad", "lat": 44.8178, "lon": 20.4569, "description": "Tarihi binalar, sokak sanatçıları ve kafelerle dolu ana yaya caddesi."},
         {"name": "Zemun ve Gardoš Kulesi", "category": "doga", "entry_fee_try": 100, "duration_hours": 2.5, "rating": 4.7, "district": "Zemun", "lat": 44.8482, "lon": 20.4097, "description": "Tuna kıyısında Orta Avrupa atmosferi taşıyan sakin tarihi semt."},
         {"name": "Skadarlija Bohem Sokağı Akşamı", "category": "gastronomi", "entry_fee_try": 0, "duration_hours": 2.0, "rating": 4.8, "district": "Skadarlija", "lat": 44.8179, "lon": 20.4644, "description": "Arnavut kaldırımlı tarihi sokakta Balkan mutfağı ve ćevapi tadımı."}
+      ]
+    },
+    {
+      "id": "fethiye",
+      "name": "Fethiye (Muğla)",
+      "country": "Türkiye",
+      "is_domestic": true,
+      "currency": "TRY",
+      "visa_required": false,
+      "description": "Ölüdeniz lagünü, Saklıkent Kanyonu, Babadağ yamaç paraşütü ve Likya kalıntılarıyla eşsiz tatil beldesi.",
+      "best_seasons": ["ilkbahar", "yaz", "sonbahar"],
+      "daily_food_cost_try": {
+        "ekonomik": 580,
+        "orta": 1150,
+        "luks": 2500
+      },
+      "daily_local_transport_try": 180,
+      "transport_routes": [
+        {"departure_city": "İstanbul", "mode": "ucak", "one_way_price_try": 2050, "duration_hours": 1.25, "distance_km": 780, "provider": "THY / Pegasus (Dalaman)"},
+        {"departure_city": "İstanbul", "mode": "otobus", "one_way_price_try": 1200, "duration_hours": 11.5, "distance_km": 780, "provider": "Pamukkale / Kamil Koç"},
+        {"departure_city": "İstanbul", "mode": "arac", "one_way_price_try": 2650, "duration_hours": 9.0, "distance_km": 780, "provider": "Kişisel Araç (Yakıt + Otoyol)"},
+        {"departure_city": "Ankara", "mode": "ucak", "one_way_price_try": 1850, "duration_hours": 1.1, "distance_km": 620, "provider": "AJet / Pegasus (Dalaman)"},
+        {"departure_city": "Ankara", "mode": "otobus", "one_way_price_try": 950, "duration_hours": 9.0, "distance_km": 620, "provider": "Kamil Koç / Pamukkale"},
+        {"departure_city": "Ankara", "mode": "arac", "one_way_price_try": 2100, "duration_hours": 7.5, "distance_km": 620, "provider": "Kişisel Araç (Yakıt)"},
+        {"departure_city": "İzmir", "mode": "otobus", "one_way_price_try": 600, "duration_hours": 5.0, "distance_km": 335, "provider": "Pamukkale / Fethiye Seyahat"},
+        {"departure_city": "İzmir", "mode": "arac", "one_way_price_try": 1200, "duration_hours": 4.25, "distance_km": 335, "provider": "Kişisel Araç (Yakıt)"}
+      ],
+      "hotels": [
+        {"name": "Çalış Sahil Butik Pansiyon", "tier": "ekonomik", "nightly_price_try": 1750, "rating": 4.3, "district": "Çalış", "breakfast_included": true, "amenities": ["Wi-Fi", "Kahvaltı", "Plaja Yakın"]},
+        {"name": "Ölüdeniz Lagoon Boutique Hotel", "tier": "orta", "nightly_price_try": 4100, "rating": 4.7, "district": "Ölüdeniz", "breakfast_included": true, "amenities": ["Havuz", "Kahvaltı", "Bahçe", "Wi-Fi"]},
+        {"name": "Faralya Cliff Luxury Suites", "tier": "luks", "nightly_price_try": 9800, "rating": 4.9, "district": "Faralya", "breakfast_included": true, "amenities": ["Sonsuzluk Havuzu", "Deniz Manzarası", "Spa", "Özel Teras"]}
+      ],
+      "attractions": [
+        {"name": "Ölüdeniz ve Belcekız Plajı", "category": "deniz", "entry_fee_try": 150, "duration_hours": 3.5, "rating": 4.9, "district": "Ölüdeniz", "lat": 36.5494, "lon": 29.1156, "description": "Dünyaca ünlü durgun turkuaz lagün ve Babadağ manzaralı sahil."},
+        {"name": "Saklıkent Kanyonu", "category": "doga", "entry_fee_try": 120, "duration_hours": 3.0, "rating": 4.8, "district": "Seydikemer", "lat": 36.4754, "lon": 29.4036, "description": "Buz gibi akan kanyon sularında yürüyüş ve doğa keşfi."},
+        {"name": "Kayaköy Tarihi Hayalet Köy", "category": "tarih", "entry_fee_try": 180, "duration_hours": 2.0, "rating": 4.7, "district": "Kayaköy", "lat": 36.5747, "lon": 29.0884, "description": "Yamaçlara kurulmuş yüzlerce taş ev ve tarihi kiliselerle açık hava müzesi."},
+        {"name": "Amintas Kaya Mezarları", "category": "tarih", "entry_fee_try": 150, "duration_hours": 1.5, "rating": 4.7, "district": "Merkez", "lat": 36.6184, "lon": 29.1173, "description": "Likya döneminden kalma kayaya oyulmuş anıtsal mezarlar ve körfez manzarası."},
+        {"name": "Kelebekler Vadisi Tekne Turu", "category": "deniz", "entry_fee_try": 750, "duration_hours": 4.0, "rating": 4.8, "district": "Faralya", "lat": 36.4969, "lon": 29.1277, "description": "Sarp kayalıklarla çevrili el değmemiş koy ve şelale yürüyüşü."},
+        {"name": "Fethiye Balık Pazarı Akşamı", "category": "gastronomi", "entry_fee_try": 0, "duration_hours": 2.0, "rating": 4.8, "district": "Paspatur", "lat": 36.6223, "lon": 29.1128, "description": "Tezgahtan seçilen taze deniz ürünlerinin çevredeki restoranlarda pişirildiği meşhur pazar."}
+      ]
+    },
+    {
+      "id": "prag",
+      "name": "Prag",
+      "country": "Çekya",
+      "is_domestic": false,
+      "currency": "CZK",
+      "visa_required": true,
+      "description": "Orta Çağ köprüleri, Astronomik Saat, masalsı kalesi ve uygun fiyatlı Avrupa atmosferiyle altın şehir.",
+      "best_seasons": ["ilkbahar", "sonbahar", "kis"],
+      "daily_food_cost_try": {
+        "ekonomik": 1150,
+        "orta": 2200,
+        "luks": 4500
+      },
+      "daily_local_transport_try": 210,
+      "transport_routes": [
+        {"departure_city": "İstanbul", "mode": "ucak", "one_way_price_try": 5200, "duration_hours": 2.75, "distance_km": 1510, "provider": "THY / Pegasus"},
+        {"departure_city": "Ankara", "mode": "ucak", "one_way_price_try": 6300, "duration_hours": 3.4, "distance_km": 1850, "provider": "AJet / Pegasus"},
+        {"departure_city": "İzmir", "mode": "ucak", "one_way_price_try": 5900, "duration_hours": 3.0, "distance_km": 1560, "provider": "SunExpress / Pegasus"}
+      ],
+      "hotels": [
+        {"name": "Old Town Courtyard Rooms", "tier": "ekonomik", "nightly_price_try": 3200, "rating": 4.3, "district": "Staré Město", "breakfast_included": false, "amenities": ["Wi-Fi", "Tarihi Merkez"]},
+        {"name": "Malá Strana Charles Boutique", "tier": "orta", "nightly_price_try": 6100, "rating": 4.7, "district": "Malá Strana", "breakfast_included": true, "amenities": ["Kahvaltı", "Wi-Fi", "Kale Manzarası"]},
+        {"name": "Vltava Royal Heritage Palace", "tier": "luks", "nightly_price_try": 13500, "rating": 4.9, "district": "Prag 1", "breakfast_included": true, "amenities": ["Spa", "Nehir Manzarası", "Fine Dining", "Kahvaltı"]}
+      ],
+      "attractions": [
+        {"name": "Prag Kalesi ve Aziz Vitus Katedrali", "category": "tarih", "entry_fee_try": 700, "duration_hours": 3.5, "rating": 4.9, "district": "Hradčany", "lat": 50.0911, "lon": 14.4016, "description": "Dünyanın en büyük antik kale kompleksi ve gotik katedral."},
+        {"name": "Karl Köprüsü (Charles Bridge)", "category": "tarih", "entry_fee_try": 0, "duration_hours": 1.5, "rating": 4.9, "district": "Staré Město", "lat": 50.0865, "lon": 14.4114, "description": "Vltava Nehri üzerinde barok heykellerle süslü 14. yüzyıl taş köprüsü."},
+        {"name": "Eski Şehir Meydanı ve Astronomik Saat", "category": "kultur", "entry_fee_try": 450, "duration_hours": 2.0, "rating": 4.8, "district": "Staré Město", "lat": 50.0870, "lon": 14.4208, "description": "Her saat başı hareket eden tarihi saat kulesi ve renkli meydan."},
+        {"name": "Petřín Tepesi ve Gözlem Kulesi", "category": "doga", "entry_fee_try": 340, "duration_hours": 2.0, "rating": 4.7, "district": "Malá Strana", "lat": 50.0835, "lon": 14.3951, "description": "Fünikülerle çıkılan yeşil park ve tüm Prag'ı gören kule."},
+        {"name": "Dans Eden Ev ve Vltava Kıyısı", "category": "kultur", "entry_fee_try": 250, "duration_hours": 1.5, "rating": 4.6, "district": "Nové Město", "lat": 50.0755, "lon": 14.4141, "description": "Modern mimarinin simgesi yapı ve nehir kenarı yürüyüşü."},
+        {"name": "Trdelník ve Çek Mutfağı Tadım Turu", "category": "gastronomi", "entry_fee_try": 0, "duration_hours": 2.0, "rating": 4.7, "district": "Staré Město", "lat": 50.0858, "lon": 14.4185, "description": "Geleneksel tarçınlı hamur tatlısı ve yerel Çek lokantaları."}
+      ]
+    },
+    {
+      "id": "viyana",
+      "name": "Viyana",
+      "country": "Avusturya",
+      "is_domestic": false,
+      "currency": "EUR",
+      "visa_required": true,
+      "description": "İmparatorluk sarayları, klasik müzik kültürü, tarihi kahvehaneleri ve düzenli şehir yapısıyla zarif başkent.",
+      "best_seasons": ["ilkbahar", "sonbahar", "kis"],
+      "daily_food_cost_try": {
+        "ekonomik": 1550,
+        "orta": 2950,
+        "luks": 5900
+      },
+      "daily_local_transport_try": 340,
+      "transport_routes": [
+        {"departure_city": "İstanbul", "mode": "ucak", "one_way_price_try": 5400, "duration_hours": 2.4, "distance_km": 1270, "provider": "THY / Pegasus / Austrian"},
+        {"departure_city": "Ankara", "mode": "ucak", "one_way_price_try": 6200, "duration_hours": 2.9, "distance_km": 1600, "provider": "AJet / Pegasus"},
+        {"departure_city": "İzmir", "mode": "ucak", "one_way_price_try": 5700, "duration_hours": 2.45, "distance_km": 1310, "provider": "SunExpress / Pegasus"}
+      ],
+      "hotels": [
+        {"name": "Westbahnhof Urban Inn", "tier": "ekonomik", "nightly_price_try": 4100, "rating": 4.3, "district": "Neubau", "breakfast_included": false, "amenities": ["Wi-Fi", "Metroya Yakın"]},
+        {"name": "Ringstraße Classic Boutique", "tier": "orta", "nightly_price_try": 8400, "rating": 4.7, "district": "Innere Stadt", "breakfast_included": true, "amenities": ["Kahvaltı", "Wi-Fi", "Merkezi Konum"]},
+        {"name": "Hofburg Imperial Grand Hotel", "tier": "luks", "nightly_price_try": 17200, "rating": 4.9, "district": "Innere Stadt", "breakfast_included": true, "amenities": ["Spa", "Concierge", "Tarihi Bina", "Kahvaltı"]}
+      ],
+      "attractions": [
+        {"name": "Schönbrunn Sarayı ve Bahçeleri", "category": "tarih", "entry_fee_try": 1100, "duration_hours": 3.5, "rating": 4.9, "district": "Hietzing", "lat": 48.1845, "lon": 16.3122, "description": "Habsburg Hanedanı'nın barok yazlık sarayı ve Gloriette bahçe manzarası."},
+        {"name": "Belvedere Sarayı ve Klimt Galerisi", "category": "kultur", "entry_fee_try": 820, "duration_hours": 2.5, "rating": 4.8, "district": "Landstraße", "lat": 48.1915, "lon": 16.3809, "description": "Gustav Klimt'in 'Öpücük' tablosuna ev sahipliği yapan saray müzesi."},
+        {"name": "Aziz Stefan Katedrali ve Graben", "category": "tarih", "entry_fee_try": 260, "duration_hours": 2.0, "rating": 4.8, "district": "Innere Stadt", "lat": 48.2085, "lon": 16.3731, "description": "Viyana'nın kalbindeki gotik katedral ve tarihi yürüyüş caddesi."},
+        {"name": "Prater Parkı ve Dev Dönme Dolap", "category": "doga", "entry_fee_try": 540, "duration_hours": 2.0, "rating": 4.6, "district": "Leopoldstadt", "lat": 48.2167, "lon": 16.3959, "description": "Tarihi 1897 dönme dolabı ve geniş şehir içi yeşil alan."},
+        {"name": "Mariahilfer Straße Alışveriş Caddesi", "category": "alisveris", "entry_fee_try": 0, "duration_hours": 2.0, "rating": 4.6, "district": "Mariahilf", "lat": 48.1986, "lon": 16.3516, "description": "Viyana'nın en büyük yaya alışveriş bulvarı ve tasarım mağazaları."},
+        {"name": "Tarihi Viyana Kahvehanesi & Şinitzel", "category": "gastronomi", "entry_fee_try": 0, "duration_hours": 2.0, "rating": 4.8, "district": "Innere Stadt", "lat": 48.2104, "lon": 16.3654, "description": "Melange kahve, Sachertorte ve klasik Viyana mutfağı deneyimi."}
       ]
     }
   ]
