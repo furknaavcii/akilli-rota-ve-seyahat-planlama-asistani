@@ -71,6 +71,7 @@ class Hotel:
     breakfast_included: bool = False
     amenities: tuple[str, ...] = ()
     source: str = "yerel"
+    image_url: str = ""
 
 
 @dataclass(frozen=True)
@@ -86,6 +87,7 @@ class Attraction:
     lat: float
     lon: float
     description: str
+    image_url: str = ""
 
 
 @dataclass(frozen=True)
@@ -105,6 +107,9 @@ class City:
     transport_routes: tuple[TransportRoute, ...]
     hotels: tuple[Hotel, ...]
     attractions: tuple[Attraction, ...]
+    image_url: str = ""
+    local_dishes: tuple[str, ...] = ()
+    travel_tips: tuple[str, ...] = ()
 
     @property
     def center_coords(self) -> tuple[float, float]:
@@ -168,6 +173,8 @@ class DailyPlan:
     attractions: list[Attraction]
     estimated_hours: float
     estimated_activity_cost_try: float
+    meals_suggestion: str = ""
+    schedule_notes: str = ""
 
 
 @dataclass
@@ -199,6 +206,7 @@ class WeatherSummary:
     wind_kmh: float
     min_temp_c: float
     max_temp_c: float
+    clothing_advice: str = ""
 
 
 @dataclass(frozen=True)
@@ -224,3 +232,5 @@ class TripPlan:
     budget: BudgetBreakdown
     exchange_rates_try: dict[str, float] = field(default_factory=dict)
     weather: Optional[WeatherSummary] = None
+    all_transport_options: list[TransportEstimate] = field(default_factory=list)
+    alternative_hotels: list[Hotel] = field(default_factory=list)

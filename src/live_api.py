@@ -12,11 +12,12 @@ from __future__ import annotations
 
 import json
 import os
+from dataclasses import replace
 from datetime import date, timedelta
 from pathlib import Path
 from typing import Callable, Optional
 from urllib.error import URLError
-from urllib.parse import quote_plus, urlencode
+from urllib.parse import quote, quote_plus, urlencode
 from urllib.request import Request, urlopen
 
 from src.models import (
@@ -38,7 +39,17 @@ OPEN_METEO_API_URL = (
     "&daily=temperature_2m_max,temperature_2m_min"
     "&timezone=auto&forecast_days=3"
 )
-OVERPASS_API_URL = "https://overpass-api.de/api/interpreter"
+OVERPASS_API_URLS = (
+    "https://overpass-api.de/api/interpreter",
+    "https://overpass.kumi.systems/api/interpreter",
+)
+OVERPASS_API_URL = OVERPASS_API_URLS[0]
+WIKIPEDIA_SUMMARY_URL = "https://tr.wikipedia.org/api/rest_v1/page/summary/{title}"
+WIKIPEDIA_SEARCH_URL = (
+    "https://tr.wikipedia.org/w/api.php"
+    "?action=query&format=json&prop=pageimages&piprop=thumbnail&pithumbsize=640"
+    "&generator=search&gsrlimit=1&gsrsearch={query}"
+)
 SERPAPI_SEARCH_URL = "https://serpapi.com/search.json"
 
 DEFAULT_ENV_PATH = Path(__file__).resolve().parent.parent / ".env"
@@ -143,6 +154,75 @@ class LiveTravelDataClient:
         return WMO_WEATHER_TR.get(code, "Değişken Hava")
 
     @staticmethod
+    def build_clothing_advice(temp_c: float, weather_code: int) -> str:
+        """Sıcaklık ve hava koduna göre pratik kıyafet/valiz önerisi üretir."""
+        parts: list[str] = []
+        if temp_c <= 5:
+            parts.append("Hava soğuk; kalın mont, bere, eldiven ve termal katman almanız önerilir.")
+        elif temp_c <= 14:
+            parts.append("Hava serin; ceket/trençkot ve katmanlı giyim idealdir.")
+        elif temp_c <= 24:
+            parts.append("Ilıman ve gezmeye çok uygun hava; ince bir hırka akşam için yeterli olur.")
+        else:
+            parts.append("Hava sıcak; ince pamuklu kıyafetler, şapka ve güneş kremi unutmayın.")
+
+        if weather_code in {51, 53, 55, 61, 63, 65, 80, 81, 82, 95, 96, 99}:
+            parts.append("Yağış ihtimaline karşı şemsiye veya yağmurluk bulundurun.")
+        elif weather_code in {71, 73, 75}:
+            parts.append("Kar yağışı bekleniyor; su geçirmez ve kaymaz tabanlı bot tercih edin.")
+        return " ".join(parts)
+
+    def fetch_wikipedia_image(self, query: str, timeout: float = 3.5) -> str:
+        """Wikipedia REST/Search API üzerinden şehir veya mekanın gerçek fotoğraf URL'sini çeker."""
+        cleaned = query.split("(")[0].strip()
+        if not cleaned:
+            return ""
+
+        # 1. Doğrudan Türkçe Wikipedia sayfa özeti dene
+        title_encoded = quote(cleaned.replace(" ", "_"), safe="")
+        try:
+            data = self._http_get_json(WIKIPEDIA_SUMMARY_URL.format(title=title_encoded), timeout)
+            thumb = (data.get("thumbnail") or {}).get("source")
+            if isinstance(thumb, str) and thumb.startswith("http"):
+                return thumb
+        except (URLError, TimeoutError, ValueError, KeyError, TypeError, OSError):
+            pass
+
+        # 2. Başlık tam eşleşmediyse Türkçe Wikipedia arama + pageimages dene
+        try:
+            search_url = WIKIPEDIA_SEARCH_URL.format(query=quote_plus(cleaned))
+            data = self._http_get_json(search_url, timeout)
+            pages = (data.get("query") or {}).get("pages") or {}
+            for page in pages.values():
+                thumb = (page.get("thumbnail") or {}).get("source")
+                if isinstance(thumb, str) and thumb.startswith("http"):
+                    return thumb
+        except (URLError, TimeoutError, ValueError, KeyError, TypeError, OSError):
+            pass
+
+        return ""
+
+    def enrich_city_media(
+        self,
+        city: City,
+        max_attraction_photos: int = 8,
+        timeout: float = 3.0,
+    ) -> City:
+        """Şehir ve gezilecek mekanlara canlı Wikipedia fotoğrafları ekleyip yeni City döndürür."""
+        city_img = city.image_url or self.fetch_wikipedia_image(city.name, timeout=timeout)
+
+        enriched_attractions: list[Attraction] = []
+        for idx, attr in enumerate(city.attractions):
+            if attr.image_url or idx >= max_attraction_photos:
+                enriched_attractions.append(attr)
+                continue
+            search_term = attr.name.split("&")[0].split("(")[0].strip()
+            img = self.fetch_wikipedia_image(search_term, timeout=timeout)
+            enriched_attractions.append(replace(attr, image_url=img) if img else attr)
+
+        return replace(city, image_url=city_img, attractions=tuple(enriched_attractions))
+
+    @staticmethod
     def build_google_flights_url(
         departure_city: str,
         destination_city: str,
@@ -216,6 +296,7 @@ class LiveTravelDataClient:
                 wind_kmh=round(wind_kmh, 1),
                 min_temp_c=round(float(min(mins)), 1),
                 max_temp_c=round(float(max(maxs)), 1),
+                clothing_advice=self.build_clothing_advice(temp_c, weather_code),
             )
         except (URLError, TimeoutError, ValueError, KeyError, TypeError, OSError):
             return None
@@ -225,7 +306,7 @@ class LiveTravelDataClient:
         city: City,
         days: int = 3,
         travelers: int = 2,
-        limit: int = 9,
+        limit: int = 12,
         timeout: float = 7.0,
     ) -> tuple[list[Hotel], str]:
         """Seçilen şehir için canlı gerçek otelleri getirir.
@@ -300,6 +381,10 @@ class LiveTravelDataClient:
                 amenities = tuple(str(a) for a in amenities_raw[:4])
                 breakfast = any("kahvalt" in a.lower() or "breakfast" in a.lower() for a in amenities)
                 district = str(item.get("neighborhood") or city.name)
+                images = item.get("images") or []
+                image_url = ""
+                if images and isinstance(images[0], dict):
+                    image_url = str(images[0].get("thumbnail") or images[0].get("original_image") or "")
 
                 parsed.append(
                     Hotel(
@@ -311,6 +396,7 @@ class LiveTravelDataClient:
                         breakfast_included=breakfast,
                         amenities=amenities or ("Wi-Fi",),
                         source="Google Hotels (Canlı)",
+                        image_url=image_url,
                     )
                 )
                 if len(parsed) >= limit:
@@ -319,10 +405,21 @@ class LiveTravelDataClient:
         except (URLError, TimeoutError, ValueError, KeyError, TypeError, OSError):
             return []
 
+    def _query_overpass(self, query: str, timeout: float) -> Optional[dict]:
+        """Ana ve yedek Overpass sunucularını sırayla dener."""
+        for endpoint in OVERPASS_API_URLS:
+            try:
+                data = self._http_post_json(endpoint, {"data": query}, timeout)
+                if isinstance(data, dict) and data.get("elements"):
+                    return data
+            except (URLError, TimeoutError, ValueError, KeyError, TypeError, OSError):
+                continue
+        return None
+
     def _fetch_osm_hotels(
         self,
         city: City,
-        limit: int = 9,
+        limit: int = 12,
         timeout: float = 7.0,
     ) -> list[Hotel]:
         """OpenStreetMap Overpass API üzerinden şehirdeki gerçek otel isimlerini çeker."""
@@ -332,11 +429,13 @@ class LiveTravelDataClient:
 
         query = (
             f"[out:json][timeout:6];"
-            f"(nwr['tourism'~'hotel|guest_house']['name'](around:6000,{lat},{lon}););"
+            f"(nwr['tourism'~'hotel|guest_house']['name'](around:8000,{lat},{lon}););"
             f"out center {limit * 3};"
         )
+        data = self._query_overpass(query, timeout)
+        if not data:
+            return []
         try:
-            data = self._http_post_json(OVERPASS_API_URL, {"data": query}, timeout)
             elements = data.get("elements", [])
             if not isinstance(elements, list) or not elements:
                 return []
@@ -514,12 +613,14 @@ class LiveTravelDataClient:
 
         query = (
             f"[out:json][timeout:6];"
-            f"(nwr['tourism'~'museum|attraction']['name'](around:6000,{lat},{lon});"
-            f"nwr['historic'~'castle|monument|ruins']['name'](around:6000,{lat},{lon}););"
+            f"(nwr['tourism'~'museum|attraction']['name'](around:8000,{lat},{lon});"
+            f"nwr['historic'~'castle|monument|ruins']['name'](around:8000,{lat},{lon}););"
             f"out center {limit * 2};"
         )
+        data = self._query_overpass(query, timeout)
+        if not data:
+            return list(city.attractions)
         try:
-            data = self._http_post_json(OVERPASS_API_URL, {"data": query}, timeout)
             elements = data.get("elements", [])
             if not isinstance(elements, list) or not elements:
                 return list(city.attractions)

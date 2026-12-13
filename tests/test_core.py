@@ -48,10 +48,18 @@ class TestDataLoader(unittest.TestCase):
         kars = self.repo.get_city("Kars")
         self.assertEqual(kars.id, "kars")
         self.assertTrue(any("Ani" in a.name for a in kars.attractions))
+        self.assertGreaterEqual(len(kars.hotels), 6)
+        self.assertGreaterEqual(len(kars.attractions), 7)
+        self.assertGreaterEqual(len(kars.local_dishes), 3)
         self.assertEqual(self.repo.get_city("36").id, "kars")
         self.assertEqual(self.repo.get_city("Urfa").id, "sanliurfa")
         self.assertEqual(self.repo.get_city("Safranbolu").id, "karabuk")
         self.assertEqual(self.repo.resolve_departure_city("eskisehir"), "Eskişehir")
+
+        # Tüm öne çıkan şehirlerin de en az 6 oteli ve yöresel lezzetleri olmalı
+        for featured in self.repo.list_cities(featured_only=True):
+            self.assertGreaterEqual(len(featured.hotels), 6)
+            self.assertGreaterEqual(len(featured.local_dishes), 3)
 
     def test_turkish_character_normalization_lookup(self) -> None:
         self.assertEqual(normalize_text("İstanbul"), "istanbul")
@@ -296,6 +304,50 @@ class TestBudgetPlannerAndExporter(unittest.TestCase):
         self.assertIn("16.5°C", html_text)
         self.assertIn("CZK)", html_text)
 
+    def test_detailed_report_includes_photos_maps_tables_and_dishes(self) -> None:
+        from dataclasses import replace
+
+        kars = self.repo.get_city("Kars")
+        kars_with_media = replace(
+            kars,
+            image_url="https://example.org/kars.jpg",
+            attractions=tuple(
+                replace(a, image_url=f"https://example.org/attr_{i}.jpg")
+                for i, a in enumerate(kars.attractions)
+            ),
+        )
+        req = TripRequest("Ankara", "kars", days=3, travelers=2, budget_tier=BudgetTier.ORTA)
+        all_opts = self.calc.compare_options(kars_with_media, "Ankara", travelers=2)
+        chosen = all_opts[0]
+        hotel = next(h for h in kars_with_media.hotels if h.tier == BudgetTier.ORTA)
+        daily = [
+            DailyPlan(1, "Tarih Rotası", list(kars_with_media.attractions[0:2]), 7.0, 380, "Kars kazı ve peynir tadımı"),
+            DailyPlan(2, "Şehir ve Kültür", list(kars_with_media.attractions[2:4]), 4.5, 80, "Hangel ve yöresel kahve"),
+            DailyPlan(3, "Çarşı ve Gün Batımı", list(kars_with_media.attractions[4:7]), 5.5, 60, "Gravyer alışverişi"),
+        ]
+        budget = self.planner.calculate_breakdown(req, kars_with_media, chosen, hotel, daily)
+        plan = TripPlan(
+            request=req,
+            city=kars_with_media,
+            transport=chosen,
+            hotel=hotel,
+            daily_plans=daily,
+            budget=budget,
+            all_transport_options=all_opts,
+            alternative_hotels=list(kars_with_media.hotels),
+        )
+        html_out = self.exporter.to_html(plan)
+        md_out = self.exporter.to_markdown(plan)
+
+        self.assertIn("https://example.org/kars.jpg", html_out)
+        self.assertIn("https://example.org/attr_0.jpg", html_out)
+        self.assertIn("google.com/maps/search", html_out)
+        self.assertIn("Ulaşım & Firma Karşılaştırması", html_out)
+        self.assertIn("Konaklama Alternatifleri", html_out)
+        self.assertIn("3. Gün", html_out)
+        self.assertIn("Ne Yenir?", md_out)
+        self.assertIn("Tandırda Kars Kazı", md_out)
+
 
 class TestLiveTravelDataClient(unittest.TestCase):
     def setUp(self) -> None:
@@ -419,6 +471,23 @@ class TestLiveTravelDataClient(unittest.TestCase):
         self.assertEqual(source, "Google Hotels (Canlı)")
         self.assertEqual(hotels[0].name, "The Kars Park Hotel")
         self.assertEqual(hotels[0].nightly_price_try, 3250.0)
+
+    def test_wikipedia_photo_enrichment_and_clothing_advice(self) -> None:
+        kars = self.repo.get_city("Kars")
+
+        def fake_wiki(url: str, _timeout: float) -> dict:
+            if "page/summary/Kars" in url:
+                return {"thumbnail": {"source": "https://upload.wikimedia.org/kars_cover.jpg"}}
+            return {"thumbnail": {"source": "https://upload.wikimedia.org/landmark.jpg"}}
+
+        client = LiveTravelDataClient(http_get_json=fake_wiki, serpapi_key="")
+        enriched = client.enrich_city_media(kars, max_attraction_photos=2)
+        self.assertEqual(enriched.image_url, "https://upload.wikimedia.org/kars_cover.jpg")
+        self.assertEqual(enriched.attractions[0].image_url, "https://upload.wikimedia.org/landmark.jpg")
+
+        advice = client.build_clothing_advice(temp_c=1.0, weather_code=73)
+        self.assertIn("soğuk", advice.lower())
+        self.assertIn("kar", advice.lower())
 
 
 if __name__ == "__main__":
