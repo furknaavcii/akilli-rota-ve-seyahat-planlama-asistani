@@ -1,85 +1,3892 @@
 {
   "provinces": [
-    {"plate": 1, "id": "adana", "name": "Adana", "region": "Akdeniz", "lat": 37.0000, "lon": 35.3213, "has_airport": true, "has_train": true, "cost_index": 0.92, "description": "Taş Köprü, Seyhan Baraj Gölü ve dünyaca ünlü kebap kültürüyle Çukurova'nın kalbi.", "highlights": [["Taş Köprü", "tarih", 0, 1.5, "Roma döneminden günümüze ulaşan ve hâlâ kullanılan tarihi köprü."], ["Sabancı Merkez Camii", "kultur", 0, 1.5, "Seyhan Nehri kıyısında altı minareli görkemli cami."], ["Varda (Alman) Köprüsü", "doga", 0, 2.0, "Karaisalı'da kanyon üzerine kurulu ikonik taş demiryolu viyadüğü."], ["Tarihi Kazancılar Çarşısı & Kebap", "gastronomi", 0, 2.0, "Geleneksel Adana kebabı, şalgam ve bici bici tadımı."]]},
-    {"plate": 2, "id": "adiyaman", "name": "Adıyaman", "region": "Güneydoğu Anadolu", "lat": 37.7648, "lon": 38.2786, "has_airport": true, "has_train": false, "cost_index": 0.80, "description": "UNESCO mirası Nemrut Dağı'ndaki dev heykelleri ve Kommagene tarihiyle eşsiz şehir.", "highlights": [["Nemrut Dağı Milli Parkı", "tarih", 350, 3.5, "Gün doğumu ve gün batımında dev antik tanrı heykelleri."], ["Cendere Köprüsü", "tarih", 0, 1.5, "Roma İmparatoru Septimius Severus döneminden antik taş köprü."], ["Arsameia Antik Kenti", "tarih", 120, 2.0, "Kommagene Krallığı'nın yazlık başkenti ve kaya yazıtları."], ["Karakuş Tümülüsü", "tarih", 0, 1.0, "Kommagene kraliyet kadınlarına ait anıt mezar ve sütunlar."]]},
-    {"plate": 3, "id": "afyonkarahisar", "name": "Afyonkarahisar", "region": "Ege", "lat": 38.7507, "lon": 30.5567, "has_airport": true, "has_train": true, "cost_index": 0.85, "description": "Termal kaplıcaları, Frig Vadisi, görkemli kalesi ve gastronomi şehri unvanıyla ünlü.", "highlights": [["Afyonkarahisar Kalesi", "tarih", 60, 2.0, "226 metre yüksekliğindeki volkanik kaya üzerine kurulu kale."], ["Frig Vadisi ve Ayazini", "tarih", 0, 3.0, "Kaya oyma antik yerleşimler, kiliseler ve yürüyüş rotaları."], ["Tarihi Afyon Konakları ve Ulu Cami", "kultur", 0, 2.0, "Ahşap direkli Selçuklu camisi ve restore edilmiş konaklar."], ["Sucuk, Kaymak ve Lokum Çarşısı", "gastronomi", 0, 1.5, "UNESCO gastronomi şehrinin yöresel lezzet durakları."]]},
-    {"plate": 4, "id": "agri", "name": "Ağrı", "region": "Doğu Anadolu", "lat": 39.7191, "lon": 43.0503, "has_airport": true, "has_train": false, "cost_index": 0.78, "description": "Türkiye'nin zirvesi Ağrı Dağı ve masalsı İshak Paşa Sarayı'na ev sahipliği yapan doğu kapısı.", "highlights": [["İshak Paşa Sarayı", "tarih", 200, 2.5, "Doğubayazıt'ta Osmanlı, Selçuklu ve Fars mimarisinin başyapıtı."], ["Ağrı Dağı Seyir Noktası", "doga", 0, 2.0, "5137 metre yüksekliğindeki efsanevi zirvenin panoramik manzarası."], ["Meteor Çukuru", "doga", 0, 1.5, "Dünyanın en büyük ikinci göktaşı çukuru."], ["Nuh'un Gemisi İz Alanı", "kultur", 0, 1.5, "Telçeker köyü yakınlarında doğal jeolojik oluşum."]]},
-    {"plate": 5, "id": "amasya", "name": "Amasya", "region": "Karadeniz", "lat": 40.6499, "lon": 35.8353, "has_airport": true, "has_train": true, "cost_index": 0.84, "description": "Yeşilırmak kıyısındaki Yalıboyu evleri ve Kral Kaya Mezarları ile Şehzadeler Şehri.", "highlights": [["Kral Kaya Mezarları", "tarih", 150, 2.0, "Harşena Dağı eteklerine oyulmuş Pontus krallarına ait anıt mezarlar."], ["Yalıboyu Evleri ve Yeşilırmak", "kultur", 0, 2.0, "Irmak kenarına dizili tarihi Osmanlı konakları."], ["Amasya Kalesi (Harşena)", "tarih", 80, 1.5, "Şehri ve vadiyi kuşbakışı gören tarihi kale."], ["Şehzadeler Müzesi", "kultur", 60, 1.5, "Amasya'da valilik yapmış Osmanlı şehzadelerinin sergisi."]]},
-    {"plate": 6, "id": "ankara", "name": "Ankara", "region": "İç Anadolu", "lat": 39.9334, "lon": 32.8597, "has_airport": true, "has_train": true, "cost_index": 1.00, "description": "Anıtkabir, müzeleri, tarihi kalesi ve Cumhuriyet mirasıyla Türkiye'nin başkenti.", "highlights": [["Anıtkabir", "tarih", 0, 2.5, "Gazi Mustafa Kemal Atatürk'ün anıt mezarı ve Kurtuluş Savaşı Müzesi."], ["Anadolu Medeniyetleri Müzesi", "kultur", 250, 2.5, "Hitit, Frig ve Paleolitik dönemlerin eşsiz arkeoloji koleksiyonu."], ["Ankara Kalesi ve Hamamönü", "tarih", 0, 2.5, "Tarihi Ankara sokakları, antikacılar ve geleneksel konaklar."], ["Atakule ve Kuğulu Park", "doga", 120, 2.0, "Şehri 360 derece gören seyir kulesi ve keyifli yürüyüş parkı."]]},
-    {"plate": 7, "id": "antalya", "name": "Antalya", "region": "Akdeniz", "lat": 36.8969, "lon": 30.7133, "has_airport": true, "has_train": false, "cost_index": 1.15, "description": "Turkuaz koyları, antik kentleri ve Kaleiçi sokaklarıyla Akdeniz'in turizm başkenti.", "highlights": [["Kaleiçi ve Hadrian Kapısı", "tarih", 0, 2.5, "Osmanlı ve Roma izlerini taşıyan tarihi dar sokaklar."], ["Düden Şelalesi", "doga", 120, 2.0, "Falezlerden denize dökülen doğal şelale manzarası."], ["Konyaaltı Plajı", "deniz", 0, 3.0, "Beydağları manzaralı uzun sahil şeridi."], ["Aspendos Antik Tiyatrosu", "tarih", 350, 2.5, "Akustiğiyle dünyaca ünlü Roma tiyatrosu."]]},
-    {"plate": 8, "id": "artvin", "name": "Artvin", "region": "Karadeniz", "lat": 41.1828, "lon": 41.8183, "has_airport": true, "has_train": false, "cost_index": 0.85, "description": "Karagöl'ü, Şavşat yaylaları ve yemyeşil vadileriyle doğa tutkunlarının cenneti.", "highlights": [["Borçka Karagöl Tabiat Parkı", "doga", 80, 3.0, "Zümrüt yeşili ormanların yansıdığı heyelan set gölü."], ["Şavşat Karagöl ve Yaylalar", "doga", 80, 3.0, "Sakin şehir Şavşat'ın ahşap evleri ve yüksek yaylaları."], ["Mençuna Şelalesi", "doga", 50, 2.5, "Arhavi'de çifte köprüler sonrası ulaşılan yüksek şelale."], ["Atatepe Seyir Terası", "kultur", 0, 1.5, "Çoruh Vadisi'ne hakim panoramik seyir noktası."]]},
-    {"plate": 9, "id": "aydin", "name": "Aydın", "region": "Ege", "lat": 37.8560, "lon": 27.8416, "has_airport": false, "has_train": true, "cost_index": 0.98, "description": "Kuşadası, Didim, Afrodisias antik kenti ve zeytinlikleriyle Ege'nin bereketli ili.", "highlights": [["Afrodisias Antik Kenti", "tarih", 300, 3.0, "UNESCO Dünya Mirası listesindeki heykelcilik merkezi antik kent."], ["Didim Apollon Tapınağı", "tarih", 200, 2.0, "Antik dünyanın en büyük kehanet tapınaklarından biri."], ["Dilek Yarımadası Milli Parkı", "doga", 100, 3.5, "Kuşadası'nda berrak koylar ve yürüyüş parkurları."], ["Güvercinada Kalesi", "deniz", 0, 1.5, "Kuşadası'nın simgesi tarihi deniz kalesi."]]},
-    {"plate": 10, "id": "balikesir", "name": "Balıkesir", "region": "Marmara", "lat": 39.6484, "lon": 27.8826, "has_airport": true, "has_train": true, "cost_index": 0.98, "description": "Ayvalık, Cunda Adası, Kaz Dağları ve iki denize kıyısıyla huzurlu tatil rotası.", "highlights": [["Cunda Adası ve Taş Sokaklar", "kultur", 0, 3.0, "Tarihi Rum evleri, Taksiyarhis Kilisesi ve sahil restoranları."], ["Şeytan Sofrası", "doga", 60, 1.5, "Ayvalık adalarına hakim unutulmaz gün batımı tepesi."], ["Kaz Dağları Milli Parkı", "doga", 100, 3.5, "Yüksek oksijenli ormanlar, Hasanboğuldu ve Sütüven şelaleleri."], ["Ayvalık Tostu & Ege Mezeleri", "gastronomi", 0, 1.5, "Zeytinyağlı Ege mutfağı ve sakızlı dondurma deneyimi."]]},
-    {"plate": 11, "id": "bilecik", "name": "Bilecik", "region": "Marmara", "lat": 40.1451, "lon": 29.9799, "has_airport": false, "has_train": true, "cost_index": 0.82, "description": "Osmanlı Devleti'nin kuruluş toprakları Söğüt ve Şeyh Edebali Türbesi ile tarih kenti.", "highlights": [["Şeyh Edebali Türbesi", "tarih", 0, 1.5, "Osmanlı'nın manevi kurucusunun huzurlu türbe kompleksi."], ["Söğüt Ertuğrul Gazi Türbesi", "tarih", 0, 2.0, "Osmanlı Beyliği'nin ilk başkenti Söğüt'teki tarihi ziyaret noktası."], ["Harmankaya Kanyonu", "doga", 0, 2.5, "Doğa yürüyüşü ve fotoğrafçılık için etkileyici kanyon."], ["Osmanlı Padişahları Tarih Şeridi", "kultur", 0, 1.5, "Açık hava tarih müzesi ve seyir alanı."]]},
-    {"plate": 12, "id": "bingol", "name": "Bingöl", "region": "Doğu Anadolu", "lat": 38.8855, "lon": 40.4983, "has_airport": true, "has_train": false, "cost_index": 0.78, "description": "Yüzen Adaları, Hesarek Kayak Merkezi ve doğal yaylalarıyla sakin doğu şehri.", "highlights": [["Yüzen Adalar Tabiat Anıtı", "doga", 50, 2.5, "Solhan'da göl üzerinde hareket eden eşsiz doğal ada oluşumları."], ["Hesarek Kayak Merkezi", "doga", 0, 3.0, "Kış sezonunda kar manzarası ve kayak keyfi."], ["Buban Bacaları", "doga", 0, 2.0, "Rüzgar ve su erozyonuyla oluşmuş ilginç kaya oluşumları."], ["Zağ Mağaraları", "tarih", 0, 2.0, "Murat Nehri kenarında çok katlı kaya oyma yerleşim."]]},
-    {"plate": 13, "id": "bitlis", "name": "Bitlis", "region": "Doğu Anadolu", "lat": 38.4006, "lon": 42.1095, "has_airport": false, "has_train": true, "cost_index": 0.80, "description": "Nemrut Krater Gölü, Ahlat Selçuklu Mezarlığı ve tarihi taş mimarisiyle kültür hazinesi.", "highlights": [["Ahlat Selçuklu Meydan Mezarlığı", "tarih", 120, 2.5, "Dünyanın en büyük Türk-İslam mezarlığı ve anıtsal taş işçiliği."], ["Nemrut Krater Gölü", "doga", 80, 3.0, "Soğuk ve sıcak gölleri bir arada barındıran volkanik krater."], ["Bitlis Kalesi ve Tarihi Çarşı", "tarih", 0, 2.0, "Büyük İskender döneminden kalma kale ve taş kemerli çarşı."], ["Büryan Kebabı Deneyimi", "gastronomi", 0, 1.5, "Kuyu ateşinde pişen meşhur Bitlis büryanı."]]},
-    {"plate": 14, "id": "bolu", "name": "Bolu", "region": "Karadeniz", "lat": 40.7350, "lon": 31.6061, "has_airport": false, "has_train": false, "cost_index": 0.94, "description": "Yedigöller, Abant, Gölcük ve Mengen aşçılık geleneğiyle dört mevsim doğa kaçamağı.", "highlights": [["Abant Gölü Milli Parkı", "doga", 100, 3.0, "Çam ormanlarıyla çevrili yürüyüş ve bisiklet gölü."], ["Yedigöller Milli Parkı", "doga", 100, 3.5, "Özellikle sonbaharda renk cümbüşü sunan yedi doğal göl."], ["Gölcük Tabiat Parkı", "doga", 80, 2.0, "Kartpostallık göl evi manzarasıyla sakin doğa parkı."], ["Göynük Tarihi Evleri", "kultur", 0, 2.0, "Sakin şehir unvanlı Osmanlı sivil mimarisi."]]},
-    {"plate": 15, "id": "burdur", "name": "Burdur", "region": "Akdeniz", "lat": 37.7203, "lon": 30.2908, "has_airport": false, "has_train": true, "cost_index": 0.84, "description": "Salda Gölü'nün beyaz kumsalları ve Sagalassos Antik Kenti ile Göller Yöresi yıldızı.", "highlights": [["Salda Gölü", "doga", 80, 3.0, "Beyaz kumu ve turkuaz suyuyla Türkiye'nin Maldivleri."], ["Sagalassos Antik Kenti", "tarih", 250, 3.0, "Ağlasun'da hâlâ suyu akan Antoninler Çeşmesi ve dağ kenti."], ["İnsuyu Mağarası", "doga", 90, 1.5, "Sarkıt ve dikitleriyle Türkiye'nin turizme açılan ilk mağarası."], ["Burdur Arkeoloji Müzesi", "kultur", 100, 1.5, "Sagalassos ve Kibyra'dan çıkan devasa imparator heykelleri."]]},
-    {"plate": 16, "id": "bursa", "name": "Bursa", "region": "Marmara", "lat": 40.1885, "lon": 29.0610, "has_airport": true, "has_train": false, "cost_index": 1.00, "description": "Uludağ, Cumalıkızık, Osmanlı külliyeleri ve İskender kebabıyla Yeşil Bursa.", "highlights": [["Cumalıkızık Köyü", "tarih", 0, 2.5, "UNESCO mirası 700 yıllık Osmanlı köyü ve köy kahvaltısı."], ["Ulu Cami ve Koza Han", "kultur", 0, 2.5, "Çok kubbeli anıtsal cami ve tarihi ipek çarşısı."], ["Uludağ Teleferik & Milli Park", "doga", 450, 3.5, "Şehir merkezinden zirveye panoramik teleferik yolculuğu."], ["Tarihi İskender Kebap & Kestane Şekeri", "gastronomi", 0, 1.5, "Bursa'nın dünyaca ünlü mutfak mirası."]]},
-    {"plate": 17, "id": "canakkale", "name": "Çanakkale", "region": "Marmara", "lat": 40.1553, "lon": 26.4142, "has_airport": true, "has_train": false, "cost_index": 0.96, "description": "Gelibolu Şehitliği, Troya Antik Kenti, Bozcaada ve Assos ile tarih ve denizin buluşması.", "highlights": [["Gelibolu Tarihi Yarımadası ve Şehitler Abidesi", "tarih", 0, 4.0, "Çanakkale Destanı'nın yazıldığı anıtlar ve siperler."], ["Troya Antik Kenti ve Troya Müzesi", "tarih", 350, 3.0, "UNESCO mirası antik kent ve ödüllü modern müze."], ["Bozcaada", "deniz", 150, 4.0, "Bağları, rüzgar gülleri, kalesi ve Ayazma Plajı ile Ege adası."], ["Assos (Behramkale) Athena Tapınağı", "tarih", 180, 2.5, "Midilli manzaralı antik tapınak ve taş liman."]]},
-    {"plate": 18, "id": "cankiri", "name": "Çankırı", "region": "İç Anadolu", "lat": 40.6013, "lon": 33.6134, "has_airport": false, "has_train": true, "cost_index": 0.78, "description": "Hititlerden kalma dev Tuz Mağarası ve Ilgaz Dağı ile keşfedilmeyi bekleyen rota.", "highlights": [["Çankırı Tuz Mağarası", "doga", 100, 2.0, "5000 yıllık devasa yeraltı kaya tuzu galerileri."], ["Ilgaz Dağı Milli Parkı", "doga", 80, 3.0, "Köknar ormanları, yürüyüş rotaları ve kış kayağı."], ["Taş Mescit", "tarih", 0, 1.0, "Selçuklu döneminden kalma şifahane ve mimari eser."], ["Çankırı Kalesi", "tarih", 0, 1.5, "Şehre hakim seyir tepesi ve tarihi kalıntılar."]]},
-    {"plate": 19, "id": "corum", "name": "Çorum", "region": "Karadeniz", "lat": 40.5506, "lon": 34.9556, "has_airport": false, "has_train": false, "cost_index": 0.80, "description": "Hitit İmparatorluğu'nun başkenti Hattuşa ve Alacahöyük ile Anadolu tarihinin kalbi.", "highlights": [["Hattuşa Antik Kenti ve Yazılıkaya", "tarih", 200, 3.5, "UNESCO mirası Hitit başkenti, Aslanlı Kapı ve açık hava tapınağı."], ["Alacahöyük Ören Yeri", "tarih", 150, 2.0, "Sfenksli Kapı ve kral mezarlarıyla antik yerleşim."], ["İncesu Kanyonu", "doga", 0, 2.5, "Kaya kabartmaları ve yürüyüş parkuruyla doğal kanyon."], ["Çorum Müzesi ve Leblebiciler Çarşısı", "gastronomi", 80, 2.0, "Hitit vazoları sergisi ve taze kavrulmuş Çorum leblebisi."]]},
-    {"plate": 20, "id": "denizli", "name": "Denizli", "region": "Ege", "lat": 37.7765, "lon": 29.0864, "has_airport": true, "has_train": true, "cost_index": 0.95, "description": "Pamukkale travertenleri, Hierapolis ve Laodikya antik kentleriyle dünya harikası.", "highlights": [["Pamukkale Travertenleri ve Hierapolis", "doga", 450, 4.0, "Bembeyaz termal teraslar, Kleopatra Havuzu ve antik tiyatro."], ["Laodikya Antik Kenti", "tarih", 250, 2.5, "Görkemli sütunlu caddeleri ve erken dönem kilisesiyle dev antik kent."], ["Kaklık Mağarası", "doga", 80, 1.5, "Yeraltı Pamukkalesi olarak bilinen travertenli mağara."], ["Denizli Teleferik ve Bağbaşı Yaylası", "doga", 120, 2.5, "Serin yayla havası ve panoramik şehir manzarası."]]},
-    {"plate": 21, "id": "diyarbakir", "name": "Diyarbakır", "region": "Güneydoğu Anadolu", "lat": 37.9144, "lon": 40.2306, "has_airport": true, "has_train": true, "cost_index": 0.86, "description": "UNESCO mirası Surları, Hevsel Bahçeleri, On Gözlü Köprü ve zengin mutfağıyla kadim şehir.", "highlights": [["Diyarbakır Surları ve Hevsel Bahçeleri", "tarih", 0, 2.5, "Bazalt taşlı tarihi surlar ve Dicle kıyısındaki kadim bahçeler."], ["Hasan Paşa Hanı ve Ulu Cami", "kultur", 0, 2.5, "Tarihi avluda serpme kahvaltı ve Anadolu'nun en eski camilerinden biri."], ["On Gözlü Köprü (Dicle Köprüsü)", "tarih", 0, 1.5, "Dicle Nehri üzerinde gün batımı ve çay keyfi."], ["İçkale Müze Kompleksi", "kultur", 150, 2.0, "Arkeoloji müzesi ve tarihi konakların bulunduğu merkez."]]},
-    {"plate": 22, "id": "edirne", "name": "Edirne", "region": "Marmara", "lat": 41.6771, "lon": 26.5557, "has_airport": false, "has_train": true, "cost_index": 0.90, "description": "Mimar Sinan'ın ustalık eseri Selimiye Camii, Meriç Köprüsü ve tava ciğeriyle serhat şehri.", "highlights": [["Selimiye Camii", "tarih", 0, 2.0, "UNESCO mirası, Mimar Sinan'ın ustalık eseri başyapıt."], ["II. Bayezid Külliyesi Sağlık Müzesi", "kultur", 150, 2.0, "Avrupa Müze Ödüllü tarihi Osmanlı şifahanesi."], ["Meriç Köprüsü ve Karaağaç", "doga", 0, 2.0, "Tarihi taş köprü, Lozan Anıtı ve ağaçlı yollar."], ["Edirne Tava Ciğeri ve Badem Ezmesi", "gastronomi", 0, 1.5, "Şehrin meşhur lezzet durakları ve Alipaşa Çarşısı."]]},
-    {"plate": 23, "id": "elazig", "name": "Elazığ", "region": "Doğu Anadolu", "lat": 38.6810, "lon": 39.2264, "has_airport": true, "has_train": true, "cost_index": 0.82, "description": "Harput Kalesi, Hazar Gölü ve kürsübaşı kültürüyle Doğu'nun köklü şehri.", "highlights": [["Harput Kalesi ve Harput Ulu Cami", "tarih", 0, 2.5, "Urartu döneminden kalma kale ve eğik minareli tarihi cami."], ["Hazar Gölü", "doga", 0, 3.0, "Tektonik göl kıyısında yürüyüş ve batık şehir manzarası."], ["Saklıkapı ve Kara Leylek Kanyonları", "doga", 0, 3.0, "Baskil'de doğa fotoğrafçılarının gözdesi kanyonlar."], ["Kapalı Çarşı & Orcik Tadımı", "gastronomi", 0, 1.5, "Cevizli sucuk (orcik), ağın leblebisi ve yöresel tatlar."]]},
-    {"plate": 24, "id": "erzincan", "name": "Erzincan", "region": "Doğu Anadolu", "lat": 39.7500, "lon": 39.5000, "has_airport": true, "has_train": true, "cost_index": 0.80, "description": "Kemaliye Karanlık Kanyonu, Girlevik Şelalesi ve Doğu Ekspresi durağı.", "highlights": [["Kemaliye ve Karanlık Kanyon", "doga", 0, 3.5, "Fırat Nehri üzerinde sarp kayalar arasında Taş Yol ve tekne turu."], ["Girlevik Şelalesi", "doga", 50, 2.0, "Dokuz ayrı kaynaktan dökülen, kışın buz sarkıtlarına dönüşen şelale."], ["Ergan Dağı Kayak Merkezi", "doga", 0, 3.0, "Türkiye'nin en uzun kayak pistlerinden biri ve dağ manzarası."], ["Bakırcılar Çarşısı & Tulum Peyniri", "gastronomi", 0, 1.5, "El işçiliği bakır ürünler ve meşhur Erzincan tulumu."]]},
-    {"plate": 25, "id": "erzurum", "name": "Erzurum", "region": "Doğu Anadolu", "lat": 39.9043, "lon": 41.2679, "has_airport": true, "has_train": true, "cost_index": 0.86, "description": "Palandöken Kayak Merkezi, Çifte Minareli Medrese ve cağ kebabıyla Dadaşlar diyarı.", "highlights": [["Çifte Minareli Medrese ve Ulu Cami", "tarih", 0, 2.0, "Selçuklu taş işçiliğinin sembolü anıtsal medrese."], ["Palandöken Kayak Merkezi", "doga", 300, 3.5, "Toz karı ve uzun pistleriyle Türkiye'nin önde gelen kış merkezi."], ["Tortum Şelalesi ve Gölü", "doga", 60, 3.0, "48 metre yükseklikten dökülen etkileyici şelale."], ["Cağ Kebabı ve Kadayıf Dolması", "gastronomi", 0, 1.5, "Erzurum mutfağının vazgeçilmez iki lezzeti."]]},
-    {"plate": 26, "id": "eskisehir", "name": "Eskişehir", "region": "İç Anadolu", "lat": 39.7767, "lon": 30.5206, "has_airport": true, "has_train": true, "cost_index": 0.90, "description": "Odunpazarı evleri, Porsuk Çayı gondolları, Sazova Parkı ve canlı öğrenci atmosferi.", "highlights": [["Odunpazarı Tarihi Evleri ve OMM", "kultur", 200, 3.0, "Renkli Osmanlı evleri ve dünyaca ünlü modern sanat müzesi."], ["Porsuk Çayı ve Adalar", "doga", 120, 2.0, "Gondol ve bot turu yapılabilen canlı şehir içi nehir yürüyüşü."], ["Sazova Bilim Kültür ve Sanat Parkı", "kultur", 100, 3.0, "Masal Şatosu, Korsan Gemisi ve Bilim Deney Merkezi."], ["Çibörek ve Met Helvası", "gastronomi", 0, 1.5, "Tatar mutfağı mirası çıtır çibörek tadımı."]]},
-    {"plate": 27, "id": "gaziantep", "name": "Gaziantep", "region": "Güneydoğu Anadolu", "lat": 37.0662, "lon": 37.3833, "has_airport": true, "has_train": true, "cost_index": 0.92, "description": "Zeugma Mozaik Müzesi, baklavası, beyranı ve tarihi çarşılarıyla gastronomi başkenti.", "highlights": [["Zeugma Mozaik Müzesi", "kultur", 300, 3.0, "Çingene Kızı mozaiği ve dünyanın en zengin Roma mozaik koleksiyonu."], ["Bakırcılar Çarşısı ve Almacı Pazarı", "alisveris", 0, 2.5, "El dövmesi bakırlar, baharatlar ve Antep fıstığı çarşısı."], ["Rumkale ve Fırat Tekne Turu", "doga", 250, 3.0, "Fırat Nehri ortasında yarımada üzerine kurulu tarihi kale."], ["Beyran, Katmer ve Baklava Rotası", "gastronomi", 0, 2.5, "UNESCO gastronomi şehrinin sabah katmerden akşam kebaba lezzet şöleni."]]},
-    {"plate": 28, "id": "giresun", "name": "Giresun", "region": "Karadeniz", "lat": 40.9128, "lon": 38.3895, "has_airport": true, "has_train": false, "cost_index": 0.84, "description": "Kuzalan Şelalesi, Mavi Göl, Kümbet Yaylası ve fındığın başkenti.", "highlights": [["Mavi Göl ve Kuzalan Şelalesi", "doga", 60, 3.0, "Sodalı suyuyla turkuaz parlayan göl ve yemyeşil travertenler."], ["Kümbet ve Kulakkaya Yaylaları", "doga", 0, 3.0, "Bulutların üzerinde serin Karadeniz yayla atmosferi."], ["Giresun Kalesi", "tarih", 0, 1.5, "Giresun Adası ve Karadeniz'e bakan tarihi kale parkı."], ["Giresun Adası Tekne Gezisi", "deniz", 180, 2.0, "Doğu Karadeniz'in yaşanabilir tek adası ve mitolojik kalıntılar."]]},
-    {"plate": 29, "id": "gumushane", "name": "Gümüşhane", "region": "Karadeniz", "lat": 40.4603, "lon": 39.4814, "has_airport": false, "has_train": false, "cost_index": 0.78, "description": "Karaca Mağarası, Limni Gölü, Torul Cam Teras ve pestil-köme diyarı.", "highlights": [["Karaca Mağarası", "doga", 120, 2.0, "Renkli sarkıt, dikit ve traverten havuzlarıyla doğa harikası mağara."], ["Torul Kalesi Cam Seyir Terası", "doga", 80, 1.5, "240 metre yükseklikte adrenalin dolu cam teras."], ["Limni Gölü Tabiat Parkı", "doga", 60, 2.5, "Zigana eteklerinde çam ormanları içi yüksek rakımlı göl."], ["Santa Harabeleri ve Pestil Çarşısı", "gastronomi", 0, 2.5, "Tarihi taş yerleşim ve yöresel pestil-köme tadımı."]]},
-    {"plate": 30, "id": "hakkari", "name": "Hakkari", "region": "Doğu Anadolu", "lat": 37.5833, "lon": 43.7333, "has_airport": true, "has_train": false, "cost_index": 0.78, "description": "Cilo-Sat Buzul Gölleri ve görkemli dağ silsileleriyle doğa dağcılığının zirvesi.", "highlights": [["Cilo-Sat Buzul Gölleri", "doga", 0, 4.0, "Yüksek rakımlı buzul gölleri ve dağ yürüyüşü."], ["Cennet-Cehennem Vadisi", "doga", 0, 3.0, "Bir yanda buzullar bir yanda çiçek açan vadiler."], ["Meydan Medresesi", "tarih", 0, 1.5, "18. yüzyıldan kalma iki katlı kesme taş medrese."], ["Zap Suyu Vadisi Seyir Noktası", "doga", 0, 1.5, "Sarp dağlar arasından akan Zap Suyu manzarası."]]},
-    {"plate": 31, "id": "hatay", "name": "Hatay", "region": "Akdeniz", "lat": 36.2028, "lon": 36.1601, "has_airport": true, "has_train": true, "cost_index": 0.88, "description": "Medeniyetler beşiği, Titus Tüneli, Arkeoloji Müzesi ve eşsiz künefe-meze kültürü.", "highlights": [["Titus Tüneli ve Beşikli Mağara", "tarih", 150, 2.5, "Roma döneminde dağ delinerek açılan dev mühendislik harikası."], ["St. Pierre Kilisesi", "tarih", 150, 1.5, "Dünyanın ilk mağara kiliselerinden biri."], ["Vakıflı Köyü ve Musa Ağacı", "doga", 0, 2.0, "Samandağ'da organik bahçeler ve bin yıllık çınar."], ["Antakya Künefesi ve Meze Sofrası", "gastronomi", 0, 2.0, "Tepsi kebabı, humus, zahter salatası ve közde künefe."]]},
-    {"plate": 32, "id": "isparta", "name": "Isparta", "region": "Akdeniz", "lat": 37.7648, "lon": 30.5566, "has_airport": true, "has_train": true, "cost_index": 0.84, "description": "Lavanta bahçeleri, gül tarlaları ve Eğirdir Gölü ile kokulu şehir.", "highlights": [["Kuyucak Lavanta Köyü", "doga", 50, 2.5, "Yaz aylarında mor tarlalar ve lavanta ürünleri."], ["Eğirdir Gölü ve Yeşilada", "doga", 0, 3.0, "Yedi renkli göl manzarası ve ada yürüyüşü."], ["Yazılı Kanyon Tabiat Parkı", "doga", 80, 2.5, "Berrak dere boyunca antik yazıtlı doğa parkuru."], ["Gül Ürünleri Çarşısı & Isparta Fırın Kebabı", "gastronomi", 0, 1.5, "Doğal gül suyu ve yöresel fırın kebabı."]]},
-    {"plate": 33, "id": "mersin", "name": "Mersin", "region": "Akdeniz", "lat": 36.8121, "lon": 34.6415, "has_airport": true, "has_train": true, "cost_index": 0.92, "description": "Kızkalesi, Cennet-Cehennem obrukları, uzun sahilleri ve tantunisiyle Akdeniz limanı.", "highlights": [["Kızkalesi", "deniz", 150, 3.0, "Deniz ortasındaki adacığa kurulu masalsı kale ve kumsal."], ["Cennet ve Cehennem Obrukları", "doga", 180, 2.0, "Devasa doğal çökükler ve Astım Mağarası."], ["Tarsus Şelalesi ve Nusret Mayın Gemisi", "tarih", 0, 2.5, "Tarihi Tarsus sokakları ve kültürel miras."], ["Mersin Tantuni ve Kerebiç", "gastronomi", 0, 1.5, "Sıcak tantuni ve köpüklü kerebiç tatlısı."]]},
-    {"plate": 34, "id": "istanbul", "name": "İstanbul", "region": "Marmara", "lat": 41.0082, "lon": 28.9784, "has_airport": true, "has_train": true, "cost_index": 1.30, "description": "İki kıtayı birleştiren Boğaziçi, Tarihi Yarımada ve eşsiz kültür mozaiğiyle dünya metropolü.", "highlights": [["Sultanahmet, Ayasofya ve Topkapı Sarayı", "tarih", 650, 4.0, "Bizans ve Osmanlı imparatorluklarının kalbi Tarihi Yarımada."], ["Galata Kulesi ve İstiklal Caddesi", "kultur", 450, 3.0, "Panoramik Haliç manzarası ve tarihi Beyoğlu atmosferi."], ["Boğaziçi Vapur Turu ve Ortaköy", "doga", 150, 2.5, "Asya ve Avrupa arasında köprüler ve yalılar eşliğinde deniz gezisi."], ["Kapalıçarşı, Mısır Çarşısı ve Kadıköy", "gastronomi", 0, 3.0, "Tarihi çarşılar ve Anadolu Yakası lezzet durakları."]]},
-    {"plate": 35, "id": "izmir", "name": "İzmir", "region": "Ege", "lat": 38.4237, "lon": 27.1428, "has_airport": true, "has_train": true, "cost_index": 1.08, "description": "Kordon yürüyüşleri, Efes antik kenti, Urla bağ rotası ve Alaçatı sokaklarıyla Ege'nin incisi.", "highlights": [["Efes Antik Kenti", "tarih", 450, 3.0, "Celsus Kütüphanesi ve Büyük Tiyatro ile dünyaca ünlü antik metropol."], ["Saat Kulesi ve Kemeraltı Çarşısı", "alisveris", 0, 2.5, "İzmir'in simgesi ve tarihi hanlarla dolu çarşı."], ["Kordon Boyu ve Tarihi Asansör", "kultur", 0, 2.0, "Körfez manzaralı yürüyüş ve Dario Moreno Sokağı."], ["Alaçatı ve Şirince", "deniz", 0, 3.5, "Taş sokaklar, Ege sahilleri ve yöresel lezzetler."]]},
-    {"plate": 36, "id": "kars", "name": "Kars", "region": "Doğu Anadolu", "lat": 40.6013, "lon": 43.0975, "has_airport": true, "has_train": true, "cost_index": 0.86, "description": "Doğu Ekspresi'nin final durağı, UNESCO mirası Ani Harabeleri, donan Çıldır Gölü ve Baltık mimarisi.", "highlights": [["Ani Ören Yeri (Ani Harabeleri)", "tarih", 280, 3.5, "UNESCO Dünya Mirası listesindeki 1001 Kilise Şehri ve İpek Yolu surları."], ["Çıldır Gölü", "doga", 100, 3.5, "Kışın donan gölde atlı kızak ve sarı balık keyfi, yazın serin yayla manzarası."], ["Kars Kalesi ve 12 Havariler Kilisesi", "tarih", 0, 2.0, "Şehre hakim tarihi kale, Taş Köprü ve Baltık mimarili taş sokaklar."], ["Kars Peynir Müzesi & Kaz Eti Sofrası", "gastronomi", 80, 2.5, "Dünyanın ilk tematik peynir müzesi, gravyer tadımı ve meşhur Kars kazı."]]},
-    {"plate": 37, "id": "kastamonu", "name": "Kastamonu", "region": "Karadeniz", "lat": 41.3887, "lon": 33.7827, "has_airport": true, "has_train": false, "cost_index": 0.84, "description": "Valla ve Horma kanyonları, Ilgaz Dağı ve tarihi konaklarıyla Batı Karadeniz hazinesi.", "highlights": [["Horma Kanyonu ve Ilıca Şelalesi", "doga", 100, 3.5, "Kanyon boyunca ahşap yürüyüş platformu ve doğal havuzlu şelale."], ["Valla Kanyonu Seyir Terası", "doga", 80, 2.0, "Dünyanın en derin kanyonlarından birine tepeden bakış."], ["Kastamonu Kalesi ve Nasrullah Meydanı", "tarih", 0, 2.0, "Tarihi saat kulesi, konaklar ve şadırvan."], ["Etli Ekmek ve Çekme Helva", "gastronomi", 0, 1.5, "Daday ve Kastamonu mutfağının meşhur lezzetleri."]]},
-    {"plate": 38, "id": "kayseri", "name": "Kayseri", "region": "İç Anadolu", "lat": 38.7312, "lon": 35.4787, "has_airport": true, "has_train": true, "cost_index": 0.90, "description": "Erciyes Kayak Merkezi, Selçuklu eserleri, mantısı ve pastırmasıyla İç Anadolu merkezi.", "highlights": [["Erciyes Kayak Merkezi", "doga", 350, 4.0, "Modern teleferik hatları ve geniş pistleriyle kış sporları merkezi."], ["Kayseri Kalesi ve Gevher Nesibe Müzesi", "tarih", 100, 2.5, "Dünyanın ilk tıp fakültelerinden Selçuklu şifahanesi."], ["Kapuzbaşı Şelaleleri", "doga", 80, 3.5, "Aladağlar eteklerinde kayalardan fışkıran yedi şelale."], ["Kayseri Mantısı ve Pastırma Çarşısı", "gastronomi", 0, 1.5, "Kaşığa 40 tane sığan mantı ve tarihi çarşı alışverişi."]]},
-    {"plate": 39, "id": "kirklareli", "name": "Kırklareli", "region": "Marmara", "lat": 41.7333, "lon": 27.2167, "has_airport": false, "has_train": false, "cost_index": 0.88, "description": "İğneada Longoz Ormanları, Dupnisa Mağarası ve sakin Trakya kasabalarıyla doğa rotası.", "highlights": [["İğneada Longoz Ormanları Milli Parkı", "doga", 80, 3.5, "Avrupa'nın en büyük su basar ormanları ve kano rotası."], ["Dupnisa Mağarası", "doga", 100, 2.0, "Trakya'nın turizme açılan tek ve en görkemli mağarası."], ["Kıyıköy Sahili ve Aya Nikola Manastırı", "deniz", 0, 2.5, "Kayaya oyulmuş manastır ve iki dere arası sahil kasabası."], ["Hardaliye ve Trakya Köftesi", "gastronomi", 0, 1.5, "Coğrafi işaretli üzüm içeceği ve yerel lezzetler."]]},
-    {"plate": 40, "id": "kirsehir", "name": "Kırşehir", "region": "İç Anadolu", "lat": 39.1425, "lon": 34.1709, "has_airport": false, "has_train": false, "cost_index": 0.78, "description": "Ahi Evran kültürü, Cacabey Gökbilim Medresesi ve Neşet Ertaş mirasıyla ozanlar diyarı.", "highlights": [["Cacabey Medresesi", "tarih", 0, 1.5, "1272 yılında astronomi gözlemevi olarak inşa edilen Selçuklu eseri."], ["Ahi Evran Külliyesi ve Müzesi", "kultur", 0, 2.0, "Ahilik geleneğinin merkezi ve geleneksel esnaf kültürü."], ["Seyfe Gölü Kuş Cenneti", "doga", 0, 2.5, "Flamingolar ve yüzlerce kuş türüne ev sahipliği yapan sulak alan."], ["Neşet Ertaş Kültür Sanat Merkezi", "kultur", 0, 1.5, "Bozkırın Tezenesi'nin hatırasını yaşatan kültür durağı."]]},
-    {"plate": 41, "id": "kocaeli", "name": "Kocaeli", "region": "Marmara", "lat": 40.8533, "lon": 29.8815, "has_airport": true, "has_train": true, "cost_index": 0.98, "description": "Maşukiye, Kartepe, Ormanya ve Seka Park ile İstanbul'a komşu doğa ve sanayi kenti.", "highlights": [["Ormanya Doğal Yaşam Parkı", "doga", 0, 3.0, "Hobbit evleri, yürüyüş parkurları ve Avrupa'nın en büyük doğal yaşam parkı."], ["Kartepe ve Maşukiye", "doga", 150, 3.5, "Sapanca Gölü manzaralı zirve, şelaleler ve kahvaltı bahçeleri."], ["SEKA Kağıt Müzesi ve Park", "kultur", 0, 2.0, "Tarihi kağıt fabrikasından dönüştürülen endüstri mirası müzesi."], ["Kerpe Kayalıkları", "deniz", 0, 2.5, "Karadeniz kıyısında dalgaların şekillendirdiği doğal kayalıklar."]]},
-    {"plate": 42, "id": "konya", "name": "Konya", "region": "İç Anadolu", "lat": 37.8746, "lon": 32.4932, "has_airport": true, "has_train": true, "cost_index": 0.88, "description": "Mevlana Müzesi, Çatalhöyük, Sille Köyü ve etli ekmeğiyle Anadolu Selçuklu başkenti.", "highlights": [["Mevlana Müzesi", "kultur", 0, 2.5, "Yeşil Kubbe, semahane ve Mevlevi kültürünün merkezi."], ["Çatalhöyük Neolitik Kenti", "tarih", 150, 2.5, "UNESCO mirası 9000 yıllık insanlık tarihinin en eski yerleşimlerinden."], ["Tarihi Sille Köyü ve Tropikal Kelebek Bahçesi", "doga", 180, 3.0, "Taş köprülü antik köy ve binlerce kelebeğin yaşadığı dev bahçe."], ["Konya Etli Ekmek ve Fırın Kebabı", "gastronomi", 0, 1.5, "Meşhur taş fırın lezzetleri ve bamya çorbası."]]},
-    {"plate": 43, "id": "kutahya", "name": "Kütahya", "region": "Ege", "lat": 39.4167, "lon": 29.9833, "has_airport": true, "has_train": true, "cost_index": 0.82, "description": "Aizanoi Antik Kenti, çini sanatı ve termal kaynaklarıyla sanat ve tarih şehri.", "highlights": [["Aizanoi Antik Kenti", "tarih", 200, 3.0, "Dünyanın en iyi korunmuş Zeus Tapınağı ve antik borsa binası."], ["Kütahya Çini Müzesi ve Germiyan Sokağı", "kultur", 80, 2.0, "Osmanlı çini sanatının başyapıtları ve tarihi konaklar."], ["Kütahya Kalesi", "tarih", 0, 1.5, "72 burçlu tarihi kale ve panoramik şehir manzarası."], ["Yoncalı Termal Kaplıcaları", "doga", 150, 2.5, "Şifalı sıcak sularla dinlenme molası."]]},
-    {"plate": 44, "id": "malatya", "name": "Malatya", "region": "Doğu Anadolu", "lat": 38.3552, "lon": 38.3095, "has_airport": true, "has_train": true, "cost_index": 0.84, "description": "UNESCO mirası Arslantepe Höyüğü, Levent Vadisi ve dünya kayısı başkenti.", "highlights": [["Arslantepe Höyüğü", "tarih", 150, 2.5, "UNESCO Dünya Mirası listesindeki 5500 yıllık kerpiç saray kompleksi."], ["Levent Vadisi Seyir Terası", "doga", 60, 2.5, "65 milyon yıllık jeolojik kaya oluşumları ve cam teras."], ["Darende Somuncu Baba ve Günpınar Şelalesi", "doga", 50, 3.0, "Tohma Kanyonu kenarında huzurlu külliye ve şelale."], ["Şire Pazarı ve Kayısı Lezzetleri", "gastronomi", 0, 1.5, "Gün kurusu kayısı, analizli yöresel tatlar ve kağıt kebabı."]]},
-    {"plate": 45, "id": "manisa", "name": "Manisa", "region": "Ege", "lat": 38.6191, "lon": 27.4289, "has_airport": false, "has_train": true, "cost_index": 0.88, "description": "Sardes Antik Kenti, Spil Dağı, Kula Peri Bacaları ve Şehzadeler geleneği.", "highlights": [["Sardes Antik Kenti", "tarih", 200, 2.5, "Paranın icat edildiği Lidya başkenti ve görkemli gymnasium."], ["Spil Dağı Milli Parkı", "doga", 80, 3.0, "Yılkı atları, Manisa lalesi ve serin orman yürüyüşü."], ["Kula Volkanik Jeoparkı (Kuladokya)", "doga", 0, 2.5, "UNESCO tescilli Türkiye'nin ilk jeoparkı ve peri bacaları."], ["Manisa Kebabı ve Mesir Macunu", "gastronomi", 0, 1.5, "Odun ateşinde Manisa kebabı ve tarihi şifa geleneği."]]},
-    {"plate": 46, "id": "kahramanmaras", "name": "Kahramanmaraş", "region": "Akdeniz", "lat": 37.5858, "lon": 36.9371, "has_airport": true, "has_train": true, "cost_index": 0.84, "description": "Dövme dondurması, Başkonuş Yaylası, Ali Kayası ve edebiyat geleneğiyle ünlü.", "highlights": [["Başkonuş Yaylası", "doga", 80, 3.0, "Geyik üretme çiftliği ve sedir ormanlarıyla doğa parkı."], ["Ali Kayası Cam Teras ve Menzelet", "doga", 70, 2.0, "Baraj gölü ve kanyon manzaralı seyir noktası."], ["Tarihi Kapalı Çarşı ve Bakırcılar", "alisveris", 0, 2.0, "Geleneksel el sanatları, pul biber ve baharat çarşısı."], ["Gerçek Maraş Dondurması ve Eli Böğründe", "gastronomi", 0, 1.5, "Keçi sütlü dövme dondurma ve yöresel et yemekleri."]]},
-    {"plate": 47, "id": "mardin", "name": "Mardin", "region": "Güneydoğu Anadolu", "lat": 37.3212, "lon": 40.7245, "has_airport": true, "has_train": false, "cost_index": 0.94, "description": "Mezopotamya Ovası'na bakan taş konakları, Midyat, Dara ve masalsı abbara sokakları.", "highlights": [["Eski Mardin, Zinciriye Medresesi ve Abbaralar", "tarih", 80, 3.5, "Sarı kalker taşlı sokaklar ve Mezopotamya gün batımı manzarası."], ["Dara Antik Kenti", "tarih", 150, 2.5, "Mezopotamya'nın Efes'i sayılan yeraltı sarnıçları ve nekropol."], ["Deyrulzafaran Manastırı", "kultur", 150, 2.0, "1600 yıllık Süryani mimarisi ve kadim tarih."], ["Midyat Konuk Evi ve Telkari Çarşısı", "alisveris", 60, 3.0, "Gümüş telkari sanatı, Süryani çöreği ve badem şekeri."]]},
-    {"plate": 48, "id": "mugla", "name": "Muğla (Bodrum / Marmaris / Fethiye)", "region": "Ege", "lat": 37.2153, "lon": 28.3636, "has_airport": true, "has_train": false, "cost_index": 1.25, "description": "Bodrum, Fethiye, Marmaris, Datça ve Akyaka ile Türkiye'nin en uzun kıyı cenneti.", "highlights": [["Bodrum Kalesi ve Sualtı Arkeoloji Müzesi", "tarih", 350, 2.5, "Antik batıkların sergilendiği deniz kıyısı kalesi."], ["Akyaka ve Azmak Nehri", "doga", 120, 2.5, "Buz gibi berrak nehirde tekne turu ve sakin kasaba mimarisi."], ["Ölüdeniz ve Saklıkent", "deniz", 150, 4.0, "Turkuaz lagün ve kanyon yürüyüşü."], ["Knidos Antik Kenti ve Datça", "tarih", 200, 3.0, "Ege ve Akdeniz'in birleştiği yarımada ucunda antik kent."]]},
-    {"plate": 49, "id": "mus", "name": "Muş", "region": "Doğu Anadolu", "lat": 38.7432, "lon": 41.5064, "has_airport": true, "has_train": true, "cost_index": 0.78, "description": "Muş Ovası'nın laleleri, Murat Köprüsü ve Malazgirt tarihiyle kadim Anadolu kapısı.", "highlights": [["Tarihi Murat Köprüsü", "tarih", 0, 1.5, "13. yüzyıldan kalma 12 gözlü taş köprü."], ["Malazgirt Kalesi ve Tarihi Milli Parkı", "tarih", 0, 2.5, "1071 Malazgirt Zaferi'nin anısını yaşatan tarihi alan."], ["Muş Lalesi Ovaları (İlkbahar)", "doga", 0, 2.0, "Nisan-Mayıs aylarında kıpkırmızı açan doğal lale tarlaları."], ["Arak Manastırı ve Muş Köftesi", "gastronomi", 0, 2.0, "Tarihi kalıntılar ve yöresel çorti aşı ile Muş köftesi."]]},
-    {"plate": 50, "id": "nevsehir", "name": "Nevşehir (Kapadokya)", "region": "İç Anadolu", "lat": 38.6244, "lon": 34.7239, "has_airport": true, "has_train": false, "cost_index": 1.10, "description": "Göreme, Ürgüp, Uçhisar, peri bacaları ve sıcak hava balonlarıyla Kapadokya'nın kalbi.", "highlights": [["Göreme Açık Hava Müzesi", "tarih", 400, 2.5, "UNESCO mirası kaya oyma kilise ve manastırlar."], ["Uçhisar Kalesi ve Aşk Vadisi", "doga", 180, 2.5, "Panoramik vadi ve peri bacası manzarası."], ["Derinkuyu Yeraltı Şehri", "tarih", 300, 2.0, "Sekiz katlı antik yeraltı yerleşimi."], ["Avanos Çömlek Atölyeleri & Testi Kebabı", "gastronomi", 150, 2.5, "Kızılırmak kiliyle çömlek deneyimi ve yöresel mutfak."]]},
-    {"plate": 51, "id": "nigde", "name": "Niğde", "region": "İç Anadolu", "lat": 37.9667, "lon": 34.6833, "has_airport": false, "has_train": true, "cost_index": 0.80, "description": "Aladağlar Milli Parkı, Gümüşler Manastırı ve Roma Havuzu ile Kapadokya'nın güney kapısı.", "highlights": [["Aladağlar Milli Parkı", "doga", 80, 3.5, "Türkiye'nin en görkemli dağ yürüyüşü ve tırmanış parkurları."], ["Gümüşler Manastırı", "tarih", 120, 2.0, "Gülümseyen Meryem Ana freskiyle ünlü kaya manastırı."], ["Tyana Su Kemerleri ve Roma Havuzu", "tarih", 0, 1.5, "Antik döneme ait su kemerleri ve berrak antik havuz."], ["Narlıgöl Krater Gölü", "doga", 0, 2.0, "Kalp şeklindeki termal volkanik göl."]]},
-    {"plate": 52, "id": "ordu", "name": "Ordu", "region": "Karadeniz", "lat": 40.9839, "lon": 37.8764, "has_airport": true, "has_train": false, "cost_index": 0.88, "description": "Boztepe teleferiği, Perşembe Yaylası menderesleri ve Yason Burnu ile Karadeniz incisi.", "highlights": [["Boztepe Teleferik", "doga", 180, 2.0, "Şehir merkezinden 500 metre yüksekliğe deniz manzaralı çıkış."], ["Perşembe Yaylası ve Menderesler", "doga", 0, 3.5, "Kıvrımlı akarsuları ve yayla gölüyle eşsiz doğa manzarası."], ["Yason Burnu Yarımadası", "kultur", 0, 2.0, "Tarihi kilise, deniz feneri ve gün batımı noktası."], ["Ulugöl Tabiat Parkı", "doga", 60, 2.5, "Gölköy'de sakin orman yürüyüşü ve fotoğraf rotası."]]},
-    {"plate": 53, "id": "rize", "name": "Rize", "region": "Karadeniz", "lat": 41.0201, "lon": 40.5234, "has_airport": true, "has_train": false, "cost_index": 0.92, "description": "Ayder, Pokut, Zilkale, Fırtına Deresi ve uçsuz bucaksız çay bahçeleriyle yeşil cennet.", "highlights": [["Ayder Yaylası ve Gelintülü Şelalesi", "doga", 80, 3.0, "Kaçkar Dağları eteklerinde kaplıca ve yayla keyfi."], ["Zilkale ve Palovit Şelalesi", "tarih", 120, 3.0, "Fırtına Vadisi'nde sarp kayalığa kurulu masalsı kale ve gür şelale."], ["Pokut ve Sal Yaylaları", "doga", 0, 3.5, "Bulut denizinin üzerinde otantik ahşap yayla evleri."], ["Çay Bahçeleri ve Rize Kavurması", "gastronomi", 0, 2.0, "Çeçeva (Haremtepe) çay terasları ve muhlama tadımı."]]},
-    {"plate": 54, "id": "sakarya", "name": "Sakarya", "region": "Marmara", "lat": 40.7569, "lon": 30.3783, "has_airport": false, "has_train": true, "cost_index": 0.92, "description": "Sapanca Gölü, Acarlar Longozu, Taraklı ve ıslama köftesiyle haftasonu gözdesi.", "highlights": [["Sapanca Gölü Sahili", "doga", 0, 3.0, "Göl kenarında yürüyüş, kano ve huzurlu kahvaltı."], ["Acarlar Longozu", "doga", 60, 2.5, "Su zambaklarıyla kaplı Türkiye'nin tek parça en büyük longoz ormanı."], ["Taraklı Tarihi Evleri", "kultur", 0, 2.5, "Sakin şehir unvanlı cumbalı Osmanlı konakları."], ["Justinianus (Beşköprü) & Islama Köfte", "gastronomi", 0, 1.5, "Bizans taş köprüsü ve meşhur Sakarya ıslama köftesi."]]},
-    {"plate": 55, "id": "samsun", "name": "Samsun", "region": "Karadeniz", "lat": 41.2867, "lon": 36.3300, "has_airport": true, "has_train": true, "cost_index": 0.90, "description": "19 Mayıs'ın şehri, Bandırma Vapuru, Şahinkaya Kanyonu ve Bafra pidesiyle Karadeniz merkezi.", "highlights": [["Bandırma Vapuru ve Milli Mücadele Parkı", "tarih", 60, 2.0, "Kurtuluş Savaşı'nın başlangıcını anlatan anıt müze."], ["Şahinkaya Kanyonu", "doga", 150, 3.5, "Vezirköprü'de Kızılırmak üzerinde tekne turu ve doğa."], ["Amisos Tepesi ve Amazon Köyü", "kultur", 80, 2.0, "Teleferikle çıkılan antik tümülüsler ve deniz manzarası."], ["Kızılırmak Deltası Kuş Cenneti & Bafra Pidesi", "gastronomi", 0, 3.0, "UNESCO aday sulak alan ve çıtır Samsun pidesi."]]},
-    {"plate": 56, "id": "siirt", "name": "Siirt", "region": "Güneydoğu Anadolu", "lat": 37.9333, "lon": 41.9500, "has_airport": true, "has_train": true, "cost_index": 0.78, "description": "Botan Vadisi, Tillo Işık Hadisesi, büryanı ve fıstığıyla köklü kültür şehri.", "highlights": [["Botan Vadisi Milli Parkı (Rasıl Hacar)", "doga", 0, 3.0, "Delikli Taş seyir noktasından derin Botan kanyonu manzarası."], ["Tillo Kalesi Cam Teras ve Müze", "kultur", 60, 2.5, "İbrahim Hakkı Hazretleri'nin astronomi mirası ve ışık hadisesi."], ["Veysel Karani Türbesi", "kultur", 0, 1.5, "Bölgenin en çok ziyaret edilen manevi durağı."], ["Siirt Büryanı, Perde Pilavı ve Fıstık", "gastronomi", 0, 1.5, "Bölgeye özgü enfes sofra lezzetleri."]]},
-    {"plate": 57, "id": "sinop", "name": "Sinop", "region": "Karadeniz", "lat": 42.0231, "lon": 35.1531, "has_airport": true, "has_train": false, "cost_index": 0.88, "description": "Türkiye'nin en kuzey ucu İnceburun, Hamsilos Fiyordu, Tarihi Cezaevi ve mantısıyla mutlu şehir.", "highlights": [["Tarihi Sinop Cezaevi", "tarih", 150, 2.0, "Edebiyata ve şarkılara konu olmuş Anadolu'nun Alkatraz'ı."], ["Hamsilos Koyu ve Akliman", "doga", 60, 2.5, "Doğal fiyort görünümüyle Türkiye'de tek koy."], ["Erfelek Tatlıca Şelaleleri", "doga", 80, 3.0, "Art arda sıralanmış 28 küçük şelaleden oluşan doğa yürüyüşü."], ["İnceburun Feneri & Sinop Mantısı", "gastronomi", 0, 2.0, "En kuzey noktası ziyareti ve cevizli-yoğurtlu Sinop mantısı."]]},
-    {"plate": 58, "id": "sivas", "name": "Sivas", "region": "İç Anadolu", "lat": 39.7477, "lon": 37.0179, "has_airport": true, "has_train": true, "cost_index": 0.84, "description": "Divriği Ulu Camii, Kongre Binası, YHT erişimi ve köftesiyle Cumhuriyet kenti.", "highlights": [["Divriği Ulu Camii ve Darüşşifası", "tarih", 0, 3.0, "UNESCO Dünya Mirası listesindeki taş işçiliği şaheseri."], ["Atatürk Kongre ve Etnografya Müzesi", "tarih", 0, 2.0, "4 Eylül 1919 Sivas Kongresi'nin yapıldığı tarihi bina."], ["Çifte Minareli ve Gök Medrese", "kultur", 60, 2.0, "Selçuklu döneminin zarif taş ve çini süslemeli medreseleri."], ["Gökpınar Gölü ve Sivas Köftesi", "doga", 80, 3.0, "Gürün'de akvaryum berraklığında turkuaz göl ve yöresel lezzetler."]]},
-    {"plate": 59, "id": "tekirdag", "name": "Tekirdağ", "region": "Marmara", "lat": 40.9833, "lon": 27.5167, "has_airport": true, "has_train": true, "cost_index": 0.92, "description": "Uçmakdere yamaç paraşütü, Şarköy sahilleri, Rakoczi Müzesi ve köftesiyle Trakya kıyısı.", "highlights": [["Uçmakdere ve Ganos Dağları", "doga", 0, 3.0, "Marmara Denizi'ne bakan virajlı doğa yolu ve yamaç paraşütü."], ["Rakoczi Müzesi ve Namık Kemal Evi", "kultur", 60, 2.0, "Tarihi Macar prensinin evi ve vatan şairinin anı evi."], ["Şarköy Sahili ve Mürefte", "deniz", 0, 3.0, "Mavi bayraklı uzun kumsal ve bağ rotası."], ["Tekirdağ Köftesi ve Hayrabolu Tatlısı", "gastronomi", 0, 1.5, "Meşhur köfte, acı sos ve tahinli tatlı keyfi."]]},
-    {"plate": 60, "id": "tokat", "name": "Tokat", "region": "Karadeniz", "lat": 40.3167, "lon": 36.5500, "has_airport": true, "has_train": false, "cost_index": 0.82, "description": "Ballıca Mağarası, Taşhan, yazmacılık sanatı ve Tokat kebabıyla saklı kültür hazinesi.", "highlights": [["Ballıca Mağarası", "doga", 120, 2.5, "Soğan sarkıtlarıyla dünyaca ünlü 3,5 milyon yıllık dev mağara."], ["Taşhan (Voyvoda Han) ve Sulusokak", "kultur", 0, 2.5, "900 adımda 900 yıllık tarih ve el baskısı yazma atölyeleri."], ["Tokat Kalesi ve Saat Kulesi", "tarih", 0, 1.5, "Yeşilırmak vadisine hakim sarp kaya kalesi."], ["Tokat Kebabı ve Zile Pekmezi", "gastronomi", 0, 1.5, "Özel dikey ocakta pişen sebzeli Tokat kebabı."]]},
-    {"plate": 61, "id": "trabzon", "name": "Trabzon", "region": "Karadeniz", "lat": 41.0027, "lon": 39.7168, "has_airport": true, "has_train": false, "cost_index": 0.94, "description": "Sümela Manastırı, Uzungöl, sisli yaylaları ve zengin Karadeniz mutfağıyla doğa harikası.", "highlights": [["Sümela Manastırı", "tarih", 350, 3.0, "Altındere Vadisi'nde sarp kayalığa kurulu tarihi manastır."], ["Uzungöl Tabiat Parkı", "doga", 80, 3.5, "Çam ormanlarıyla çevrili göl kenarı yürüyüşü."], ["Atatürk Köşkü ve Ayasofya", "kultur", 100, 2.5, "Çam korusu içinde köşk ve Geç Bizans mimarisi."], ["Boztepe & Akçaabat Köftesi", "gastronomi", 50, 2.0, "Semaverde çay, tereyağlı kuymak ve Akçaabat köftesi."]]},
-    {"plate": 62, "id": "tunceli", "name": "Tunceli", "region": "Doğu Anadolu", "lat": 39.1079, "lon": 39.5401, "has_airport": false, "has_train": false, "cost_index": 0.80, "description": "Munzur Vadisi, Ovacık gözeleri ve el değmemiş doğasıyla ekoturizm cenneti.", "highlights": [["Munzur Vadisi Milli Parkı", "doga", 0, 3.5, "Buz gibi berrak Munzur Çayı boyunca yürüyüş ve rafting."], ["Munzur Gözeleri", "doga", 0, 2.5, "Ovacık'ta kayalardan fışkıran kırk kaynak su."], ["Pertek Kalesi", "tarih", 0, 2.0, "Keban Baraj Gölü ortasında adaya dönüşen tarihi kale."], ["Pülümür Vadisi ve Ağlayan Kayalar", "doga", 0, 2.5, "Doğal şelale duvarları ve serin vadi rotası."]]},
-    {"plate": 63, "id": "sanliurfa", "name": "Şanlıurfa", "region": "Güneydoğu Anadolu", "lat": 37.1674, "lon": 38.7955, "has_airport": true, "has_train": false, "cost_index": 0.90, "description": "Tarihin sıfır noktası Göbeklitepe, Balıklıgöl, Halfeti ve sıra geceleriyle peygamberler şehri.", "highlights": [["Göbeklitepe Ören Yeri", "tarih", 450, 3.0, "UNESCO mirası 12.000 yıllık dünyanın bilinen en eski tapınak kompleksi."], ["Balıklıgöl ve Urfa Kalesi", "kultur", 0, 2.5, "Kutsal sazan balıkları, Rizvaniye Camii ve tarihi çarşı."], ["Halfeti Saklı Cennet Tekne Turu", "doga", 250, 3.5, "Fırat suları altındaki batık cami minaresi ve siyah gül."], ["Harran Kubbe Evleri ve Sıra Gecesi", "gastronomi", 100, 3.0, "Konik kerpiç evler, çiğ köfte ve şıllık tatlısı."]]},
-    {"plate": 64, "id": "usak", "name": "Uşak", "region": "Ege", "lat": 38.6823, "lon": 29.4082, "has_airport": true, "has_train": true, "cost_index": 0.82, "description": "Ulubey Kanyonu, Karun Hazineleri ve Clandras Köprüsü ile İç Ege'nin sürprizi.", "highlights": [["Ulubey Kanyonu ve Cam Teras", "doga", 80, 2.5, "Dünyanın en büyük kanyon sistemlerinden birine cam terastan bakış."], ["Uşak Arkeoloji Müzesi (Karun Hazineleri)", "kultur", 150, 2.0, "Kanatlı Denizatı Broşu ve Lidya hazineleri."], ["Clandras Köprüsü", "tarih", 0, 1.5, "2500 yıllık Frig dönemi taş köprüsü ve şelale."], ["Blaundus Antik Kenti", "tarih", 0, 2.0, "Üç yanı kanyonla çevrili etkileyici antik kent."]]},
-    {"plate": 65, "id": "van", "name": "Van", "region": "Doğu Anadolu", "lat": 38.4891, "lon": 43.4089, "has_airport": true, "has_train": true, "cost_index": 0.88, "description": "Van Gölü, Akdamar Adası, Van Kalesi ve dünyaca ünlü kahvaltısıyla Doğu'nun incisi.", "highlights": [["Akdamar Adası ve Kutsal Haç Kilisesi", "tarih", 280, 3.5, "Van Gölü ortasında baharda badem çiçekleriyle bezeli ada kilisesi."], ["Van Kalesi ve Van Kedi Villası", "kultur", 120, 2.5, "Urartu başkenti Tuşpa kalesi ve farklı göz renkli Van kedileri."], ["Muradiye Şelalesi", "doga", 60, 2.0, "Asma köprü manzaralı görkemli şelale."], ["Meşhur Van Kahvaltısı", "gastronomi", 0, 2.0, "Otlu peynir, murtuğa, kavut ve bal-kaymaklı dev kahvaltı sofrası."]]},
-    {"plate": 66, "id": "yozgat", "name": "Yozgat", "region": "İç Anadolu", "lat": 39.8181, "lon": 34.8147, "has_airport": false, "has_train": true, "cost_index": 0.78, "description": "Türkiye'nin ilk milli parkı Çamlık, Sarıkaya Roma Hamamı ve YHT durağı.", "highlights": [["Yozgat Çamlığı Milli Parkı", "doga", 60, 2.5, "1958'de ilan edilen Türkiye'nin ilk milli parkı."], ["Sarıkaya Roma Hamamı (Basilica Therma)", "tarih", 80, 2.0, "2000 yıldır sıcak su akıtan antik Roma termal yapısı."], ["Çapanoğlu Camii ve Saat Kulesi", "kultur", 0, 1.5, "18. yüzyıl barok Osmanlı mimarisi ve şehir merkezi."], ["Testi Kebabı ve Arabaşı", "gastronomi", 0, 1.5, "Yozgat'a özgü yöresel lezzetler."]]},
-    {"plate": 67, "id": "zonguldak", "name": "Zonguldak", "region": "Karadeniz", "lat": 41.4564, "lon": 31.7987, "has_airport": true, "has_train": true, "cost_index": 0.84, "description": "Gökgöl Mağarası, Maden Müzesi, Cehennemağzı ve yemyeşil Karadeniz koyları.", "highlights": [["Gökgöl Mağarası", "doga", 100, 2.0, "3 milyon yıllık yürünebilir renkli sarkıt-dikit mağarası."], ["Zonguldak Maden Müzesi", "kultur", 60, 2.0, "Türkiye'nin ilk maden müzesi ve gerçek kömür ocağı deneyimi."], ["Cehennemağzı Mağaraları", "tarih", 100, 1.5, "Ereğli'de Herkül mitolojisine konu olmuş antik mağaralar."], ["Filyos Antik Kenti (Tios) ve Sahili", "deniz", 0, 2.5, "Karadeniz kıyısında kazıları süren antik liman kenti."]]},
-    {"plate": 68, "id": "aksaray", "name": "Aksaray", "region": "İç Anadolu", "lat": 38.3687, "lon": 34.0370, "has_airport": false, "has_train": false, "cost_index": 0.82, "description": "Ihlara Vadisi, Sultanhanı Kervansarayı ve Hasan Dağı ile Kapadokya'nın batı kapısı.", "highlights": [["Ihlara Vadisi", "doga", 350, 3.5, "Melendiz Çayı boyunca kaya oyma kiliselerle dolu 14 km kanyon."], ["Selime Katedrali", "tarih", 150, 2.0, "Kapadokya'nın en büyük kaya oyma manastır kompleksi."], ["Sultanhanı Kervansarayı", "tarih", 100, 1.5, "Anadolu'nun en büyük Selçuklu İpek Yolu kervansarayı."], ["Tuz Gölü Gün Batımı", "doga", 0, 1.5, "Ayna gibi yansıma veren bembeyaz tuz düzlüğü."]]},
-    {"plate": 69, "id": "bayburt", "name": "Bayburt", "region": "Karadeniz", "lat": 40.2552, "lon": 40.2249, "has_airport": false, "has_train": false, "cost_index": 0.78, "description": "Baksı Müzesi, Bayburt Kalesi ve Aydıntepe Yeraltı Şehri ile sanat ve tarih kenti.", "highlights": [["Baksı Müzesi", "kultur", 150, 2.5, "Çoruh Vadisi'ne bakan Avrupa Konseyi Müze Ödüllü çağdaş sanat müzesi."], ["Bayburt Kalesi", "tarih", 0, 1.5, "Çinimaçin Kalesi olarak bilinen sarp kayalık kale."], ["Aydıntepe Yeraltı Şehri", "tarih", 60, 1.5, "Tüf kayaya oyulmuş 3000 yıllık yeraltı tünelleri."], ["Çoruh Nehri Kıyısı ve Dede Korkut", "kultur", 0, 1.5, "Şehir merkezi yürüyüşü ve yöresel lor dolması."]]},
-    {"plate": 70, "id": "karaman", "name": "Karaman", "region": "İç Anadolu", "lat": 37.1759, "lon": 33.2287, "has_airport": false, "has_train": true, "cost_index": 0.80, "description": "Türkçenin başkenti, Taşkale Tahıl Ambarları, İncesu Mağarası ve YHT bağlantısı.", "highlights": [["Taşkale Tahıl Ambarları ve Manazan Mağaraları", "tarih", 0, 3.0, "Kaya yüzüne oyulmuş yüzlerce doğal soğuk hava ambarı."], ["İncesu Mağarası", "doga", 80, 1.5, "Sarkıt, dikit ve traverten havuzlarıyla uzun mağara."], ["Karaman Kalesi ve Hatuniye Medresesi", "kultur", 0, 2.0, "Karamanoğulları döneminin zarif taş eserleri."], ["Binbirkilise Ören Yeri", "tarih", 0, 2.5, "Karadağ eteklerinde erken Bizans dönemi taş yapıları."]]},
-    {"plate": 71, "id": "kirikkale", "name": "Kırıkkale", "region": "İç Anadolu", "lat": 39.8468, "lon": 33.5153, "has_airport": false, "has_train": true, "cost_index": 0.80, "description": "Çeşnigir Kanyonu, Silah Sanayi Müzesi ve Kızılırmak kıyısıyla Ankara'ya komşu şehir.", "highlights": [["Çeşnigir Kanyonu ve Tarihi Köprü", "doga", 0, 2.5, "Selçuklu taş köprüsü, cam teras ve Kızılırmak kanyonu."], ["Sulu Mağara", "doga", 50, 1.5, "Keskin'de doğal galerileri olan serin mağara."], ["Silah Sanayi Müzesi", "kultur", 0, 1.5, "Osmanlı'dan Cumhuriyet'e savunma sanayii koleksiyonu."], ["Hasandede ve Celal Bayar Parkı", "doga", 0, 1.5, "Kızılırmak kenarında dinlenme alanı."]]},
-    {"plate": 72, "id": "batman", "name": "Batman", "region": "Güneydoğu Anadolu", "lat": 37.8812, "lon": 41.1351, "has_airport": true, "has_train": true, "cost_index": 0.82, "description": "Hasankeyf, Malabadi Köprüsü ve Dicle Vadisi ile Mezopotamya mirası.", "highlights": [["Hasankeyf ve Zeynel Bey Türbesi", "tarih", 120, 3.0, "Taşınan tarihi anıtlar, yeni müze ve Dicle tekne turu."], ["Malabadi Köprüsü", "tarih", 0, 1.5, "Dünyanın en geniş kemerli taş köprülerinden Artuklu şaheseri."], ["Mor Kiryakus Manastırı", "kultur", 0, 1.5, "Beşiri'de restore edilmiş tarihi Süryani manastırı."], ["Batman Şam Böreği ve Kaburga Dolması", "gastronomi", 0, 1.5, "Yöresel Güneydoğu mutfağı deneyimi."]]},
-    {"plate": 73, "id": "sirnak", "name": "Şırnak", "region": "Güneydoğu Anadolu", "lat": 37.5164, "lon": 42.4611, "has_airport": true, "has_train": false, "cost_index": 0.78, "description": "Cizre'nin kadim tarihi, Mem u Zin, Kırmızı Medrese ve Cehennem Deresi Kanyonu.", "highlights": [["Cizre Ulu Camii ve Kırmızı Medrese", "tarih", 0, 2.0, "El-Cezeri'nin izlerini taşıyan kadim Cizre eserleri."], ["Mem u Zin Türbesi", "kultur", 0, 1.5, "Mezopotamya'nın ünlü aşk destanının anıt mekanı."], ["Kasrik Boğazı", "doga", 0, 2.0, "Kaya kabartmaları ve tarihi köprü kalıntılarıyla doğal geçit."], ["Cehennem Deresi Kanyonu", "doga", 0, 2.5, "İdil'de el değmemiş vadi ve doğa manzarası."]]},
-    {"plate": 74, "id": "bartin", "name": "Bartın", "region": "Karadeniz", "lat": 41.6344, "lon": 32.3375, "has_airport": false, "has_train": false, "cost_index": 0.90, "description": "Çeşm-i Cihan Amasra, Güzelcehisar Lav Sütunları ve İnkumu Plajı ile masalsı sahil.", "highlights": [["Amasra Kalesi ve Kemere Köprüsü", "tarih", 0, 3.0, "İki koyu kucaklayan yarımada, Çekiciler Çarşısı ve balık restoranları."], ["Güzelcehisar Lav Sütunları", "doga", 50, 2.0, "80 milyon yıllık volkanik bazalt sütunları ve ahşap seyir iskelesi."], ["İnkumu Plajı", "deniz", 0, 2.5, "3 kilometrelik uzun Karadeniz kumsalı."], ["Amasra Salatası ve Taze Balık", "gastronomi", 0, 1.5, "Otuz çeşit sebzeyle yapılan meşhur Amasra salatası."]]},
-    {"plate": 75, "id": "ardahan", "name": "Ardahan", "region": "Doğu Anadolu", "lat": 41.1105, "lon": 42.7022, "has_airport": false, "has_train": false, "cost_index": 0.78, "description": "Çıldır Gölü'nün kuzeyi, Şeytan Kalesi ve yüksek yaylalarıyla serin sınır şehri.", "highlights": [["Şeytan Kalesi", "tarih", 0, 2.5, "Çıldır'da üç yanı uçurum kayalık üzerindeki gizemli ortaçağ kalesi."], ["Çıldır Gölü (Akçakale Adası)", "doga", 0, 3.0, "Kışın buz üstünde kızak, yazın sakin göl kıyısı."], ["Ardahan Kalesi ve Kura Nehri", "tarih", 0, 1.5, "Kanuni döneminden kalma surlar ve nehir manzarası."], ["Yalnızçam Kayak Merkezi & Damal", "doga", 0, 2.5, "Sarıçam ormanları arasında kayak ve doğa yürüyüşü."]]},
-    {"plate": 76, "id": "igdir", "name": "Iğdır", "region": "Doğu Anadolu", "lat": 39.9237, "lon": 44.0450, "has_airport": true, "has_train": false, "cost_index": 0.78, "description": "Ağrı Dağı'nın en net manzarası, Tuzluca Tuz Mağaraları ve Gökkuşağı Tepeleri.", "highlights": [["Tuzluca Tuz Terapi Mağaraları", "doga", 100, 2.5, "Şifalı havasıyla geniş yeraltı kaya tuzu galerileri."], ["Gökkuşağı Tepeleri", "doga", 0, 2.0, "Kızıl, sarı ve kahverengi mineral katmanlı renkli tepeler."], ["Ağrı Dağı Panoramik Ovası", "doga", 0, 1.5, "Doğu'nun Çukurova'sından heybetli Ağrı Dağı görünümü."], ["Ejder Kervansarayı", "tarih", 0, 1.5, "İpek Yolu üzerindeki tarihi Selçuklu kervansarayı."]]},
-    {"plate": 77, "id": "yalova", "name": "Yalova", "region": "Marmara", "lat": 40.6500, "lon": 29.2667, "has_airport": false, "has_train": false, "cost_index": 0.96, "description": "Yürüyen Köşk, Termal kaplıcaları, Sudüşen Şelalesi ve Karaca Arboretumu ile yeşil kaçamak.", "highlights": [["Yürüyen Köşk", "tarih", 60, 1.5, "Atatürk'ün çınar dalı kesilmesin diye raylarla kaydırttığı tarihi köşk."], ["Yalova Termal Kaplıcaları", "doga", 200, 3.0, "Botanik bahçe içinde tarihi sıcak su hamamları."], ["Sudüşen Şelalesi", "doga", 50, 2.0, "Üvezpınar üzerinden ulaşılan serin orman şelalesi."], ["Karaca Arboretumu", "doga", 100, 2.0, "Binlerce bitki türüne ev sahipliği yapan canlı ağaç müzesi."]]},
-    {"plate": 78, "id": "karabuk", "name": "Karabük (Safranbolu)", "region": "Karadeniz", "lat": 41.2061, "lon": 32.6204, "has_airport": false, "has_train": true, "cost_index": 0.90, "description": "UNESCO Dünya Mirası Safranbolu evleri, Kristal Teras ve Yenice Ormanları.", "highlights": [["Safranbolu Tarihi Çarşı ve Konaklar", "tarih", 0, 3.5, "UNESCO mirası Osmanlı sivil mimarisi, Cinci Han ve Arasta."], ["Tokatlı Kanyonu ve Kristal Cam Teras", "doga", 120, 2.0, "80 metre yüksekten kanyon manzarası ve İncekaya Su Kemeri."], ["Bulak Mencilis Mağarası", "doga", 90, 2.0, "Türkiye'nin en uzun mağaralarından biri."], ["Safranbolu Lokumu ve Safran Çayı", "gastronomi", 0, 1.5, "Dünyaca ünlü hafif lokum ve safranlı lezzetler."]]},
-    {"plate": 79, "id": "kilis", "name": "Kilis", "region": "Güneydoğu Anadolu", "lat": 36.7184, "lon": 37.1212, "has_airport": false, "has_train": false, "cost_index": 0.78, "description": "Ravanda Kalesi, Oylum Höyük ve meşhur Kilis tavası ile sakin gastronomi durağı.", "highlights": [["Ravanda Kalesi", "tarih", 0, 2.0, "Polateli'nde yüksek tepeye kurulu tarihi kale."], ["Oylum Höyük", "tarih", 0, 1.5, "Bölgenin en büyük arkeolojik höyüklerinden biri."], ["Tarihi Kilis Evleri ve Tekye Camii", "kultur", 0, 2.0, "Kesme taşlı geleneksel sokaklar ve eski hamamlar."], ["Kilis Tavası ve Cennet Çamuru", "gastronomi", 0, 1.5, "Bol fıstıklı tatlı ve odun fırınında Kilis tavası."]]},
-    {"plate": 80, "id": "osmaniye", "name": "Osmaniye", "region": "Akdeniz", "lat": 37.0742, "lon": 36.2478, "has_airport": false, "has_train": true, "cost_index": 0.80, "description": "Karatepe-Aslantaş Açık Hava Müzesi, Kastabala ve yer fıstığıyla Çukurova'nın doğusu.", "highlights": [["Karatepe-Aslantaş Açık Hava Müzesi", "tarih", 150, 2.5, "Hitit hiyerogliflerinin çözülmesini sağlayan çift dilli yazıtlar."], ["Kastabala (Hierapolis) Antik Kenti", "tarih", 0, 2.0, "Sütunlu cadde, antik tiyatro ve Bodrumkale."], ["Karaçay Şelalesi", "doga", 0, 2.0, "Amanos eteklerinde yürüyüş parkuru ve şelale."], ["Zorkun Yaylası ve Osmaniye Yer Fıstığı", "gastronomi", 0, 2.0, "Serin yaz yaylası ve taze kavrulmuş yer fıstığı."]]},
-    {"plate": 81, "id": "duzce", "name": "Düzce", "region": "Karadeniz", "lat": 40.8438, "lon": 31.1565, "has_airport": false, "has_train": false, "cost_index": 0.86, "description": "Güzeldere ve Samandere şelaleleri, Efteni Gölü ve Akçakoca sahiliyle doğa rotası.", "highlights": [["Güzeldere Şelalesi Tabiat Parkı", "doga", 80, 2.5, "120 metre yükseklikten dökülen şelale ve orman içi ahşap yürüyüş."], ["Samandere Şelalesi Tabiat Anıtı", "doga", 60, 2.0, "Cadı Kazanı ve kayın ormanlarıyla tescilli tabiat anıtı."], ["Akçakoca Ceneviz Kalesi ve Plajı", "deniz", 0, 2.5, "UNESCO geçici listesindeki kıyı kalesi ve plaj."], ["Efteni Gölü ve Konuralp Antik Tiyatrosu", "tarih", 0, 2.5, "Kuş gözlem gölü ve Batı Karadeniz'in antik tiyatrosu."]]}
+    {
+      "plate": 1,
+      "id": "adana",
+      "name": "Adana",
+      "region": "Akdeniz",
+      "lat": 37.0,
+      "lon": 35.3213,
+      "has_airport": true,
+      "has_train": true,
+      "cost_index": 0.92,
+      "description": "Taş Köprü, Seyhan Baraj Gölü ve dünyaca ünlü kebap kültürüyle Çukurova'nın kalbi.",
+      "highlights": [
+        [
+          "Taş Köprü",
+          "tarih",
+          0,
+          1.5,
+          "Roma döneminden günümüze ulaşan ve hâlâ kullanılan tarihi köprü."
+        ],
+        [
+          "Sabancı Merkez Camii",
+          "kultur",
+          0,
+          1.5,
+          "Seyhan Nehri kıyısında altı minareli görkemli cami."
+        ],
+        [
+          "Varda (Alman) Köprüsü",
+          "doga",
+          0,
+          2.0,
+          "Karaisalı'da kanyon üzerine kurulu ikonik taş demiryolu viyadüğü."
+        ],
+        [
+          "Tarihi Kazancılar Çarşısı & Kebap",
+          "gastronomi",
+          0,
+          2.0,
+          "Geleneksel Adana kebabı, şalgam ve bici bici tadımı."
+        ]
+      ],
+      "local_dishes": [
+        "Zırh Kıyması Adana Kebabı",
+        "Şalgam & Ciğer",
+        "Şırdan",
+        "Bici Bici & Halka Tatlısı"
+      ]
+    },
+    {
+      "plate": 2,
+      "id": "adiyaman",
+      "name": "Adıyaman",
+      "region": "Güneydoğu Anadolu",
+      "lat": 37.7648,
+      "lon": 38.2786,
+      "has_airport": true,
+      "has_train": false,
+      "cost_index": 0.8,
+      "description": "UNESCO mirası Nemrut Dağı'ndaki dev heykelleri ve Kommagene tarihiyle eşsiz şehir.",
+      "highlights": [
+        [
+          "Nemrut Dağı Milli Parkı",
+          "tarih",
+          350,
+          3.5,
+          "Gün doğumu ve gün batımında dev antik tanrı heykelleri."
+        ],
+        [
+          "Cendere Köprüsü",
+          "tarih",
+          0,
+          1.5,
+          "Roma İmparatoru Septimius Severus döneminden antik taş köprü."
+        ],
+        [
+          "Arsameia Antik Kenti",
+          "tarih",
+          120,
+          2.0,
+          "Kommagene Krallığı'nın yazlık başkenti ve kaya yazıtları."
+        ],
+        [
+          "Karakuş Tümülüsü",
+          "tarih",
+          0,
+          1.0,
+          "Kommagene kraliyet kadınlarına ait anıt mezar ve sütunlar."
+        ]
+      ],
+      "local_dishes": [
+        "Adıyaman Çiğ Köftesi",
+        "İçli Köfte & Kavurmalı Hıtap",
+        "Besni Tavası",
+        "Şıllık Tatlısı"
+      ]
+    },
+    {
+      "plate": 3,
+      "id": "afyonkarahisar",
+      "name": "Afyonkarahisar",
+      "region": "Ege",
+      "lat": 38.7507,
+      "lon": 30.5567,
+      "has_airport": true,
+      "has_train": true,
+      "cost_index": 0.85,
+      "description": "Termal kaplıcaları, Frig Vadisi, görkemli kalesi ve gastronomi şehri unvanıyla ünlü.",
+      "highlights": [
+        [
+          "Afyonkarahisar Kalesi",
+          "tarih",
+          60,
+          2.0,
+          "226 metre yüksekliğindeki volkanik kaya üzerine kurulu kale."
+        ],
+        [
+          "Frig Vadisi ve Ayazini",
+          "tarih",
+          0,
+          3.0,
+          "Kaya oyma antik yerleşimler, kiliseler ve yürüyüş rotaları."
+        ],
+        [
+          "Tarihi Afyon Konakları ve Ulu Cami",
+          "kultur",
+          0,
+          2.0,
+          "Ahşap direkli Selçuklu camisi ve restore edilmiş konaklar."
+        ],
+        [
+          "Sucuk, Kaymak ve Lokum Çarşısı",
+          "gastronomi",
+          0,
+          1.5,
+          "UNESCO gastronomi şehrinin yöresel lezzet durakları."
+        ]
+      ],
+      "local_dishes": [
+        "Afyon Sucuğu",
+        "Manda Kaymaklı Ekmek Kadayıfı",
+        "Keşkek & Sakala Çarpan Çorbası",
+        "Afyon Lokumu"
+      ]
+    },
+    {
+      "plate": 4,
+      "id": "agri",
+      "name": "Ağrı",
+      "region": "Doğu Anadolu",
+      "lat": 39.7191,
+      "lon": 43.0503,
+      "has_airport": true,
+      "has_train": false,
+      "cost_index": 0.78,
+      "description": "Türkiye'nin zirvesi Ağrı Dağı ve masalsı İshak Paşa Sarayı'na ev sahipliği yapan doğu kapısı.",
+      "highlights": [
+        [
+          "İshak Paşa Sarayı",
+          "tarih",
+          200,
+          2.5,
+          "Doğubayazıt'ta Osmanlı, Selçuklu ve Fars mimarisinin başyapıtı."
+        ],
+        [
+          "Ağrı Dağı Seyir Noktası",
+          "doga",
+          0,
+          2.0,
+          "5137 metre yüksekliğindeki efsanevi zirvenin panoramik manzarası."
+        ],
+        [
+          "Meteor Çukuru",
+          "doga",
+          0,
+          1.5,
+          "Dünyanın en büyük ikinci göktaşı çukuru."
+        ],
+        [
+          "Nuh'un Gemisi İz Alanı",
+          "kultur",
+          0,
+          1.5,
+          "Telçeker köyü yakınlarında doğal jeolojik oluşum."
+        ]
+      ],
+      "local_dishes": [
+        "Abdigör Köftesi",
+        "Ağrı Gevrek & Selekeli",
+        "Hengel",
+        "Hasude Tatlısı"
+      ]
+    },
+    {
+      "plate": 5,
+      "id": "amasya",
+      "name": "Amasya",
+      "region": "Karadeniz",
+      "lat": 40.6499,
+      "lon": 35.8353,
+      "has_airport": true,
+      "has_train": true,
+      "cost_index": 0.84,
+      "description": "Yeşilırmak kıyısındaki Yalıboyu evleri ve Kral Kaya Mezarları ile Şehzadeler Şehri.",
+      "highlights": [
+        [
+          "Kral Kaya Mezarları",
+          "tarih",
+          150,
+          2.0,
+          "Harşena Dağı eteklerine oyulmuş Pontus krallarına ait anıt mezarlar."
+        ],
+        [
+          "Yalıboyu Evleri ve Yeşilırmak",
+          "kultur",
+          0,
+          2.0,
+          "Irmak kenarına dizili tarihi Osmanlı konakları."
+        ],
+        [
+          "Amasya Kalesi (Harşena)",
+          "tarih",
+          80,
+          1.5,
+          "Şehri ve vadiyi kuşbakışı gören tarihi kale."
+        ],
+        [
+          "Şehzadeler Müzesi",
+          "kultur",
+          60,
+          1.5,
+          "Amasya'da valilik yapmış Osmanlı şehzadelerinin sergisi."
+        ]
+      ],
+      "local_dishes": [
+        "Amasya Çöreği",
+        "Bakla Dolması",
+        "Keşkek",
+        "Toyga Çorbası & Elma Tatlısı"
+      ]
+    },
+    {
+      "plate": 6,
+      "id": "ankara",
+      "name": "Ankara",
+      "region": "İç Anadolu",
+      "lat": 39.9334,
+      "lon": 32.8597,
+      "has_airport": true,
+      "has_train": true,
+      "cost_index": 1.0,
+      "description": "Anıtkabir, müzeleri, tarihi kalesi ve Cumhuriyet mirasıyla Türkiye'nin başkenti.",
+      "highlights": [
+        [
+          "Anıtkabir",
+          "tarih",
+          0,
+          2.5,
+          "Gazi Mustafa Kemal Atatürk'ün anıt mezarı ve Kurtuluş Savaşı Müzesi."
+        ],
+        [
+          "Anadolu Medeniyetleri Müzesi",
+          "kultur",
+          250,
+          2.5,
+          "Hitit, Frig ve Paleolitik dönemlerin eşsiz arkeoloji koleksiyonu."
+        ],
+        [
+          "Ankara Kalesi ve Hamamönü",
+          "tarih",
+          0,
+          2.5,
+          "Tarihi Ankara sokakları, antikacılar ve geleneksel konaklar."
+        ],
+        [
+          "Atakule ve Kuğulu Park",
+          "doga",
+          120,
+          2.0,
+          "Şehri 360 derece gören seyir kulesi ve keyifli yürüyüş parkı."
+        ]
+      ],
+      "local_dishes": [
+        "Ankara Tavası",
+        "Beypazarı Güveci & Yaprak Sarması",
+        "Aspava & Yaprak Döner",
+        "Beypazarı Kurusu"
+      ]
+    },
+    {
+      "plate": 7,
+      "id": "antalya",
+      "name": "Antalya",
+      "region": "Akdeniz",
+      "lat": 36.8969,
+      "lon": 30.7133,
+      "has_airport": true,
+      "has_train": false,
+      "cost_index": 1.15,
+      "description": "Turkuaz koyları, antik kentleri ve Kaleiçi sokaklarıyla Akdeniz'in turizm başkenti.",
+      "highlights": [
+        [
+          "Kaleiçi ve Hadrian Kapısı",
+          "tarih",
+          0,
+          2.5,
+          "Osmanlı ve Roma izlerini taşıyan tarihi dar sokaklar."
+        ],
+        [
+          "Düden Şelalesi",
+          "doga",
+          120,
+          2.0,
+          "Falezlerden denize dökülen doğal şelale manzarası."
+        ],
+        [
+          "Konyaaltı Plajı",
+          "deniz",
+          0,
+          3.0,
+          "Beydağları manzaralı uzun sahil şeridi."
+        ],
+        [
+          "Aspendos Antik Tiyatrosu",
+          "tarih",
+          350,
+          2.5,
+          "Akustiğiyle dünyaca ünlü Roma tiyatrosu."
+        ]
+      ],
+      "local_dishes": [
+        "Tahinli Antalya Piyazı",
+        "Şiş Köfte",
+        "Hibeş",
+        "Yanıksı Dondurma & Kabak Tatlısı"
+      ]
+    },
+    {
+      "plate": 8,
+      "id": "artvin",
+      "name": "Artvin",
+      "region": "Karadeniz",
+      "lat": 41.1828,
+      "lon": 41.8183,
+      "has_airport": true,
+      "has_train": false,
+      "cost_index": 0.85,
+      "description": "Karagöl'ü, Şavşat yaylaları ve yemyeşil vadileriyle doğa tutkunlarının cenneti.",
+      "highlights": [
+        [
+          "Borçka Karagöl Tabiat Parkı",
+          "doga",
+          80,
+          3.0,
+          "Zümrüt yeşili ormanların yansıdığı heyelan set gölü."
+        ],
+        [
+          "Şavşat Karagöl ve Yaylalar",
+          "doga",
+          80,
+          3.0,
+          "Sakin şehir Şavşat'ın ahşap evleri ve yüksek yaylaları."
+        ],
+        [
+          "Mençuna Şelalesi",
+          "doga",
+          50,
+          2.5,
+          "Arhavi'de çifte köprüler sonrası ulaşılan yüksek şelale."
+        ],
+        [
+          "Atatepe Seyir Terası",
+          "kultur",
+          0,
+          1.5,
+          "Çoruh Vadisi'ne hakim panoramik seyir noktası."
+        ]
+      ],
+      "local_dishes": [
+        "Cağ Kebabı & Kuymak",
+        "Silor (Siron)",
+        "Laz Böreği",
+        "Karalahana Sarması & Mısır Ekmeği"
+      ]
+    },
+    {
+      "plate": 9,
+      "id": "aydin",
+      "name": "Aydın",
+      "region": "Ege",
+      "lat": 37.856,
+      "lon": 27.8416,
+      "has_airport": false,
+      "has_train": true,
+      "cost_index": 0.98,
+      "description": "Kuşadası, Didim, Afrodisias antik kenti ve zeytinlikleriyle Ege'nin bereketli ili.",
+      "highlights": [
+        [
+          "Afrodisias Antik Kenti",
+          "tarih",
+          300,
+          3.0,
+          "UNESCO Dünya Mirası listesindeki heykelcilik merkezi antik kent."
+        ],
+        [
+          "Didim Apollon Tapınağı",
+          "tarih",
+          200,
+          2.0,
+          "Antik dünyanın en büyük kehanet tapınaklarından biri."
+        ],
+        [
+          "Dilek Yarımadası Milli Parkı",
+          "doga",
+          100,
+          3.5,
+          "Kuşadası'nda berrak koylar ve yürüyüş parkurları."
+        ],
+        [
+          "Güvercinada Kalesi",
+          "deniz",
+          0,
+          1.5,
+          "Kuşadası'nın simgesi tarihi deniz kalesi."
+        ]
+      ],
+      "local_dishes": [
+        "Aydın Pidesi (Yuvarlama)",
+        "Paşa Böreği",
+        "Çine Köftesi",
+        "İncir Uyutması"
+      ]
+    },
+    {
+      "plate": 10,
+      "id": "balikesir",
+      "name": "Balıkesir",
+      "region": "Marmara",
+      "lat": 39.6484,
+      "lon": 27.8826,
+      "has_airport": true,
+      "has_train": true,
+      "cost_index": 0.98,
+      "description": "Ayvalık, Cunda Adası, Kaz Dağları ve iki denize kıyısıyla huzurlu tatil rotası.",
+      "highlights": [
+        [
+          "Cunda Adası ve Taş Sokaklar",
+          "kultur",
+          0,
+          3.0,
+          "Tarihi Rum evleri, Taksiyarhis Kilisesi ve sahil restoranları."
+        ],
+        [
+          "Şeytan Sofrası",
+          "doga",
+          60,
+          1.5,
+          "Ayvalık adalarına hakim unutulmaz gün batımı tepesi."
+        ],
+        [
+          "Kaz Dağları Milli Parkı",
+          "doga",
+          100,
+          3.5,
+          "Yüksek oksijenli ormanlar, Hasanboğuldu ve Sütüven şelaleleri."
+        ],
+        [
+          "Ayvalık Tostu & Ege Mezeleri",
+          "gastronomi",
+          0,
+          1.5,
+          "Zeytinyağlı Ege mutfağı ve sakızlı dondurma deneyimi."
+        ]
+      ],
+      "local_dishes": [
+        "Balıkesir Kaymaklısı",
+        "Höşmerim",
+        "Tirit & Bigadiç Güveci",
+        "Ayvalık Tostu & Zeytinyağlılar"
+      ]
+    },
+    {
+      "plate": 11,
+      "id": "bilecik",
+      "name": "Bilecik",
+      "region": "Marmara",
+      "lat": 40.1451,
+      "lon": 29.9799,
+      "has_airport": false,
+      "has_train": true,
+      "cost_index": 0.82,
+      "description": "Osmanlı Devleti'nin kuruluş toprakları Söğüt ve Şeyh Edebali Türbesi ile tarih kenti.",
+      "highlights": [
+        [
+          "Şeyh Edebali Türbesi",
+          "tarih",
+          0,
+          1.5,
+          "Osmanlı'nın manevi kurucusunun huzurlu türbe kompleksi."
+        ],
+        [
+          "Söğüt Ertuğrul Gazi Türbesi",
+          "tarih",
+          0,
+          2.0,
+          "Osmanlı Beyliği'nin ilk başkenti Söğüt'teki tarihi ziyaret noktası."
+        ],
+        [
+          "Harmankaya Kanyonu",
+          "doga",
+          0,
+          2.5,
+          "Doğa yürüyüşü ve fotoğrafçılık için etkileyici kanyon."
+        ],
+        [
+          "Osmanlı Padişahları Tarih Şeridi",
+          "kultur",
+          0,
+          1.5,
+          "Açık hava tarih müzesi ve seyir alanı."
+        ]
+      ],
+      "local_dishes": [
+        "Bıldırcın Kebabı",
+        "Büzme Tatlısı",
+        "Nohutlu Mantı",
+        "Bozüyük Mercimekli Mantı & Pazaryeri Helvası"
+      ]
+    },
+    {
+      "plate": 12,
+      "id": "bingol",
+      "name": "Bingöl",
+      "region": "Doğu Anadolu",
+      "lat": 38.8855,
+      "lon": 40.4983,
+      "has_airport": true,
+      "has_train": false,
+      "cost_index": 0.78,
+      "description": "Yüzen Adaları, Hesarek Kayak Merkezi ve doğal yaylalarıyla sakin doğu şehri.",
+      "highlights": [
+        [
+          "Yüzen Adalar Tabiat Anıtı",
+          "doga",
+          50,
+          2.5,
+          "Solhan'da göl üzerinde hareket eden eşsiz doğal ada oluşumları."
+        ],
+        [
+          "Hesarek Kayak Merkezi",
+          "doga",
+          0,
+          3.0,
+          "Kış sezonunda kar manzarası ve kayak keyfi."
+        ],
+        [
+          "Buban Bacaları",
+          "doga",
+          0,
+          2.0,
+          "Rüzgar ve su erozyonuyla oluşmuş ilginç kaya oluşumları."
+        ],
+        [
+          "Zağ Mağaraları",
+          "tarih",
+          0,
+          2.0,
+          "Murat Nehri kenarında çok katlı kaya oyma yerleşim."
+        ]
+      ],
+      "local_dishes": [
+        "Bingöl Kavurması",
+        "Mastuva & Löl (Zerin)",
+        "Sorina Pel",
+        "Bingöl Balı & Dut Pekmezi"
+      ]
+    },
+    {
+      "plate": 13,
+      "id": "bitlis",
+      "name": "Bitlis",
+      "region": "Doğu Anadolu",
+      "lat": 38.4006,
+      "lon": 42.1095,
+      "has_airport": false,
+      "has_train": true,
+      "cost_index": 0.8,
+      "description": "Nemrut Krater Gölü, Ahlat Selçuklu Mezarlığı ve tarihi taş mimarisiyle kültür hazinesi.",
+      "highlights": [
+        [
+          "Ahlat Selçuklu Meydan Mezarlığı",
+          "tarih",
+          120,
+          2.5,
+          "Dünyanın en büyük Türk-İslam mezarlığı ve anıtsal taş işçiliği."
+        ],
+        [
+          "Nemrut Krater Gölü",
+          "doga",
+          80,
+          3.0,
+          "Soğuk ve sıcak gölleri bir arada barındıran volkanik krater."
+        ],
+        [
+          "Bitlis Kalesi ve Tarihi Çarşı",
+          "tarih",
+          0,
+          2.0,
+          "Büyük İskender döneminden kalma kale ve taş kemerli çarşı."
+        ],
+        [
+          "Büryan Kebabı Deneyimi",
+          "gastronomi",
+          0,
+          1.5,
+          "Kuyu ateşinde pişen meşhur Bitlis büryanı."
+        ]
+      ],
+      "local_dishes": [
+        "Bitlis Büryan Kebabı",
+        "Avşor Çorbası",
+        "Bitlis İçli Köftesi (Kitel)",
+        "Ciğer Taplaması"
+      ]
+    },
+    {
+      "plate": 14,
+      "id": "bolu",
+      "name": "Bolu",
+      "region": "Karadeniz",
+      "lat": 40.735,
+      "lon": 31.6061,
+      "has_airport": false,
+      "has_train": false,
+      "cost_index": 0.94,
+      "description": "Yedigöller, Abant, Gölcük ve Mengen aşçılık geleneğiyle dört mevsim doğa kaçamağı.",
+      "highlights": [
+        [
+          "Abant Gölü Milli Parkı",
+          "doga",
+          100,
+          3.0,
+          "Çam ormanlarıyla çevrili yürüyüş ve bisiklet gölü."
+        ],
+        [
+          "Yedigöller Milli Parkı",
+          "doga",
+          100,
+          3.5,
+          "Özellikle sonbaharda renk cümbüşü sunan yedi doğal göl."
+        ],
+        [
+          "Gölcük Tabiat Parkı",
+          "doga",
+          80,
+          2.0,
+          "Kartpostallık göl evi manzarasıyla sakin doğa parkı."
+        ],
+        [
+          "Göynük Tarihi Evleri",
+          "kultur",
+          0,
+          2.0,
+          "Sakin şehir unvanlı Osmanlı sivil mimarisi."
+        ]
+      ],
+      "local_dishes": [
+        "Mengen Pilavı",
+        "Abant Kebabı",
+        "Ovmaç Çorbası",
+        "Bolu Çikolatası & Saray Helvası"
+      ]
+    },
+    {
+      "plate": 15,
+      "id": "burdur",
+      "name": "Burdur",
+      "region": "Akdeniz",
+      "lat": 37.7203,
+      "lon": 30.2908,
+      "has_airport": false,
+      "has_train": true,
+      "cost_index": 0.84,
+      "description": "Salda Gölü'nün beyaz kumsalları ve Sagalassos Antik Kenti ile Göller Yöresi yıldızı.",
+      "highlights": [
+        [
+          "Salda Gölü",
+          "doga",
+          80,
+          3.0,
+          "Beyaz kumu ve turkuaz suyuyla Türkiye'nin Maldivleri."
+        ],
+        [
+          "Sagalassos Antik Kenti",
+          "tarih",
+          250,
+          3.0,
+          "Ağlasun'da hâlâ suyu akan Antoninler Çeşmesi ve dağ kenti."
+        ],
+        [
+          "İnsuyu Mağarası",
+          "doga",
+          90,
+          1.5,
+          "Sarkıt ve dikitleriyle Türkiye'nin turizme açılan ilk mağarası."
+        ],
+        [
+          "Burdur Arkeoloji Müzesi",
+          "kultur",
+          100,
+          1.5,
+          "Sagalassos ve Kibyra'dan çıkan devasa imparator heykelleri."
+        ]
+      ],
+      "local_dishes": [
+        "Burdur Şiş Köfte",
+        "Ceviz Ezmesi",
+        "Testi Kebabı",
+        "Burdur Muhallebisi"
+      ]
+    },
+    {
+      "plate": 16,
+      "id": "bursa",
+      "name": "Bursa",
+      "region": "Marmara",
+      "lat": 40.1885,
+      "lon": 29.061,
+      "has_airport": true,
+      "has_train": false,
+      "cost_index": 1.0,
+      "description": "Uludağ, Cumalıkızık, Osmanlı külliyeleri ve İskender kebabıyla Yeşil Bursa.",
+      "highlights": [
+        [
+          "Cumalıkızık Köyü",
+          "tarih",
+          0,
+          2.5,
+          "UNESCO mirası 700 yıllık Osmanlı köyü ve köy kahvaltısı."
+        ],
+        [
+          "Ulu Cami ve Koza Han",
+          "kultur",
+          0,
+          2.5,
+          "Çok kubbeli anıtsal cami ve tarihi ipek çarşısı."
+        ],
+        [
+          "Uludağ Teleferik & Milli Park",
+          "doga",
+          450,
+          3.5,
+          "Şehir merkezinden zirveye panoramik teleferik yolculuğu."
+        ],
+        [
+          "Tarihi İskender Kebap & Kestane Şekeri",
+          "gastronomi",
+          0,
+          1.5,
+          "Bursa'nın dünyaca ünlü mutfak mirası."
+        ]
+      ],
+      "local_dishes": [
+        "Tarihi Bursa İskender Kebabı",
+        "Pideli Köfte",
+        "Cantık",
+        "Kestane Şekeri & Kemalpaşa"
+      ]
+    },
+    {
+      "plate": 17,
+      "id": "canakkale",
+      "name": "Çanakkale",
+      "region": "Marmara",
+      "lat": 40.1553,
+      "lon": 26.4142,
+      "has_airport": true,
+      "has_train": false,
+      "cost_index": 0.96,
+      "description": "Gelibolu Şehitliği, Troya Antik Kenti, Bozcaada ve Assos ile tarih ve denizin buluşması.",
+      "highlights": [
+        [
+          "Gelibolu Tarihi Yarımadası ve Şehitler Abidesi",
+          "tarih",
+          0,
+          4.0,
+          "Çanakkale Destanı'nın yazıldığı anıtlar ve siperler."
+        ],
+        [
+          "Troya Antik Kenti ve Troya Müzesi",
+          "tarih",
+          350,
+          3.0,
+          "UNESCO mirası antik kent ve ödüllü modern müze."
+        ],
+        [
+          "Bozcaada",
+          "deniz",
+          150,
+          4.0,
+          "Bağları, rüzgar gülleri, kalesi ve Ayazma Plajı ile Ege adası."
+        ],
+        [
+          "Assos (Behramkale) Athena Tapınağı",
+          "tarih",
+          180,
+          2.5,
+          "Midilli manzaralı antik tapınak ve taş liman."
+        ]
+      ],
+      "local_dishes": [
+        "Sardalya Izgara & Asma Yaprağında Sardalya",
+        "Ezine Peyniri",
+        "Tumbi & Çırpma",
+        "Peynir Helvası"
+      ]
+    },
+    {
+      "plate": 18,
+      "id": "cankiri",
+      "name": "Çankırı",
+      "region": "İç Anadolu",
+      "lat": 40.6013,
+      "lon": 33.6134,
+      "has_airport": false,
+      "has_train": true,
+      "cost_index": 0.78,
+      "description": "Hititlerden kalma dev Tuz Mağarası ve Ilgaz Dağı ile keşfedilmeyi bekleyen rota.",
+      "highlights": [
+        [
+          "Çankırı Tuz Mağarası",
+          "doga",
+          100,
+          2.0,
+          "5000 yıllık devasa yeraltı kaya tuzu galerileri."
+        ],
+        [
+          "Ilgaz Dağı Milli Parkı",
+          "doga",
+          80,
+          3.0,
+          "Köknar ormanları, yürüyüş rotaları ve kış kayağı."
+        ],
+        [
+          "Taş Mescit",
+          "tarih",
+          0,
+          1.0,
+          "Selçuklu döneminden kalma şifahane ve mimari eser."
+        ],
+        [
+          "Çankırı Kalesi",
+          "tarih",
+          0,
+          1.5,
+          "Şehre hakim seyir tepesi ve tarihi kalıntılar."
+        ]
+      ],
+      "local_dishes": [
+        "Yaren Güveci",
+        "Sarımsaklı Et",
+        "Tatar Hamuru (Tutmaca)",
+        "Höşmerim & Çankırı Kaya Tuzu Lezzetleri"
+      ]
+    },
+    {
+      "plate": 19,
+      "id": "corum",
+      "name": "Çorum",
+      "region": "Karadeniz",
+      "lat": 40.5506,
+      "lon": 34.9556,
+      "has_airport": false,
+      "has_train": false,
+      "cost_index": 0.8,
+      "description": "Hitit İmparatorluğu'nun başkenti Hattuşa ve Alacahöyük ile Anadolu tarihinin kalbi.",
+      "highlights": [
+        [
+          "Hattuşa Antik Kenti ve Yazılıkaya",
+          "tarih",
+          200,
+          3.5,
+          "UNESCO mirası Hitit başkenti, Aslanlı Kapı ve açık hava tapınağı."
+        ],
+        [
+          "Alacahöyük Ören Yeri",
+          "tarih",
+          150,
+          2.0,
+          "Sfenksli Kapı ve kral mezarlarıyla antik yerleşim."
+        ],
+        [
+          "İncesu Kanyonu",
+          "doga",
+          0,
+          2.5,
+          "Kaya kabartmaları ve yürüyüş parkuruyla doğal kanyon."
+        ],
+        [
+          "Çorum Müzesi ve Leblebiciler Çarşısı",
+          "gastronomi",
+          80,
+          2.0,
+          "Hitit vazoları sergisi ve taze kavrulmuş Çorum leblebisi."
+        ]
+      ],
+      "local_dishes": [
+        "İskilip Dolması",
+        "Çorum Mantısı",
+        "Kuru Mantı & Söbelek Dolması",
+        "Taze Çorum Leblebisi"
+      ]
+    },
+    {
+      "plate": 20,
+      "id": "denizli",
+      "name": "Denizli",
+      "region": "Ege",
+      "lat": 37.7765,
+      "lon": 29.0864,
+      "has_airport": true,
+      "has_train": true,
+      "cost_index": 0.95,
+      "description": "Pamukkale travertenleri, Hierapolis ve Laodikya antik kentleriyle dünya harikası.",
+      "highlights": [
+        [
+          "Pamukkale Travertenleri ve Hierapolis",
+          "doga",
+          450,
+          4.0,
+          "Bembeyaz termal teraslar, Kleopatra Havuzu ve antik tiyatro."
+        ],
+        [
+          "Laodikya Antik Kenti",
+          "tarih",
+          250,
+          2.5,
+          "Görkemli sütunlu caddeleri ve erken dönem kilisesiyle dev antik kent."
+        ],
+        [
+          "Kaklık Mağarası",
+          "doga",
+          80,
+          1.5,
+          "Yeraltı Pamukkalesi olarak bilinen travertenli mağara."
+        ],
+        [
+          "Denizli Teleferik ve Bağbaşı Yaylası",
+          "doga",
+          120,
+          2.5,
+          "Serin yayla havası ve panoramik şehir manzarası."
+        ]
+      ],
+      "local_dishes": [
+        "Denizli Kuyu (Tandır) Kebabı",
+        "Yen Böreği",
+        "Çaput Aşı",
+        "Kale Biberi Tatarı"
+      ]
+    },
+    {
+      "plate": 21,
+      "id": "diyarbakir",
+      "name": "Diyarbakır",
+      "region": "Güneydoğu Anadolu",
+      "lat": 37.9144,
+      "lon": 40.2306,
+      "has_airport": true,
+      "has_train": true,
+      "cost_index": 0.86,
+      "description": "UNESCO mirası Surları, Hevsel Bahçeleri, On Gözlü Köprü ve zengin mutfağıyla kadim şehir.",
+      "highlights": [
+        [
+          "Diyarbakır Surları ve Hevsel Bahçeleri",
+          "tarih",
+          0,
+          2.5,
+          "Bazalt taşlı tarihi surlar ve Dicle kıyısındaki kadim bahçeler."
+        ],
+        [
+          "Hasan Paşa Hanı ve Ulu Cami",
+          "kultur",
+          0,
+          2.5,
+          "Tarihi avluda serpme kahvaltı ve Anadolu'nun en eski camilerinden biri."
+        ],
+        [
+          "On Gözlü Köprü (Dicle Köprüsü)",
+          "tarih",
+          0,
+          1.5,
+          "Dicle Nehri üzerinde gün batımı ve çay keyfi."
+        ],
+        [
+          "İçkale Müze Kompleksi",
+          "kultur",
+          150,
+          2.0,
+          "Arkeoloji müzesi ve tarihi konakların bulunduğu merkez."
+        ]
+      ],
+      "local_dishes": [
+        "Diyarbakır Ciğer Kebabı",
+        "Kaburga Dolması",
+        "Meftune",
+        "Burma Kadayıf"
+      ]
+    },
+    {
+      "plate": 22,
+      "id": "edirne",
+      "name": "Edirne",
+      "region": "Marmara",
+      "lat": 41.6771,
+      "lon": 26.5557,
+      "has_airport": false,
+      "has_train": true,
+      "cost_index": 0.9,
+      "description": "Mimar Sinan'ın ustalık eseri Selimiye Camii, Meriç Köprüsü ve tava ciğeriyle serhat şehri.",
+      "highlights": [
+        [
+          "Selimiye Camii",
+          "tarih",
+          0,
+          2.0,
+          "UNESCO mirası, Mimar Sinan'ın ustalık eseri başyapıt."
+        ],
+        [
+          "II. Bayezid Külliyesi Sağlık Müzesi",
+          "kultur",
+          150,
+          2.0,
+          "Avrupa Müze Ödüllü tarihi Osmanlı şifahanesi."
+        ],
+        [
+          "Meriç Köprüsü ve Karaağaç",
+          "doga",
+          0,
+          2.0,
+          "Tarihi taş köprü, Lozan Anıtı ve ağaçlı yollar."
+        ],
+        [
+          "Edirne Tava Ciğeri ve Badem Ezmesi",
+          "gastronomi",
+          0,
+          1.5,
+          "Şehrin meşhur lezzet durakları ve Alipaşa Çarşısı."
+        ]
+      ],
+      "local_dishes": [
+        "Edirne Tava Ciğeri",
+        "Ciğer Sarma",
+        "Badem Ezmesi",
+        "Kavala Kurabiyesi"
+      ]
+    },
+    {
+      "plate": 23,
+      "id": "elazig",
+      "name": "Elazığ",
+      "region": "Doğu Anadolu",
+      "lat": 38.681,
+      "lon": 39.2264,
+      "has_airport": true,
+      "has_train": true,
+      "cost_index": 0.82,
+      "description": "Harput Kalesi, Hazar Gölü ve kürsübaşı kültürüyle Doğu'nun köklü şehri.",
+      "highlights": [
+        [
+          "Harput Kalesi ve Harput Ulu Cami",
+          "tarih",
+          0,
+          2.5,
+          "Urartu döneminden kalma kale ve eğik minareli tarihi cami."
+        ],
+        [
+          "Hazar Gölü",
+          "doga",
+          0,
+          3.0,
+          "Tektonik göl kıyısında yürüyüş ve batık şehir manzarası."
+        ],
+        [
+          "Saklıkapı ve Kara Leylek Kanyonları",
+          "doga",
+          0,
+          3.0,
+          "Baskil'de doğa fotoğrafçılarının gözdesi kanyonlar."
+        ],
+        [
+          "Kapalı Çarşı & Orcik Tadımı",
+          "gastronomi",
+          0,
+          1.5,
+          "Cevizli sucuk (orcik), ağın leblebisi ve yöresel tatlar."
+        ]
+      ],
+      "local_dishes": [
+        "Harput Köftesi",
+        "Sırın & Gömme",
+        "Palu Tava",
+        "Orcik (Cevizli Sucuk) & Ağın Leblebisi"
+      ]
+    },
+    {
+      "plate": 24,
+      "id": "erzincan",
+      "name": "Erzincan",
+      "region": "Doğu Anadolu",
+      "lat": 39.75,
+      "lon": 39.5,
+      "has_airport": true,
+      "has_train": true,
+      "cost_index": 0.8,
+      "description": "Kemaliye Karanlık Kanyonu, Girlevik Şelalesi ve Doğu Ekspresi durağı.",
+      "highlights": [
+        [
+          "Kemaliye ve Karanlık Kanyon",
+          "doga",
+          0,
+          3.5,
+          "Fırat Nehri üzerinde sarp kayalar arasında Taş Yol ve tekne turu."
+        ],
+        [
+          "Girlevik Şelalesi",
+          "doga",
+          50,
+          2.0,
+          "Dokuz ayrı kaynaktan dökülen, kışın buz sarkıtlarına dönüşen şelale."
+        ],
+        [
+          "Ergan Dağı Kayak Merkezi",
+          "doga",
+          0,
+          3.0,
+          "Türkiye'nin en uzun kayak pistlerinden biri ve dağ manzarası."
+        ],
+        [
+          "Bakırcılar Çarşısı & Tulum Peyniri",
+          "gastronomi",
+          0,
+          1.5,
+          "El işçiliği bakır ürünler ve meşhur Erzincan tulumu."
+        ]
+      ],
+      "local_dishes": [
+        "Erzincan Tulum Peyniri",
+        "Kelecoş & Babuko",
+        "Etli Yaprak Sarma",
+        "Gasefe & Kesme Çorba"
+      ]
+    },
+    {
+      "plate": 25,
+      "id": "erzurum",
+      "name": "Erzurum",
+      "region": "Doğu Anadolu",
+      "lat": 39.9043,
+      "lon": 41.2679,
+      "has_airport": true,
+      "has_train": true,
+      "cost_index": 0.86,
+      "description": "Palandöken Kayak Merkezi, Çifte Minareli Medrese ve cağ kebabıyla Dadaşlar diyarı.",
+      "highlights": [
+        [
+          "Çifte Minareli Medrese ve Ulu Cami",
+          "tarih",
+          0,
+          2.0,
+          "Selçuklu taş işçiliğinin sembolü anıtsal medrese."
+        ],
+        [
+          "Palandöken Kayak Merkezi",
+          "doga",
+          300,
+          3.5,
+          "Toz karı ve uzun pistleriyle Türkiye'nin önde gelen kış merkezi."
+        ],
+        [
+          "Tortum Şelalesi ve Gölü",
+          "doga",
+          60,
+          3.0,
+          "48 metre yükseklikten dökülen etkileyici şelale."
+        ],
+        [
+          "Cağ Kebabı ve Kadayıf Dolması",
+          "gastronomi",
+          0,
+          1.5,
+          "Erzurum mutfağının vazgeçilmez iki lezzeti."
+        ]
+      ],
+      "local_dishes": [
+        "Oltu Cağ Kebabı",
+        "Ayran Aşı Çorbası",
+        "Lor Dolması",
+        "Kadayıf Dolması"
+      ]
+    },
+    {
+      "plate": 26,
+      "id": "eskisehir",
+      "name": "Eskişehir",
+      "region": "İç Anadolu",
+      "lat": 39.7767,
+      "lon": 30.5206,
+      "has_airport": true,
+      "has_train": true,
+      "cost_index": 0.9,
+      "description": "Odunpazarı evleri, Porsuk Çayı gondolları, Sazova Parkı ve canlı öğrenci atmosferi.",
+      "highlights": [
+        [
+          "Odunpazarı Tarihi Evleri ve OMM",
+          "kultur",
+          200,
+          3.0,
+          "Renkli Osmanlı evleri ve dünyaca ünlü modern sanat müzesi."
+        ],
+        [
+          "Porsuk Çayı ve Adalar",
+          "doga",
+          120,
+          2.0,
+          "Gondol ve bot turu yapılabilen canlı şehir içi nehir yürüyüşü."
+        ],
+        [
+          "Sazova Bilim Kültür ve Sanat Parkı",
+          "kultur",
+          100,
+          3.0,
+          "Masal Şatosu, Korsan Gemisi ve Bilim Deney Merkezi."
+        ],
+        [
+          "Çibörek ve Met Helvası",
+          "gastronomi",
+          0,
+          1.5,
+          "Tatar mutfağı mirası çıtır çibörek tadımı."
+        ]
+      ],
+      "local_dishes": [
+        "Çıtır Çibörek",
+        "Balaban Köfte",
+        "Göbete & Haşhaşlı Çörek",
+        "Met Helvası & Boza"
+      ]
+    },
+    {
+      "plate": 27,
+      "id": "gaziantep",
+      "name": "Gaziantep",
+      "region": "Güneydoğu Anadolu",
+      "lat": 37.0662,
+      "lon": 37.3833,
+      "has_airport": true,
+      "has_train": true,
+      "cost_index": 0.92,
+      "description": "Zeugma Mozaik Müzesi, baklavası, beyranı ve tarihi çarşılarıyla gastronomi başkenti.",
+      "highlights": [
+        [
+          "Zeugma Mozaik Müzesi",
+          "kultur",
+          300,
+          3.0,
+          "Çingene Kızı mozaiği ve dünyanın en zengin Roma mozaik koleksiyonu."
+        ],
+        [
+          "Bakırcılar Çarşısı ve Almacı Pazarı",
+          "alisveris",
+          0,
+          2.5,
+          "El dövmesi bakırlar, baharatlar ve Antep fıstığı çarşısı."
+        ],
+        [
+          "Rumkale ve Fırat Tekne Turu",
+          "doga",
+          250,
+          3.0,
+          "Fırat Nehri ortasında yarımada üzerine kurulu tarihi kale."
+        ],
+        [
+          "Beyran, Katmer ve Baklava Rotası",
+          "gastronomi",
+          0,
+          2.5,
+          "UNESCO gastronomi şehrinin sabah katmerden akşam kebaba lezzet şöleni."
+        ]
+      ],
+      "local_dishes": [
+        "Sabah Katmeri",
+        "Beyran Çorbası",
+        "Ali Nazik & Küşleme",
+        "Fıstıklı Antep Baklavası"
+      ]
+    },
+    {
+      "plate": 28,
+      "id": "giresun",
+      "name": "Giresun",
+      "region": "Karadeniz",
+      "lat": 40.9128,
+      "lon": 38.3895,
+      "has_airport": true,
+      "has_train": false,
+      "cost_index": 0.84,
+      "description": "Kuzalan Şelalesi, Mavi Göl, Kümbet Yaylası ve fındığın başkenti.",
+      "highlights": [
+        [
+          "Mavi Göl ve Kuzalan Şelalesi",
+          "doga",
+          60,
+          3.0,
+          "Sodalı suyuyla turkuaz parlayan göl ve yemyeşil travertenler."
+        ],
+        [
+          "Kümbet ve Kulakkaya Yaylaları",
+          "doga",
+          0,
+          3.0,
+          "Bulutların üzerinde serin Karadeniz yayla atmosferi."
+        ],
+        [
+          "Giresun Kalesi",
+          "tarih",
+          0,
+          1.5,
+          "Giresun Adası ve Karadeniz'e bakan tarihi kale parkı."
+        ],
+        [
+          "Giresun Adası Tekne Gezisi",
+          "deniz",
+          180,
+          2.0,
+          "Doğu Karadeniz'in yaşanabilir tek adası ve mitolojik kalıntılar."
+        ]
+      ],
+      "local_dishes": [
+        "Karalahana Çorbası & Diblesi",
+        "Fındıklı Burma Tatlısı",
+        "Kiraz Tuzlusu Kavurması",
+        "Giresun Pidesi"
+      ]
+    },
+    {
+      "plate": 29,
+      "id": "gumushane",
+      "name": "Gümüşhane",
+      "region": "Karadeniz",
+      "lat": 40.4603,
+      "lon": 39.4814,
+      "has_airport": false,
+      "has_train": false,
+      "cost_index": 0.78,
+      "description": "Karaca Mağarası, Limni Gölü, Torul Cam Teras ve pestil-köme diyarı.",
+      "highlights": [
+        [
+          "Karaca Mağarası",
+          "doga",
+          120,
+          2.0,
+          "Renkli sarkıt, dikit ve traverten havuzlarıyla doğa harikası mağara."
+        ],
+        [
+          "Torul Kalesi Cam Seyir Terası",
+          "doga",
+          80,
+          1.5,
+          "240 metre yükseklikte adrenalin dolu cam teras."
+        ],
+        [
+          "Limni Gölü Tabiat Parkı",
+          "doga",
+          60,
+          2.5,
+          "Zigana eteklerinde çam ormanları içi yüksek rakımlı göl."
+        ],
+        [
+          "Santa Harabeleri ve Pestil Çarşısı",
+          "gastronomi",
+          0,
+          2.5,
+          "Tarihi taş yerleşim ve yöresel pestil-köme tadımı."
+        ]
+      ],
+      "local_dishes": [
+        "Siron & Kuşburnu Çorbası",
+        "Lemis (Sac Böreği)",
+        "Mantı Çorbası",
+        "Gümüşhane Pestil & Köme"
+      ]
+    },
+    {
+      "plate": 30,
+      "id": "hakkari",
+      "name": "Hakkari",
+      "region": "Doğu Anadolu",
+      "lat": 37.5833,
+      "lon": 43.7333,
+      "has_airport": true,
+      "has_train": false,
+      "cost_index": 0.78,
+      "description": "Cilo-Sat Buzul Gölleri ve görkemli dağ silsileleriyle doğa dağcılığının zirvesi.",
+      "highlights": [
+        [
+          "Cilo-Sat Buzul Gölleri",
+          "doga",
+          0,
+          4.0,
+          "Yüksek rakımlı buzul gölleri ve dağ yürüyüşü."
+        ],
+        [
+          "Cennet-Cehennem Vadisi",
+          "doga",
+          0,
+          3.0,
+          "Bir yanda buzullar bir yanda çiçek açan vadiler."
+        ],
+        [
+          "Meydan Medresesi",
+          "tarih",
+          0,
+          1.5,
+          "18. yüzyıldan kalma iki katlı kesme taş medrese."
+        ],
+        [
+          "Zap Suyu Vadisi Seyir Noktası",
+          "doga",
+          0,
+          1.5,
+          "Sarp dağlar arasından akan Zap Suyu manzarası."
+        ]
+      ],
+      "local_dishes": [
+        "Doğaba",
+        "Kepaye (Bumbar)",
+        "Kıris",
+        "Laleped & Şemdinli Balı"
+      ]
+    },
+    {
+      "plate": 31,
+      "id": "hatay",
+      "name": "Hatay",
+      "region": "Akdeniz",
+      "lat": 36.2028,
+      "lon": 36.1601,
+      "has_airport": true,
+      "has_train": true,
+      "cost_index": 0.88,
+      "description": "Medeniyetler beşiği, Titus Tüneli, Arkeoloji Müzesi ve eşsiz künefe-meze kültürü.",
+      "highlights": [
+        [
+          "Titus Tüneli ve Beşikli Mağara",
+          "tarih",
+          150,
+          2.5,
+          "Roma döneminde dağ delinerek açılan dev mühendislik harikası."
+        ],
+        [
+          "St. Pierre Kilisesi",
+          "tarih",
+          150,
+          1.5,
+          "Dünyanın ilk mağara kiliselerinden biri."
+        ],
+        [
+          "Vakıflı Köyü ve Musa Ağacı",
+          "doga",
+          0,
+          2.0,
+          "Samandağ'da organik bahçeler ve bin yıllık çınar."
+        ],
+        [
+          "Antakya Künefesi ve Meze Sofrası",
+          "gastronomi",
+          0,
+          2.0,
+          "Tepsi kebabı, humus, zahter salatası ve közde künefe."
+        ]
+      ],
+      "local_dishes": [
+        "Közde Antakya Künefesi",
+        "Tepsi & Kağıt Kebabı",
+        "Humus, Babagannuş & Muhammara",
+        "Oruk & Zahter Salatası"
+      ]
+    },
+    {
+      "plate": 32,
+      "id": "isparta",
+      "name": "Isparta",
+      "region": "Akdeniz",
+      "lat": 37.7648,
+      "lon": 30.5566,
+      "has_airport": true,
+      "has_train": true,
+      "cost_index": 0.84,
+      "description": "Lavanta bahçeleri, gül tarlaları ve Eğirdir Gölü ile kokulu şehir.",
+      "highlights": [
+        [
+          "Kuyucak Lavanta Köyü",
+          "doga",
+          50,
+          2.5,
+          "Yaz aylarında mor tarlalar ve lavanta ürünleri."
+        ],
+        [
+          "Eğirdir Gölü ve Yeşilada",
+          "doga",
+          0,
+          3.0,
+          "Yedi renkli göl manzarası ve ada yürüyüşü."
+        ],
+        [
+          "Yazılı Kanyon Tabiat Parkı",
+          "doga",
+          80,
+          2.5,
+          "Berrak dere boyunca antik yazıtlı doğa parkuru."
+        ],
+        [
+          "Gül Ürünleri Çarşısı & Isparta Fırın Kebabı",
+          "gastronomi",
+          0,
+          1.5,
+          "Doğal gül suyu ve yöresel fırın kebabı."
+        ]
+      ],
+      "local_dishes": [
+        "Isparta Fırın Kebabı",
+        "Yalvaç Hamursuzu & Keşkek",
+        "Banak",
+        "Gül Reçeli & Kabune Pilavı"
+      ]
+    },
+    {
+      "plate": 33,
+      "id": "mersin",
+      "name": "Mersin",
+      "region": "Akdeniz",
+      "lat": 36.8121,
+      "lon": 34.6415,
+      "has_airport": true,
+      "has_train": true,
+      "cost_index": 0.92,
+      "description": "Kızkalesi, Cennet-Cehennem obrukları, uzun sahilleri ve tantunisiyle Akdeniz limanı.",
+      "highlights": [
+        [
+          "Kızkalesi",
+          "deniz",
+          150,
+          3.0,
+          "Deniz ortasındaki adacığa kurulu masalsı kale ve kumsal."
+        ],
+        [
+          "Cennet ve Cehennem Obrukları",
+          "doga",
+          180,
+          2.0,
+          "Devasa doğal çökükler ve Astım Mağarası."
+        ],
+        [
+          "Tarsus Şelalesi ve Nusret Mayın Gemisi",
+          "tarih",
+          0,
+          2.5,
+          "Tarihi Tarsus sokakları ve kültürel miras."
+        ],
+        [
+          "Mersin Tantuni ve Kerebiç",
+          "gastronomi",
+          0,
+          1.5,
+          "Sıcak tantuni ve köpüklü kerebiç tatlısı."
+        ]
+      ],
+      "local_dishes": [
+        "Mersin Tantunisi",
+        "Kerebiç (Köpüklü Tatlı)",
+        "Tarsus Humusu & Fındık Lahmacun",
+        "Cezerye"
+      ]
+    },
+    {
+      "plate": 34,
+      "id": "istanbul",
+      "name": "İstanbul",
+      "region": "Marmara",
+      "lat": 41.0082,
+      "lon": 28.9784,
+      "has_airport": true,
+      "has_train": true,
+      "cost_index": 1.3,
+      "description": "İki kıtayı birleştiren Boğaziçi, Tarihi Yarımada ve eşsiz kültür mozaiğiyle dünya metropolü.",
+      "highlights": [
+        [
+          "Sultanahmet, Ayasofya ve Topkapı Sarayı",
+          "tarih",
+          650,
+          4.0,
+          "Bizans ve Osmanlı imparatorluklarının kalbi Tarihi Yarımada."
+        ],
+        [
+          "Galata Kulesi ve İstiklal Caddesi",
+          "kultur",
+          450,
+          3.0,
+          "Panoramik Haliç manzarası ve tarihi Beyoğlu atmosferi."
+        ],
+        [
+          "Boğaziçi Vapur Turu ve Ortaköy",
+          "doga",
+          150,
+          2.5,
+          "Asya ve Avrupa arasında köprüler ve yalılar eşliğinde deniz gezisi."
+        ],
+        [
+          "Kapalıçarşı, Mısır Çarşısı ve Kadıköy",
+          "gastronomi",
+          0,
+          3.0,
+          "Tarihi çarşılar ve Anadolu Yakası lezzet durakları."
+        ]
+      ],
+      "local_dishes": [
+        "Eminönü Balık Ekmek",
+        "Sultanahmet Köftesi",
+        "Ortaköy Kumpiri & Waffle",
+        "Vefa Bozası, Türk Kahvesi & Lokum"
+      ]
+    },
+    {
+      "plate": 35,
+      "id": "izmir",
+      "name": "İzmir",
+      "region": "Ege",
+      "lat": 38.4237,
+      "lon": 27.1428,
+      "has_airport": true,
+      "has_train": true,
+      "cost_index": 1.08,
+      "description": "Kordon yürüyüşleri, Efes antik kenti, Urla bağ rotası ve Alaçatı sokaklarıyla Ege'nin incisi.",
+      "highlights": [
+        [
+          "Efes Antik Kenti",
+          "tarih",
+          450,
+          3.0,
+          "Celsus Kütüphanesi ve Büyük Tiyatro ile dünyaca ünlü antik metropol."
+        ],
+        [
+          "Saat Kulesi ve Kemeraltı Çarşısı",
+          "alisveris",
+          0,
+          2.5,
+          "İzmir'in simgesi ve tarihi hanlarla dolu çarşı."
+        ],
+        [
+          "Kordon Boyu ve Tarihi Asansör",
+          "kultur",
+          0,
+          2.0,
+          "Körfez manzaralı yürüyüş ve Dario Moreno Sokağı."
+        ],
+        [
+          "Alaçatı ve Şirince",
+          "deniz",
+          0,
+          3.5,
+          "Taş sokaklar, Ege sahilleri ve yöresel lezzetler."
+        ]
+      ],
+      "local_dishes": [
+        "Sıcak Boyoz & Yumurta",
+        "Çeşme Kumrusu",
+        "İzmir Bomba & Şambali",
+        "Zeytinyağlı Ege Mezeleri"
+      ]
+    },
+    {
+      "plate": 36,
+      "id": "kars",
+      "name": "Kars",
+      "region": "Doğu Anadolu",
+      "lat": 40.6013,
+      "lon": 43.0975,
+      "has_airport": true,
+      "has_train": true,
+      "cost_index": 0.86,
+      "description": "Doğu Ekspresi'nin final durağı, UNESCO mirası Ani Harabeleri, donan Çıldır Gölü ve Baltık mimarisi.",
+      "highlights": [
+        [
+          "Ani Ören Yeri (Ani Harabeleri)",
+          "tarih",
+          280,
+          3.5,
+          "UNESCO Dünya Mirası listesindeki 1001 Kilise Şehri ve İpek Yolu surları."
+        ],
+        [
+          "Çıldır Gölü",
+          "doga",
+          100,
+          3.5,
+          "Kışın donan gölde atlı kızak ve sarı balık keyfi, yazın serin yayla manzarası."
+        ],
+        [
+          "Kars Kalesi ve 12 Havariler Kilisesi",
+          "tarih",
+          0,
+          2.0,
+          "Şehre hakim tarihi kale, Taş Köprü ve Baltık mimarili taş sokaklar."
+        ],
+        [
+          "Kars Peynir Müzesi & Kaz Eti Sofrası",
+          "gastronomi",
+          80,
+          2.5,
+          "Dünyanın ilk tematik peynir müzesi, gravyer tadımı ve meşhur Kars kazı."
+        ]
+      ],
+      "local_dishes": [
+        "Tandırda Kars Kazı",
+        "Eski Kaşar & Gravyer Peyniri",
+        "Hangel (Kars Mantısı)",
+        "Umaç Helvası & Bal-Kaymak"
+      ]
+    },
+    {
+      "plate": 37,
+      "id": "kastamonu",
+      "name": "Kastamonu",
+      "region": "Karadeniz",
+      "lat": 41.3887,
+      "lon": 33.7827,
+      "has_airport": true,
+      "has_train": false,
+      "cost_index": 0.84,
+      "description": "Valla ve Horma kanyonları, Ilgaz Dağı ve tarihi konaklarıyla Batı Karadeniz hazinesi.",
+      "highlights": [
+        [
+          "Horma Kanyonu ve Ilıca Şelalesi",
+          "doga",
+          100,
+          3.5,
+          "Kanyon boyunca ahşap yürüyüş platformu ve doğal havuzlu şelale."
+        ],
+        [
+          "Valla Kanyonu Seyir Terası",
+          "doga",
+          80,
+          2.0,
+          "Dünyanın en derin kanyonlarından birine tepeden bakış."
+        ],
+        [
+          "Kastamonu Kalesi ve Nasrullah Meydanı",
+          "tarih",
+          0,
+          2.0,
+          "Tarihi saat kulesi, konaklar ve şadırvan."
+        ],
+        [
+          "Etli Ekmek ve Çekme Helva",
+          "gastronomi",
+          0,
+          1.5,
+          "Daday ve Kastamonu mutfağının meşhur lezzetleri."
+        ]
+      ],
+      "local_dishes": [
+        "Kastamonu Etli Ekmeği",
+        "Banduma",
+        "Tirit & Ekşili Pilav",
+        "Çekme Helva"
+      ]
+    },
+    {
+      "plate": 38,
+      "id": "kayseri",
+      "name": "Kayseri",
+      "region": "İç Anadolu",
+      "lat": 38.7312,
+      "lon": 35.4787,
+      "has_airport": true,
+      "has_train": true,
+      "cost_index": 0.9,
+      "description": "Erciyes Kayak Merkezi, Selçuklu eserleri, mantısı ve pastırmasıyla İç Anadolu merkezi.",
+      "highlights": [
+        [
+          "Erciyes Kayak Merkezi",
+          "doga",
+          350,
+          4.0,
+          "Modern teleferik hatları ve geniş pistleriyle kış sporları merkezi."
+        ],
+        [
+          "Kayseri Kalesi ve Gevher Nesibe Müzesi",
+          "tarih",
+          100,
+          2.5,
+          "Dünyanın ilk tıp fakültelerinden Selçuklu şifahanesi."
+        ],
+        [
+          "Kapuzbaşı Şelaleleri",
+          "doga",
+          80,
+          3.5,
+          "Aladağlar eteklerinde kayalardan fışkıran yedi şelale."
+        ],
+        [
+          "Kayseri Mantısı ve Pastırma Çarşısı",
+          "gastronomi",
+          0,
+          1.5,
+          "Kaşığa 40 tane sığan mantı ve tarihi çarşı alışverişi."
+        ]
+      ],
+      "local_dishes": [
+        "El Açması Kayseri Mantısı",
+        "Pastırma & Sucuk",
+        "Kayseri Yağlaması",
+        "Nevzine Tatlısı"
+      ]
+    },
+    {
+      "plate": 39,
+      "id": "kirklareli",
+      "name": "Kırklareli",
+      "region": "Marmara",
+      "lat": 41.7333,
+      "lon": 27.2167,
+      "has_airport": false,
+      "has_train": false,
+      "cost_index": 0.88,
+      "description": "İğneada Longoz Ormanları, Dupnisa Mağarası ve sakin Trakya kasabalarıyla doğa rotası.",
+      "highlights": [
+        [
+          "İğneada Longoz Ormanları Milli Parkı",
+          "doga",
+          80,
+          3.5,
+          "Avrupa'nın en büyük su basar ormanları ve kano rotası."
+        ],
+        [
+          "Dupnisa Mağarası",
+          "doga",
+          100,
+          2.0,
+          "Trakya'nın turizme açılan tek ve en görkemli mağarası."
+        ],
+        [
+          "Kıyıköy Sahili ve Aya Nikola Manastırı",
+          "deniz",
+          0,
+          2.5,
+          "Kayaya oyulmuş manastır ve iki dere arası sahil kasabası."
+        ],
+        [
+          "Hardaliye ve Trakya Köftesi",
+          "gastronomi",
+          0,
+          1.5,
+          "Coğrafi işaretli üzüm içeceği ve yerel lezzetler."
+        ]
+      ],
+      "local_dishes": [
+        "Kırklareli Köftesi",
+        "Kaçamak & Papara",
+        "Kuzu Kapama",
+        "Hardaliye & Peynir Helvası"
+      ]
+    },
+    {
+      "plate": 40,
+      "id": "kirsehir",
+      "name": "Kırşehir",
+      "region": "İç Anadolu",
+      "lat": 39.1425,
+      "lon": 34.1709,
+      "has_airport": false,
+      "has_train": false,
+      "cost_index": 0.78,
+      "description": "Ahi Evran kültürü, Cacabey Gökbilim Medresesi ve Neşet Ertaş mirasıyla ozanlar diyarı.",
+      "highlights": [
+        [
+          "Cacabey Medresesi",
+          "tarih",
+          0,
+          1.5,
+          "1272 yılında astronomi gözlemevi olarak inşa edilen Selçuklu eseri."
+        ],
+        [
+          "Ahi Evran Külliyesi ve Müzesi",
+          "kultur",
+          0,
+          2.0,
+          "Ahilik geleneğinin merkezi ve geleneksel esnaf kültürü."
+        ],
+        [
+          "Seyfe Gölü Kuş Cenneti",
+          "doga",
+          0,
+          2.5,
+          "Flamingolar ve yüzlerce kuş türüne ev sahipliği yapan sulak alan."
+        ],
+        [
+          "Neşet Ertaş Kültür Sanat Merkezi",
+          "kultur",
+          0,
+          1.5,
+          "Bozkırın Tezenesi'nin hatırasını yaşatan kültür durağı."
+        ]
+      ],
+      "local_dishes": [
+        "Kırşehir Çullaması",
+        "Çirleme & Kırşehir Köftesi",
+        "Madımak & Borani",
+        "Ahi Helvası & Kaman Cevizi"
+      ]
+    },
+    {
+      "plate": 41,
+      "id": "kocaeli",
+      "name": "Kocaeli",
+      "region": "Marmara",
+      "lat": 40.8533,
+      "lon": 29.8815,
+      "has_airport": true,
+      "has_train": true,
+      "cost_index": 0.98,
+      "description": "Maşukiye, Kartepe, Ormanya ve Seka Park ile İstanbul'a komşu doğa ve sanayi kenti.",
+      "highlights": [
+        [
+          "Ormanya Doğal Yaşam Parkı",
+          "doga",
+          0,
+          3.0,
+          "Hobbit evleri, yürüyüş parkurları ve Avrupa'nın en büyük doğal yaşam parkı."
+        ],
+        [
+          "Kartepe ve Maşukiye",
+          "doga",
+          150,
+          3.5,
+          "Sapanca Gölü manzaralı zirve, şelaleler ve kahvaltı bahçeleri."
+        ],
+        [
+          "SEKA Kağıt Müzesi ve Park",
+          "kultur",
+          0,
+          2.0,
+          "Tarihi kağıt fabrikasından dönüştürülen endüstri mirası müzesi."
+        ],
+        [
+          "Kerpe Kayalıkları",
+          "deniz",
+          0,
+          2.5,
+          "Karadeniz kıyısında dalgaların şekillendirdiği doğal kayalıklar."
+        ]
+      ],
+      "local_dishes": [
+        "İzmit Pişmaniyesi",
+        "Kandıra Yoğurdu & Hindi Dolması",
+        "Cızlama",
+        "Mancarlı Pide"
+      ]
+    },
+    {
+      "plate": 42,
+      "id": "konya",
+      "name": "Konya",
+      "region": "İç Anadolu",
+      "lat": 37.8746,
+      "lon": 32.4932,
+      "has_airport": true,
+      "has_train": true,
+      "cost_index": 0.88,
+      "description": "Mevlana Müzesi, Çatalhöyük, Sille Köyü ve etli ekmeğiyle Anadolu Selçuklu başkenti.",
+      "highlights": [
+        [
+          "Mevlana Müzesi",
+          "kultur",
+          0,
+          2.5,
+          "Yeşil Kubbe, semahane ve Mevlevi kültürünün merkezi."
+        ],
+        [
+          "Çatalhöyük Neolitik Kenti",
+          "tarih",
+          150,
+          2.5,
+          "UNESCO mirası 9000 yıllık insanlık tarihinin en eski yerleşimlerinden."
+        ],
+        [
+          "Tarihi Sille Köyü ve Tropikal Kelebek Bahçesi",
+          "doga",
+          180,
+          3.0,
+          "Taş köprülü antik köy ve binlerce kelebeğin yaşadığı dev bahçe."
+        ],
+        [
+          "Konya Etli Ekmek ve Fırın Kebabı",
+          "gastronomi",
+          0,
+          1.5,
+          "Meşhur taş fırın lezzetleri ve bamya çorbası."
+        ]
+      ],
+      "local_dishes": [
+        "Taş Fırın Etli Ekmek",
+        "Konya Fırın Kebabı",
+        "Bamya Çorbası",
+        "Saç Arası Tatlısı"
+      ]
+    },
+    {
+      "plate": 43,
+      "id": "kutahya",
+      "name": "Kütahya",
+      "region": "Ege",
+      "lat": 39.4167,
+      "lon": 29.9833,
+      "has_airport": true,
+      "has_train": true,
+      "cost_index": 0.82,
+      "description": "Aizanoi Antik Kenti, çini sanatı ve termal kaynaklarıyla sanat ve tarih şehri.",
+      "highlights": [
+        [
+          "Aizanoi Antik Kenti",
+          "tarih",
+          200,
+          3.0,
+          "Dünyanın en iyi korunmuş Zeus Tapınağı ve antik borsa binası."
+        ],
+        [
+          "Kütahya Çini Müzesi ve Germiyan Sokağı",
+          "kultur",
+          80,
+          2.0,
+          "Osmanlı çini sanatının başyapıtları ve tarihi konaklar."
+        ],
+        [
+          "Kütahya Kalesi",
+          "tarih",
+          0,
+          1.5,
+          "72 burçlu tarihi kale ve panoramik şehir manzarası."
+        ],
+        [
+          "Yoncalı Termal Kaplıcaları",
+          "doga",
+          150,
+          2.5,
+          "Şifalı sıcak sularla dinlenme molası."
+        ]
+      ],
+      "local_dishes": [
+        "Cimcik (Kütahya Mantısı)",
+        "Kütahya Tiridi",
+        "Sıkıcık Çorbası",
+        "Haşhaşlı Gözleme & Tosunum Böreği"
+      ]
+    },
+    {
+      "plate": 44,
+      "id": "malatya",
+      "name": "Malatya",
+      "region": "Doğu Anadolu",
+      "lat": 38.3552,
+      "lon": 38.3095,
+      "has_airport": true,
+      "has_train": true,
+      "cost_index": 0.84,
+      "description": "UNESCO mirası Arslantepe Höyüğü, Levent Vadisi ve dünya kayısı başkenti.",
+      "highlights": [
+        [
+          "Arslantepe Höyüğü",
+          "tarih",
+          150,
+          2.5,
+          "UNESCO Dünya Mirası listesindeki 5500 yıllık kerpiç saray kompleksi."
+        ],
+        [
+          "Levent Vadisi Seyir Terası",
+          "doga",
+          60,
+          2.5,
+          "65 milyon yıllık jeolojik kaya oluşumları ve cam teras."
+        ],
+        [
+          "Darende Somuncu Baba ve Günpınar Şelalesi",
+          "doga",
+          50,
+          3.0,
+          "Tohma Kanyonu kenarında huzurlu külliye ve şelale."
+        ],
+        [
+          "Şire Pazarı ve Kayısı Lezzetleri",
+          "gastronomi",
+          0,
+          1.5,
+          "Gün kurusu kayısı, analizli yöresel tatlar ve kağıt kebabı."
+        ]
+      ],
+      "local_dishes": [
+        "Malatya Kağıt Kebabı",
+        "Analı Kızlı",
+        "Kiraz Yaprağı Sarması",
+        "Gün Kurusu Kayısı Tatlısı"
+      ]
+    },
+    {
+      "plate": 45,
+      "id": "manisa",
+      "name": "Manisa",
+      "region": "Ege",
+      "lat": 38.6191,
+      "lon": 27.4289,
+      "has_airport": false,
+      "has_train": true,
+      "cost_index": 0.88,
+      "description": "Sardes Antik Kenti, Spil Dağı, Kula Peri Bacaları ve Şehzadeler geleneği.",
+      "highlights": [
+        [
+          "Sardes Antik Kenti",
+          "tarih",
+          200,
+          2.5,
+          "Paranın icat edildiği Lidya başkenti ve görkemli gymnasium."
+        ],
+        [
+          "Spil Dağı Milli Parkı",
+          "doga",
+          80,
+          3.0,
+          "Yılkı atları, Manisa lalesi ve serin orman yürüyüşü."
+        ],
+        [
+          "Kula Volkanik Jeoparkı (Kuladokya)",
+          "doga",
+          0,
+          2.5,
+          "UNESCO tescilli Türkiye'nin ilk jeoparkı ve peri bacaları."
+        ],
+        [
+          "Manisa Kebabı ve Mesir Macunu",
+          "gastronomi",
+          0,
+          1.5,
+          "Odun ateşinde Manisa kebabı ve tarihi şifa geleneği."
+        ]
+      ],
+      "local_dishes": [
+        "Manisa Kebabı",
+        "Akhisar Köftesi",
+        "Kula Güveci & Şevketi Bostan",
+        "Mesir Macunu & Bohça Kebabı"
+      ]
+    },
+    {
+      "plate": 46,
+      "id": "kahramanmaras",
+      "name": "Kahramanmaraş",
+      "region": "Akdeniz",
+      "lat": 37.5858,
+      "lon": 36.9371,
+      "has_airport": true,
+      "has_train": true,
+      "cost_index": 0.84,
+      "description": "Dövme dondurması, Başkonuş Yaylası, Ali Kayası ve edebiyat geleneğiyle ünlü.",
+      "highlights": [
+        [
+          "Başkonuş Yaylası",
+          "doga",
+          80,
+          3.0,
+          "Geyik üretme çiftliği ve sedir ormanlarıyla doğa parkı."
+        ],
+        [
+          "Ali Kayası Cam Teras ve Menzelet",
+          "doga",
+          70,
+          2.0,
+          "Baraj gölü ve kanyon manzaralı seyir noktası."
+        ],
+        [
+          "Tarihi Kapalı Çarşı ve Bakırcılar",
+          "alisveris",
+          0,
+          2.0,
+          "Geleneksel el sanatları, pul biber ve baharat çarşısı."
+        ],
+        [
+          "Gerçek Maraş Dondurması ve Eli Böğründe",
+          "gastronomi",
+          0,
+          1.5,
+          "Keçi sütlü dövme dondurma ve yöresel et yemekleri."
+        ]
+      ],
+      "local_dishes": [
+        "Gerçek Maraş Dövme Dondurması",
+        "Eli Böğründe (Yanyana)",
+        "Maraş Tarhanası & Ekşili Aya Sulu",
+        "Sömelek Köfte"
+      ]
+    },
+    {
+      "plate": 47,
+      "id": "mardin",
+      "name": "Mardin",
+      "region": "Güneydoğu Anadolu",
+      "lat": 37.3212,
+      "lon": 40.7245,
+      "has_airport": true,
+      "has_train": false,
+      "cost_index": 0.94,
+      "description": "Mezopotamya Ovası'na bakan taş konakları, Midyat, Dara ve masalsı abbara sokakları.",
+      "highlights": [
+        [
+          "Eski Mardin, Zinciriye Medresesi ve Abbaralar",
+          "tarih",
+          80,
+          3.5,
+          "Sarı kalker taşlı sokaklar ve Mezopotamya gün batımı manzarası."
+        ],
+        [
+          "Dara Antik Kenti",
+          "tarih",
+          150,
+          2.5,
+          "Mezopotamya'nın Efes'i sayılan yeraltı sarnıçları ve nekropol."
+        ],
+        [
+          "Deyrulzafaran Manastırı",
+          "kultur",
+          150,
+          2.0,
+          "1600 yıllık Süryani mimarisi ve kadim tarih."
+        ],
+        [
+          "Midyat Konuk Evi ve Telkari Çarşısı",
+          "alisveris",
+          60,
+          3.0,
+          "Gümüş telkari sanatı, Süryani çöreği ve badem şekeri."
+        ]
+      ],
+      "local_dishes": [
+        "Mardin Kaburga Dolması",
+        "Sembusek (Kapalı Lahmacun)",
+        "İkbebet & Kibe",
+        "Süryani Çöreği & Badem Şekeri"
+      ]
+    },
+    {
+      "plate": 48,
+      "id": "mugla",
+      "name": "Muğla (Bodrum / Marmaris / Fethiye)",
+      "region": "Ege",
+      "lat": 37.2153,
+      "lon": 28.3636,
+      "has_airport": true,
+      "has_train": false,
+      "cost_index": 1.25,
+      "description": "Bodrum, Fethiye, Marmaris, Datça ve Akyaka ile Türkiye'nin en uzun kıyı cenneti.",
+      "highlights": [
+        [
+          "Bodrum Kalesi ve Sualtı Arkeoloji Müzesi",
+          "tarih",
+          350,
+          2.5,
+          "Antik batıkların sergilendiği deniz kıyısı kalesi."
+        ],
+        [
+          "Akyaka ve Azmak Nehri",
+          "doga",
+          120,
+          2.5,
+          "Buz gibi berrak nehirde tekne turu ve sakin kasaba mimarisi."
+        ],
+        [
+          "Ölüdeniz ve Saklıkent",
+          "deniz",
+          150,
+          4.0,
+          "Turkuaz lagün ve kanyon yürüyüşü."
+        ],
+        [
+          "Knidos Antik Kenti ve Datça",
+          "tarih",
+          200,
+          3.0,
+          "Ege ve Akdeniz'in birleştiği yarımada ucunda antik kent."
+        ]
+      ],
+      "local_dishes": [
+        "Çökertme Kebabı",
+        "Kabak Çiçeği Dolması",
+        "Taze Ege Balıkları",
+        "Muğla Saraylısı"
+      ]
+    },
+    {
+      "plate": 49,
+      "id": "mus",
+      "name": "Muş",
+      "region": "Doğu Anadolu",
+      "lat": 38.7432,
+      "lon": 41.5064,
+      "has_airport": true,
+      "has_train": true,
+      "cost_index": 0.78,
+      "description": "Muş Ovası'nın laleleri, Murat Köprüsü ve Malazgirt tarihiyle kadim Anadolu kapısı.",
+      "highlights": [
+        [
+          "Tarihi Murat Köprüsü",
+          "tarih",
+          0,
+          1.5,
+          "13. yüzyıldan kalma 12 gözlü taş köprü."
+        ],
+        [
+          "Malazgirt Kalesi ve Tarihi Milli Parkı",
+          "tarih",
+          0,
+          2.5,
+          "1071 Malazgirt Zaferi'nin anısını yaşatan tarihi alan."
+        ],
+        [
+          "Muş Lalesi Ovaları (İlkbahar)",
+          "doga",
+          0,
+          2.0,
+          "Nisan-Mayıs aylarında kıpkırmızı açan doğal lale tarlaları."
+        ],
+        [
+          "Arak Manastırı ve Muş Köftesi",
+          "gastronomi",
+          0,
+          2.0,
+          "Tarihi kalıntılar ve yöresel çorti aşı ile Muş köftesi."
+        ]
+      ],
+      "local_dishes": [
+        "Muş Köftesi (Hafta Direği)",
+        "Çorti Aşı",
+        "Domatesli Lahana Dolması",
+        "Hez Dolması & Cavbelek"
+      ]
+    },
+    {
+      "plate": 50,
+      "id": "nevsehir",
+      "name": "Nevşehir (Kapadokya)",
+      "region": "İç Anadolu",
+      "lat": 38.6244,
+      "lon": 34.7239,
+      "has_airport": true,
+      "has_train": false,
+      "cost_index": 1.1,
+      "description": "Göreme, Ürgüp, Uçhisar, peri bacaları ve sıcak hava balonlarıyla Kapadokya'nın kalbi.",
+      "highlights": [
+        [
+          "Göreme Açık Hava Müzesi",
+          "tarih",
+          400,
+          2.5,
+          "UNESCO mirası kaya oyma kilise ve manastırlar."
+        ],
+        [
+          "Uçhisar Kalesi ve Aşk Vadisi",
+          "doga",
+          180,
+          2.5,
+          "Panoramik vadi ve peri bacası manzarası."
+        ],
+        [
+          "Derinkuyu Yeraltı Şehri",
+          "tarih",
+          300,
+          2.0,
+          "Sekiz katlı antik yeraltı yerleşimi."
+        ],
+        [
+          "Avanos Çömlek Atölyeleri & Testi Kebabı",
+          "gastronomi",
+          150,
+          2.5,
+          "Kızılırmak kiliyle çömlek deneyimi ve yöresel mutfak."
+        ]
+      ],
+      "local_dishes": [
+        "Çömlekte Testi Kebabı",
+        "Nevşehir Tavası",
+        "Düğü Çorbası",
+        "Ürgüp Köftür & Kabak Çekirdeği"
+      ]
+    },
+    {
+      "plate": 51,
+      "id": "nigde",
+      "name": "Niğde",
+      "region": "İç Anadolu",
+      "lat": 37.9667,
+      "lon": 34.6833,
+      "has_airport": false,
+      "has_train": true,
+      "cost_index": 0.8,
+      "description": "Aladağlar Milli Parkı, Gümüşler Manastırı ve Roma Havuzu ile Kapadokya'nın güney kapısı.",
+      "highlights": [
+        [
+          "Aladağlar Milli Parkı",
+          "doga",
+          80,
+          3.5,
+          "Türkiye'nin en görkemli dağ yürüyüşü ve tırmanış parkurları."
+        ],
+        [
+          "Gümüşler Manastırı",
+          "tarih",
+          120,
+          2.0,
+          "Gülümseyen Meryem Ana freskiyle ünlü kaya manastırı."
+        ],
+        [
+          "Tyana Su Kemerleri ve Roma Havuzu",
+          "tarih",
+          0,
+          1.5,
+          "Antik döneme ait su kemerleri ve berrak antik havuz."
+        ],
+        [
+          "Narlıgöl Krater Gölü",
+          "doga",
+          0,
+          2.0,
+          "Kalp şeklindeki termal volkanik göl."
+        ]
+      ],
+      "local_dishes": [
+        "Niğde Tavası",
+        "Söğürme & Mazaklı Köftesi",
+        "Mangır Çorbası",
+        "Kaymak Tatlısı & Niğde Gazozu"
+      ]
+    },
+    {
+      "plate": 52,
+      "id": "ordu",
+      "name": "Ordu",
+      "region": "Karadeniz",
+      "lat": 40.9839,
+      "lon": 37.8764,
+      "has_airport": true,
+      "has_train": false,
+      "cost_index": 0.88,
+      "description": "Boztepe teleferiği, Perşembe Yaylası menderesleri ve Yason Burnu ile Karadeniz incisi.",
+      "highlights": [
+        [
+          "Boztepe Teleferik",
+          "doga",
+          180,
+          2.0,
+          "Şehir merkezinden 500 metre yüksekliğe deniz manzaralı çıkış."
+        ],
+        [
+          "Perşembe Yaylası ve Menderesler",
+          "doga",
+          0,
+          3.5,
+          "Kıvrımlı akarsuları ve yayla gölüyle eşsiz doğa manzarası."
+        ],
+        [
+          "Yason Burnu Yarımadası",
+          "kultur",
+          0,
+          2.0,
+          "Tarihi kilise, deniz feneri ve gün batımı noktası."
+        ],
+        [
+          "Ulugöl Tabiat Parkı",
+          "doga",
+          60,
+          2.5,
+          "Gölköy'de sakin orman yürüyüşü ve fotoğraf rotası."
+        ]
+      ],
+      "local_dishes": [
+        "Ordu Yağlısı (Pide)",
+        "Melocan (Diken Ucu) Kavurması",
+        "Galdirik & Sakarca Mıhlaması",
+        "Fındıklı Burgu Tatlısı"
+      ]
+    },
+    {
+      "plate": 53,
+      "id": "rize",
+      "name": "Rize",
+      "region": "Karadeniz",
+      "lat": 41.0201,
+      "lon": 40.5234,
+      "has_airport": true,
+      "has_train": false,
+      "cost_index": 0.92,
+      "description": "Ayder, Pokut, Zilkale, Fırtına Deresi ve uçsuz bucaksız çay bahçeleriyle yeşil cennet.",
+      "highlights": [
+        [
+          "Ayder Yaylası ve Gelintülü Şelalesi",
+          "doga",
+          80,
+          3.0,
+          "Kaçkar Dağları eteklerinde kaplıca ve yayla keyfi."
+        ],
+        [
+          "Zilkale ve Palovit Şelalesi",
+          "tarih",
+          120,
+          3.0,
+          "Fırtına Vadisi'nde sarp kayalığa kurulu masalsı kale ve gür şelale."
+        ],
+        [
+          "Pokut ve Sal Yaylaları",
+          "doga",
+          0,
+          3.5,
+          "Bulut denizinin üzerinde otantik ahşap yayla evleri."
+        ],
+        [
+          "Çay Bahçeleri ve Rize Kavurması",
+          "gastronomi",
+          0,
+          2.0,
+          "Çeçeva (Haremtepe) çay terasları ve muhlama tadımı."
+        ]
+      ],
+      "local_dishes": [
+        "Tereyağlı Rize Muhlaması",
+        "Rize Kavurması",
+        "Karalahana Sarması",
+        "Laz Böreği & Rize Çayı"
+      ]
+    },
+    {
+      "plate": 54,
+      "id": "sakarya",
+      "name": "Sakarya",
+      "region": "Marmara",
+      "lat": 40.7569,
+      "lon": 30.3783,
+      "has_airport": false,
+      "has_train": true,
+      "cost_index": 0.92,
+      "description": "Sapanca Gölü, Acarlar Longozu, Taraklı ve ıslama köftesiyle haftasonu gözdesi.",
+      "highlights": [
+        [
+          "Sapanca Gölü Sahili",
+          "doga",
+          0,
+          3.0,
+          "Göl kenarında yürüyüş, kano ve huzurlu kahvaltı."
+        ],
+        [
+          "Acarlar Longozu",
+          "doga",
+          60,
+          2.5,
+          "Su zambaklarıyla kaplı Türkiye'nin tek parça en büyük longoz ormanı."
+        ],
+        [
+          "Taraklı Tarihi Evleri",
+          "kultur",
+          0,
+          2.5,
+          "Sakin şehir unvanlı cumbalı Osmanlı konakları."
+        ],
+        [
+          "Justinianus (Beşköprü) & Islama Köfte",
+          "gastronomi",
+          0,
+          1.5,
+          "Bizans taş köprüsü ve meşhur Sakarya ıslama köftesi."
+        ]
+      ],
+      "local_dishes": [
+        "Sakarya Islama Köftesi",
+        "Kabak Tatlısı (Adapazarı)",
+        "Dartılı Keşkek",
+        "Çerkez Tavuğu & Dımbıl Çorbası"
+      ]
+    },
+    {
+      "plate": 55,
+      "id": "samsun",
+      "name": "Samsun",
+      "region": "Karadeniz",
+      "lat": 41.2867,
+      "lon": 36.33,
+      "has_airport": true,
+      "has_train": true,
+      "cost_index": 0.9,
+      "description": "19 Mayıs'ın şehri, Bandırma Vapuru, Şahinkaya Kanyonu ve Bafra pidesiyle Karadeniz merkezi.",
+      "highlights": [
+        [
+          "Bandırma Vapuru ve Milli Mücadele Parkı",
+          "tarih",
+          60,
+          2.0,
+          "Kurtuluş Savaşı'nın başlangıcını anlatan anıt müze."
+        ],
+        [
+          "Şahinkaya Kanyonu",
+          "doga",
+          150,
+          3.5,
+          "Vezirköprü'de Kızılırmak üzerinde tekne turu ve doğa."
+        ],
+        [
+          "Amisos Tepesi ve Amazon Köyü",
+          "kultur",
+          80,
+          2.0,
+          "Teleferikle çıkılan antik tümülüsler ve deniz manzarası."
+        ],
+        [
+          "Kızılırmak Deltası Kuş Cenneti & Bafra Pidesi",
+          "gastronomi",
+          0,
+          3.0,
+          "UNESCO aday sulak alan ve çıtır Samsun pidesi."
+        ]
+      ],
+      "local_dishes": [
+        "Bafra & Terme Pidesi",
+        "Kaz Tiridi",
+        "Çakallı Menemeni",
+        "Bafra Nokulu"
+      ]
+    },
+    {
+      "plate": 56,
+      "id": "siirt",
+      "name": "Siirt",
+      "region": "Güneydoğu Anadolu",
+      "lat": 37.9333,
+      "lon": 41.95,
+      "has_airport": true,
+      "has_train": true,
+      "cost_index": 0.78,
+      "description": "Botan Vadisi, Tillo Işık Hadisesi, büryanı ve fıstığıyla köklü kültür şehri.",
+      "highlights": [
+        [
+          "Botan Vadisi Milli Parkı (Rasıl Hacar)",
+          "doga",
+          0,
+          3.0,
+          "Delikli Taş seyir noktasından derin Botan kanyonu manzarası."
+        ],
+        [
+          "Tillo Kalesi Cam Teras ve Müze",
+          "kultur",
+          60,
+          2.5,
+          "İbrahim Hakkı Hazretleri'nin astronomi mirası ve ışık hadisesi."
+        ],
+        [
+          "Veysel Karani Türbesi",
+          "kultur",
+          0,
+          1.5,
+          "Bölgenin en çok ziyaret edilen manevi durağı."
+        ],
+        [
+          "Siirt Büryanı, Perde Pilavı ve Fıstık",
+          "gastronomi",
+          0,
+          1.5,
+          "Bölgeye özgü enfes sofra lezzetleri."
+        ]
+      ],
+      "local_dishes": [
+        "Siirt Büryan Kebabı",
+        "Perde Pilavı",
+        "Kitel (Siirt İçli Köftesi)",
+        "Siirt Fıstığı & Rayoşu Meketip"
+      ]
+    },
+    {
+      "plate": 57,
+      "id": "sinop",
+      "name": "Sinop",
+      "region": "Karadeniz",
+      "lat": 42.0231,
+      "lon": 35.1531,
+      "has_airport": true,
+      "has_train": false,
+      "cost_index": 0.88,
+      "description": "Türkiye'nin en kuzey ucu İnceburun, Hamsilos Fiyordu, Tarihi Cezaevi ve mantısıyla mutlu şehir.",
+      "highlights": [
+        [
+          "Tarihi Sinop Cezaevi",
+          "tarih",
+          150,
+          2.0,
+          "Edebiyata ve şarkılara konu olmuş Anadolu'nun Alkatraz'ı."
+        ],
+        [
+          "Hamsilos Koyu ve Akliman",
+          "doga",
+          60,
+          2.5,
+          "Doğal fiyort görünümüyle Türkiye'de tek koy."
+        ],
+        [
+          "Erfelek Tatlıca Şelaleleri",
+          "doga",
+          80,
+          3.0,
+          "Art arda sıralanmış 28 küçük şelaleden oluşan doğa yürüyüşü."
+        ],
+        [
+          "İnceburun Feneri & Sinop Mantısı",
+          "gastronomi",
+          0,
+          2.0,
+          "En kuzey noktası ziyareti ve cevizli-yoğurtlu Sinop mantısı."
+        ]
+      ],
+      "local_dishes": [
+        "Cevizli ve Yoğurtlu Sinop Mantısı",
+        "Nokul (Üzümlü-Cevizli)",
+        "Islama & Kaşık Çıkartması",
+        "Mısır Tarhanası"
+      ]
+    },
+    {
+      "plate": 58,
+      "id": "sivas",
+      "name": "Sivas",
+      "region": "İç Anadolu",
+      "lat": 39.7477,
+      "lon": 37.0179,
+      "has_airport": true,
+      "has_train": true,
+      "cost_index": 0.84,
+      "description": "Divriği Ulu Camii, Kongre Binası, YHT erişimi ve köftesiyle Cumhuriyet kenti.",
+      "highlights": [
+        [
+          "Divriği Ulu Camii ve Darüşşifası",
+          "tarih",
+          0,
+          3.0,
+          "UNESCO Dünya Mirası listesindeki taş işçiliği şaheseri."
+        ],
+        [
+          "Atatürk Kongre ve Etnografya Müzesi",
+          "tarih",
+          0,
+          2.0,
+          "4 Eylül 1919 Sivas Kongresi'nin yapıldığı tarihi bina."
+        ],
+        [
+          "Çifte Minareli ve Gök Medrese",
+          "kultur",
+          60,
+          2.0,
+          "Selçuklu döneminin zarif taş ve çini süslemeli medreseleri."
+        ],
+        [
+          "Gökpınar Gölü ve Sivas Köftesi",
+          "doga",
+          80,
+          3.0,
+          "Gürün'de akvaryum berraklığında turkuaz göl ve yöresel lezzetler."
+        ]
+      ],
+      "local_dishes": [
+        "Sivas Köftesi",
+        "Sivas Katmeri",
+        "Peskütan Çorbası",
+        "Hingel & Madımak"
+      ]
+    },
+    {
+      "plate": 59,
+      "id": "tekirdag",
+      "name": "Tekirdağ",
+      "region": "Marmara",
+      "lat": 40.9833,
+      "lon": 27.5167,
+      "has_airport": true,
+      "has_train": true,
+      "cost_index": 0.92,
+      "description": "Uçmakdere yamaç paraşütü, Şarköy sahilleri, Rakoczi Müzesi ve köftesiyle Trakya kıyısı.",
+      "highlights": [
+        [
+          "Uçmakdere ve Ganos Dağları",
+          "doga",
+          0,
+          3.0,
+          "Marmara Denizi'ne bakan virajlı doğa yolu ve yamaç paraşütü."
+        ],
+        [
+          "Rakoczi Müzesi ve Namık Kemal Evi",
+          "kultur",
+          60,
+          2.0,
+          "Tarihi Macar prensinin evi ve vatan şairinin anı evi."
+        ],
+        [
+          "Şarköy Sahili ve Mürefte",
+          "deniz",
+          0,
+          3.0,
+          "Mavi bayraklı uzun kumsal ve bağ rotası."
+        ],
+        [
+          "Tekirdağ Köftesi ve Hayrabolu Tatlısı",
+          "gastronomi",
+          0,
+          1.5,
+          "Meşhur köfte, acı sos ve tahinli tatlı keyfi."
+        ]
+      ],
+      "local_dishes": [
+        "Tekirdağ Köftesi",
+        "Hayrabolu Tatlısı",
+        "Peynir Helvası",
+        "Cizleme & Burmalı Börek"
+      ]
+    },
+    {
+      "plate": 60,
+      "id": "tokat",
+      "name": "Tokat",
+      "region": "Karadeniz",
+      "lat": 40.3167,
+      "lon": 36.55,
+      "has_airport": true,
+      "has_train": false,
+      "cost_index": 0.82,
+      "description": "Ballıca Mağarası, Taşhan, yazmacılık sanatı ve Tokat kebabıyla saklı kültür hazinesi.",
+      "highlights": [
+        [
+          "Ballıca Mağarası",
+          "doga",
+          120,
+          2.5,
+          "Soğan sarkıtlarıyla dünyaca ünlü 3,5 milyon yıllık dev mağara."
+        ],
+        [
+          "Taşhan (Voyvoda Han) ve Sulusokak",
+          "kultur",
+          0,
+          2.5,
+          "900 adımda 900 yıllık tarih ve el baskısı yazma atölyeleri."
+        ],
+        [
+          "Tokat Kalesi ve Saat Kulesi",
+          "tarih",
+          0,
+          1.5,
+          "Yeşilırmak vadisine hakim sarp kaya kalesi."
+        ],
+        [
+          "Tokat Kebabı ve Zile Pekmezi",
+          "gastronomi",
+          0,
+          1.5,
+          "Özel dikey ocakta pişen sebzeli Tokat kebabı."
+        ]
+      ],
+      "local_dishes": [
+        "Dikey Ocakta Tokat Kebabı",
+        "Bat (Mercimekli Soğuk Meze)",
+        "Zile Kömesi & Bakla Dolması",
+        "Zile Pekmezi & Bez Sucuk"
+      ]
+    },
+    {
+      "plate": 61,
+      "id": "trabzon",
+      "name": "Trabzon",
+      "region": "Karadeniz",
+      "lat": 41.0027,
+      "lon": 39.7168,
+      "has_airport": true,
+      "has_train": false,
+      "cost_index": 0.94,
+      "description": "Sümela Manastırı, Uzungöl, sisli yaylaları ve zengin Karadeniz mutfağıyla doğa harikası.",
+      "highlights": [
+        [
+          "Sümela Manastırı",
+          "tarih",
+          350,
+          3.0,
+          "Altındere Vadisi'nde sarp kayalığa kurulu tarihi manastır."
+        ],
+        [
+          "Uzungöl Tabiat Parkı",
+          "doga",
+          80,
+          3.5,
+          "Çam ormanlarıyla çevrili göl kenarı yürüyüşü."
+        ],
+        [
+          "Atatürk Köşkü ve Ayasofya",
+          "kultur",
+          100,
+          2.5,
+          "Çam korusu içinde köşk ve Geç Bizans mimarisi."
+        ],
+        [
+          "Boztepe & Akçaabat Köftesi",
+          "gastronomi",
+          50,
+          2.0,
+          "Semaverde çay, tereyağlı kuymak ve Akçaabat köftesi."
+        ]
+      ],
+      "local_dishes": [
+        "Tereyağlı Kuymak",
+        "Akçaabat Köftesi",
+        "Sürmene Pidesi",
+        "Hamsiköy Sütlacı"
+      ]
+    },
+    {
+      "plate": 62,
+      "id": "tunceli",
+      "name": "Tunceli",
+      "region": "Doğu Anadolu",
+      "lat": 39.1079,
+      "lon": 39.5401,
+      "has_airport": false,
+      "has_train": false,
+      "cost_index": 0.8,
+      "description": "Munzur Vadisi, Ovacık gözeleri ve el değmemiş doğasıyla ekoturizm cenneti.",
+      "highlights": [
+        [
+          "Munzur Vadisi Milli Parkı",
+          "doga",
+          0,
+          3.5,
+          "Buz gibi berrak Munzur Çayı boyunca yürüyüş ve rafting."
+        ],
+        [
+          "Munzur Gözeleri",
+          "doga",
+          0,
+          2.5,
+          "Ovacık'ta kayalardan fışkıran kırk kaynak su."
+        ],
+        [
+          "Pertek Kalesi",
+          "tarih",
+          0,
+          2.0,
+          "Keban Baraj Gölü ortasında adaya dönüşen tarihi kale."
+        ],
+        [
+          "Pülümür Vadisi ve Ağlayan Kayalar",
+          "doga",
+          0,
+          2.5,
+          "Doğal şelale duvarları ve serin vadi rotası."
+        ]
+      ],
+      "local_dishes": [
+        "Babuko & Zerefet",
+        "Şir (Sarımsaklı Hamur)",
+        "Gulik (Çiriş) Otu Kavurması",
+        "Munzur Alabalığı & Dut Pekmezi"
+      ]
+    },
+    {
+      "plate": 63,
+      "id": "sanliurfa",
+      "name": "Şanlıurfa",
+      "region": "Güneydoğu Anadolu",
+      "lat": 37.1674,
+      "lon": 38.7955,
+      "has_airport": true,
+      "has_train": false,
+      "cost_index": 0.9,
+      "description": "Tarihin sıfır noktası Göbeklitepe, Balıklıgöl, Halfeti ve sıra geceleriyle peygamberler şehri.",
+      "highlights": [
+        [
+          "Göbeklitepe Ören Yeri",
+          "tarih",
+          450,
+          3.0,
+          "UNESCO mirası 12.000 yıllık dünyanın bilinen en eski tapınak kompleksi."
+        ],
+        [
+          "Balıklıgöl ve Urfa Kalesi",
+          "kultur",
+          0,
+          2.5,
+          "Kutsal sazan balıkları, Rizvaniye Camii ve tarihi çarşı."
+        ],
+        [
+          "Halfeti Saklı Cennet Tekne Turu",
+          "doga",
+          250,
+          3.5,
+          "Fırat suları altındaki batık cami minaresi ve siyah gül."
+        ],
+        [
+          "Harran Kubbe Evleri ve Sıra Gecesi",
+          "gastronomi",
+          100,
+          3.0,
+          "Konik kerpiç evler, çiğ köfte ve şıllık tatlısı."
+        ]
+      ],
+      "local_dishes": [
+        "Urfa Kebabı & Ciğer",
+        "Etsiz Çiğ Köfte",
+        "Ağzı Açık & Borani",
+        "Şıllık Tatlısı & Mırra"
+      ]
+    },
+    {
+      "plate": 64,
+      "id": "usak",
+      "name": "Uşak",
+      "region": "Ege",
+      "lat": 38.6823,
+      "lon": 29.4082,
+      "has_airport": true,
+      "has_train": true,
+      "cost_index": 0.82,
+      "description": "Ulubey Kanyonu, Karun Hazineleri ve Clandras Köprüsü ile İç Ege'nin sürprizi.",
+      "highlights": [
+        [
+          "Ulubey Kanyonu ve Cam Teras",
+          "doga",
+          80,
+          2.5,
+          "Dünyanın en büyük kanyon sistemlerinden birine cam terastan bakış."
+        ],
+        [
+          "Uşak Arkeoloji Müzesi (Karun Hazineleri)",
+          "kultur",
+          150,
+          2.0,
+          "Kanatlı Denizatı Broşu ve Lidya hazineleri."
+        ],
+        [
+          "Clandras Köprüsü",
+          "tarih",
+          0,
+          1.5,
+          "2500 yıllık Frig dönemi taş köprüsü ve şelale."
+        ],
+        [
+          "Blaundus Antik Kenti",
+          "tarih",
+          0,
+          2.0,
+          "Üç yanı kanyonla çevrili etkileyici antik kent."
+        ]
+      ],
+      "local_dishes": [
+        "Uşak Tarhana Çorbası",
+        "Alacatene & Döndürme Böreği",
+        "Demir Tatlısı",
+        "Cendere Baklavası"
+      ]
+    },
+    {
+      "plate": 65,
+      "id": "van",
+      "name": "Van",
+      "region": "Doğu Anadolu",
+      "lat": 38.4891,
+      "lon": 43.4089,
+      "has_airport": true,
+      "has_train": true,
+      "cost_index": 0.88,
+      "description": "Van Gölü, Akdamar Adası, Van Kalesi ve dünyaca ünlü kahvaltısıyla Doğu'nun incisi.",
+      "highlights": [
+        [
+          "Akdamar Adası ve Kutsal Haç Kilisesi",
+          "tarih",
+          280,
+          3.5,
+          "Van Gölü ortasında baharda badem çiçekleriyle bezeli ada kilisesi."
+        ],
+        [
+          "Van Kalesi ve Van Kedi Villası",
+          "kultur",
+          120,
+          2.5,
+          "Urartu başkenti Tuşpa kalesi ve farklı göz renkli Van kedileri."
+        ],
+        [
+          "Muradiye Şelalesi",
+          "doga",
+          60,
+          2.0,
+          "Asma köprü manzaralı görkemli şelale."
+        ],
+        [
+          "Meşhur Van Kahvaltısı",
+          "gastronomi",
+          0,
+          2.0,
+          "Otlu peynir, murtuğa, kavut ve bal-kaymaklı dev kahvaltı sofrası."
+        ]
+      ],
+      "local_dishes": [
+        "Meşhur Serpme Van Kahvaltısı",
+        "Otlu Peynir & Murtuğa",
+        "Kavut & Keledoş",
+        "İnci Kefali Izgara"
+      ]
+    },
+    {
+      "plate": 66,
+      "id": "yozgat",
+      "name": "Yozgat",
+      "region": "İç Anadolu",
+      "lat": 39.8181,
+      "lon": 34.8147,
+      "has_airport": false,
+      "has_train": true,
+      "cost_index": 0.78,
+      "description": "Türkiye'nin ilk milli parkı Çamlık, Sarıkaya Roma Hamamı ve YHT durağı.",
+      "highlights": [
+        [
+          "Yozgat Çamlığı Milli Parkı",
+          "doga",
+          60,
+          2.5,
+          "1958'de ilan edilen Türkiye'nin ilk milli parkı."
+        ],
+        [
+          "Sarıkaya Roma Hamamı (Basilica Therma)",
+          "tarih",
+          80,
+          2.0,
+          "2000 yıldır sıcak su akıtan antik Roma termal yapısı."
+        ],
+        [
+          "Çapanoğlu Camii ve Saat Kulesi",
+          "kultur",
+          0,
+          1.5,
+          "18. yüzyıl barok Osmanlı mimarisi ve şehir merkezi."
+        ],
+        [
+          "Testi Kebabı ve Arabaşı",
+          "gastronomi",
+          0,
+          1.5,
+          "Yozgat'a özgü yöresel lezzetler."
+        ]
+      ],
+      "local_dishes": [
+        "Yozgat Testi Kebabı",
+        "Arabaşı Çorbası ve Hamuru",
+        "Madımak",
+        "Parmak Çörek & İncir Uyutması"
+      ]
+    },
+    {
+      "plate": 67,
+      "id": "zonguldak",
+      "name": "Zonguldak",
+      "region": "Karadeniz",
+      "lat": 41.4564,
+      "lon": 31.7987,
+      "has_airport": true,
+      "has_train": true,
+      "cost_index": 0.84,
+      "description": "Gökgöl Mağarası, Maden Müzesi, Cehennemağzı ve yemyeşil Karadeniz koyları.",
+      "highlights": [
+        [
+          "Gökgöl Mağarası",
+          "doga",
+          100,
+          2.0,
+          "3 milyon yıllık yürünebilir renkli sarkıt-dikit mağarası."
+        ],
+        [
+          "Zonguldak Maden Müzesi",
+          "kultur",
+          60,
+          2.0,
+          "Türkiye'nin ilk maden müzesi ve gerçek kömür ocağı deneyimi."
+        ],
+        [
+          "Cehennemağzı Mağaraları",
+          "tarih",
+          100,
+          1.5,
+          "Ereğli'de Herkül mitolojisine konu olmuş antik mağaralar."
+        ],
+        [
+          "Filyos Antik Kenti (Tios) ve Sahili",
+          "deniz",
+          0,
+          2.5,
+          "Karadeniz kıyısında kazıları süren antik liman kenti."
+        ]
+      ],
+      "local_dishes": [
+        "Devrek Simidi",
+        "Uğmaç Çorbası & Malay",
+        "Zılbıt Kavurması",
+        "Beyaz Baklava & Devrek Cevizli Kömeç"
+      ]
+    },
+    {
+      "plate": 68,
+      "id": "aksaray",
+      "name": "Aksaray",
+      "region": "İç Anadolu",
+      "lat": 38.3687,
+      "lon": 34.037,
+      "has_airport": false,
+      "has_train": false,
+      "cost_index": 0.82,
+      "description": "Ihlara Vadisi, Sultanhanı Kervansarayı ve Hasan Dağı ile Kapadokya'nın batı kapısı.",
+      "highlights": [
+        [
+          "Ihlara Vadisi",
+          "doga",
+          350,
+          3.5,
+          "Melendiz Çayı boyunca kaya oyma kiliselerle dolu 14 km kanyon."
+        ],
+        [
+          "Selime Katedrali",
+          "tarih",
+          150,
+          2.0,
+          "Kapadokya'nın en büyük kaya oyma manastır kompleksi."
+        ],
+        [
+          "Sultanhanı Kervansarayı",
+          "tarih",
+          100,
+          1.5,
+          "Anadolu'nun en büyük Selçuklu İpek Yolu kervansarayı."
+        ],
+        [
+          "Tuz Gölü Gün Batımı",
+          "doga",
+          0,
+          1.5,
+          "Ayna gibi yansıma veren bembeyaz tuz düzlüğü."
+        ]
+      ],
+      "local_dishes": [
+        "Aksaray Tava",
+        "Soğanlama & Sıkma",
+        "Bamya Çorbası",
+        "Aksaray Şerbetli Pide & Kalburabastı"
+      ]
+    },
+    {
+      "plate": 69,
+      "id": "bayburt",
+      "name": "Bayburt",
+      "region": "Karadeniz",
+      "lat": 40.2552,
+      "lon": 40.2249,
+      "has_airport": false,
+      "has_train": false,
+      "cost_index": 0.78,
+      "description": "Baksı Müzesi, Bayburt Kalesi ve Aydıntepe Yeraltı Şehri ile sanat ve tarih kenti.",
+      "highlights": [
+        [
+          "Baksı Müzesi",
+          "kultur",
+          150,
+          2.5,
+          "Çoruh Vadisi'ne bakan Avrupa Konseyi Müze Ödüllü çağdaş sanat müzesi."
+        ],
+        [
+          "Bayburt Kalesi",
+          "tarih",
+          0,
+          1.5,
+          "Çinimaçin Kalesi olarak bilinen sarp kayalık kale."
+        ],
+        [
+          "Aydıntepe Yeraltı Şehri",
+          "tarih",
+          60,
+          1.5,
+          "Tüf kayaya oyulmuş 3000 yıllık yeraltı tünelleri."
+        ],
+        [
+          "Çoruh Nehri Kıyısı ve Dede Korkut",
+          "kultur",
+          0,
+          1.5,
+          "Şehir merkezi yürüyüşü ve yöresel lor dolması."
+        ]
+      ],
+      "local_dishes": [
+        "Bayburt Lor Dolması",
+        "Galacoş",
+        "Ekşi Lahana",
+        "Tel Helvası & Tatlı Çorba"
+      ]
+    },
+    {
+      "plate": 70,
+      "id": "karaman",
+      "name": "Karaman",
+      "region": "İç Anadolu",
+      "lat": 37.1759,
+      "lon": 33.2287,
+      "has_airport": false,
+      "has_train": true,
+      "cost_index": 0.8,
+      "description": "Türkçenin başkenti, Taşkale Tahıl Ambarları, İncesu Mağarası ve YHT bağlantısı.",
+      "highlights": [
+        [
+          "Taşkale Tahıl Ambarları ve Manazan Mağaraları",
+          "tarih",
+          0,
+          3.0,
+          "Kaya yüzüne oyulmuş yüzlerce doğal soğuk hava ambarı."
+        ],
+        [
+          "İncesu Mağarası",
+          "doga",
+          80,
+          1.5,
+          "Sarkıt, dikit ve traverten havuzlarıyla uzun mağara."
+        ],
+        [
+          "Karaman Kalesi ve Hatuniye Medresesi",
+          "kultur",
+          0,
+          2.0,
+          "Karamanoğulları döneminin zarif taş eserleri."
+        ],
+        [
+          "Binbirkilise Ören Yeri",
+          "tarih",
+          0,
+          2.5,
+          "Karadağ eteklerinde erken Bizans dönemi taş yapıları."
+        ]
+      ],
+      "local_dishes": [
+        "Calla Güveci",
+        "Batırık & Arabaşı",
+        "Bıldırcın Dolması",
+        "Karaman Guymak & Ermenek Helvası"
+      ]
+    },
+    {
+      "plate": 71,
+      "id": "kirikkale",
+      "name": "Kırıkkale",
+      "region": "İç Anadolu",
+      "lat": 39.8468,
+      "lon": 33.5153,
+      "has_airport": false,
+      "has_train": true,
+      "cost_index": 0.8,
+      "description": "Çeşnigir Kanyonu, Silah Sanayi Müzesi ve Kızılırmak kıyısıyla Ankara'ya komşu şehir.",
+      "highlights": [
+        [
+          "Çeşnigir Kanyonu ve Tarihi Köprü",
+          "doga",
+          0,
+          2.5,
+          "Selçuklu taş köprüsü, cam teras ve Kızılırmak kanyonu."
+        ],
+        [
+          "Sulu Mağara",
+          "doga",
+          50,
+          1.5,
+          "Keskin'de doğal galerileri olan serin mağara."
+        ],
+        [
+          "Silah Sanayi Müzesi",
+          "kultur",
+          0,
+          1.5,
+          "Osmanlı'dan Cumhuriyet'e savunma sanayii koleksiyonu."
+        ],
+        [
+          "Hasandede ve Celal Bayar Parkı",
+          "doga",
+          0,
+          1.5,
+          "Kızılırmak kenarında dinlenme alanı."
+        ]
+      ],
+      "local_dishes": [
+        "Keskin Tava",
+        "Tuvalak & Sızgıt",
+        "Madımak & Yoğurtlu Tarhana",
+        "Pelte & Kırıkkale Höşmerimi"
+      ]
+    },
+    {
+      "plate": 72,
+      "id": "batman",
+      "name": "Batman",
+      "region": "Güneydoğu Anadolu",
+      "lat": 37.8812,
+      "lon": 41.1351,
+      "has_airport": true,
+      "has_train": true,
+      "cost_index": 0.82,
+      "description": "Hasankeyf, Malabadi Köprüsü ve Dicle Vadisi ile Mezopotamya mirası.",
+      "highlights": [
+        [
+          "Hasankeyf ve Zeynel Bey Türbesi",
+          "tarih",
+          120,
+          3.0,
+          "Taşınan tarihi anıtlar, yeni müze ve Dicle tekne turu."
+        ],
+        [
+          "Malabadi Köprüsü",
+          "tarih",
+          0,
+          1.5,
+          "Dünyanın en geniş kemerli taş köprülerinden Artuklu şaheseri."
+        ],
+        [
+          "Mor Kiryakus Manastırı",
+          "kultur",
+          0,
+          1.5,
+          "Beşiri'de restore edilmiş tarihi Süryani manastırı."
+        ],
+        [
+          "Batman Şam Böreği ve Kaburga Dolması",
+          "gastronomi",
+          0,
+          1.5,
+          "Yöresel Güneydoğu mutfağı deneyimi."
+        ]
+      ],
+      "local_dishes": [
+        "Batman Şam Böreği",
+        "Perde Pilavı & Kaburga Dolması",
+        "Mumbar (Kibe)",
+        "Sason Çileği & Cevizli Sucuk"
+      ]
+    },
+    {
+      "plate": 73,
+      "id": "sirnak",
+      "name": "Şırnak",
+      "region": "Güneydoğu Anadolu",
+      "lat": 37.5164,
+      "lon": 42.4611,
+      "has_airport": true,
+      "has_train": false,
+      "cost_index": 0.78,
+      "description": "Cizre'nin kadim tarihi, Mem u Zin, Kırmızı Medrese ve Cehennem Deresi Kanyonu.",
+      "highlights": [
+        [
+          "Cizre Ulu Camii ve Kırmızı Medrese",
+          "tarih",
+          0,
+          2.0,
+          "El-Cezeri'nin izlerini taşıyan kadim Cizre eserleri."
+        ],
+        [
+          "Mem u Zin Türbesi",
+          "kultur",
+          0,
+          1.5,
+          "Mezopotamya'nın ünlü aşk destanının anıt mekanı."
+        ],
+        [
+          "Kasrik Boğazı",
+          "doga",
+          0,
+          2.0,
+          "Kaya kabartmaları ve tarihi köprü kalıntılarıyla doğal geçit."
+        ],
+        [
+          "Cehennem Deresi Kanyonu",
+          "doga",
+          0,
+          2.5,
+          "İdil'de el değmemiş vadi ve doğa manzarası."
+        ]
+      ],
+      "local_dishes": [
+        "Kutlık (İçli Köfte)",
+        "Serbidev & Perde Pilavı",
+        "Hekeheşandi",
+        "Suryaz & Meyre Tatlısı"
+      ]
+    },
+    {
+      "plate": 74,
+      "id": "bartin",
+      "name": "Bartın",
+      "region": "Karadeniz",
+      "lat": 41.6344,
+      "lon": 32.3375,
+      "has_airport": false,
+      "has_train": false,
+      "cost_index": 0.9,
+      "description": "Çeşm-i Cihan Amasra, Güzelcehisar Lav Sütunları ve İnkumu Plajı ile masalsı sahil.",
+      "highlights": [
+        [
+          "Amasra Kalesi ve Kemere Köprüsü",
+          "tarih",
+          0,
+          3.0,
+          "İki koyu kucaklayan yarımada, Çekiciler Çarşısı ve balık restoranları."
+        ],
+        [
+          "Güzelcehisar Lav Sütunları",
+          "doga",
+          50,
+          2.0,
+          "80 milyon yıllık volkanik bazalt sütunları ve ahşap seyir iskelesi."
+        ],
+        [
+          "İnkumu Plajı",
+          "deniz",
+          0,
+          2.5,
+          "3 kilometrelik uzun Karadeniz kumsalı."
+        ],
+        [
+          "Amasra Salatası ve Taze Balık",
+          "gastronomi",
+          0,
+          1.5,
+          "Otuz çeşit sebzeyle yapılan meşhur Amasra salatası."
+        ]
+      ],
+      "local_dishes": [
+        "Amasra Salatası & Taze Karadeniz Balığı",
+        "Pumpum Çorbası",
+        "Pirinçli Mantı & Yumurtalı Isbut",
+        "Tatlı Börek"
+      ]
+    },
+    {
+      "plate": 75,
+      "id": "ardahan",
+      "name": "Ardahan",
+      "region": "Doğu Anadolu",
+      "lat": 41.1105,
+      "lon": 42.7022,
+      "has_airport": false,
+      "has_train": false,
+      "cost_index": 0.78,
+      "description": "Çıldır Gölü'nün kuzeyi, Şeytan Kalesi ve yüksek yaylalarıyla serin sınır şehri.",
+      "highlights": [
+        [
+          "Şeytan Kalesi",
+          "tarih",
+          0,
+          2.5,
+          "Çıldır'da üç yanı uçurum kayalık üzerindeki gizemli ortaçağ kalesi."
+        ],
+        [
+          "Çıldır Gölü (Akçakale Adası)",
+          "doga",
+          0,
+          3.0,
+          "Kışın buz üstünde kızak, yazın sakin göl kıyısı."
+        ],
+        [
+          "Ardahan Kalesi ve Kura Nehri",
+          "tarih",
+          0,
+          1.5,
+          "Kanuni döneminden kalma surlar ve nehir manzarası."
+        ],
+        [
+          "Yalnızçam Kayak Merkezi & Damal",
+          "doga",
+          0,
+          2.5,
+          "Sarıçam ormanları arasında kayak ve doğa yürüyüşü."
+        ]
+      ],
+      "local_dishes": [
+        "Ardahan Kaz Eti & Bulgur Pilavı",
+        "Hıngal & Bişi",
+        "Katmer & Feselli",
+        "Damal Balı & Kaşar Peyniri"
+      ]
+    },
+    {
+      "plate": 76,
+      "id": "igdir",
+      "name": "Iğdır",
+      "region": "Doğu Anadolu",
+      "lat": 39.9237,
+      "lon": 44.045,
+      "has_airport": true,
+      "has_train": false,
+      "cost_index": 0.78,
+      "description": "Ağrı Dağı'nın en net manzarası, Tuzluca Tuz Mağaraları ve Gökkuşağı Tepeleri.",
+      "highlights": [
+        [
+          "Tuzluca Tuz Terapi Mağaraları",
+          "doga",
+          100,
+          2.5,
+          "Şifalı havasıyla geniş yeraltı kaya tuzu galerileri."
+        ],
+        [
+          "Gökkuşağı Tepeleri",
+          "doga",
+          0,
+          2.0,
+          "Kızıl, sarı ve kahverengi mineral katmanlı renkli tepeler."
+        ],
+        [
+          "Ağrı Dağı Panoramik Ovası",
+          "doga",
+          0,
+          1.5,
+          "Doğu'nun Çukurova'sından heybetli Ağrı Dağı görünümü."
+        ],
+        [
+          "Ejder Kervansarayı",
+          "tarih",
+          0,
+          1.5,
+          "İpek Yolu üzerindeki tarihi Selçuklu kervansarayı."
+        ]
+      ],
+      "local_dishes": [
+        "Bozbaş (Piti)",
+        "Taş Köftesi",
+        "Kelecoş & Ekşili",
+        "Iğdır Kayısısı & Omaç Helvası"
+      ]
+    },
+    {
+      "plate": 77,
+      "id": "yalova",
+      "name": "Yalova",
+      "region": "Marmara",
+      "lat": 40.65,
+      "lon": 29.2667,
+      "has_airport": false,
+      "has_train": false,
+      "cost_index": 0.96,
+      "description": "Yürüyen Köşk, Termal kaplıcaları, Sudüşen Şelalesi ve Karaca Arboretumu ile yeşil kaçamak.",
+      "highlights": [
+        [
+          "Yürüyen Köşk",
+          "tarih",
+          60,
+          1.5,
+          "Atatürk'ün çınar dalı kesilmesin diye raylarla kaydırttığı tarihi köşk."
+        ],
+        [
+          "Yalova Termal Kaplıcaları",
+          "doga",
+          200,
+          3.0,
+          "Botanik bahçe içinde tarihi sıcak su hamamları."
+        ],
+        [
+          "Sudüşen Şelalesi",
+          "doga",
+          50,
+          2.0,
+          "Üvezpınar üzerinden ulaşılan serin orman şelalesi."
+        ],
+        [
+          "Karaca Arboretumu",
+          "doga",
+          100,
+          2.0,
+          "Binlerce bitki türüne ev sahipliği yapan canlı ağaç müzesi."
+        ]
+      ],
+      "local_dishes": [
+        "Yalova Sütlüsü",
+        "Termal Sarma & Yaprak Pidesi",
+        "Pavli & Papara",
+        "Yalova Kivisi & Milföylü Börek"
+      ]
+    },
+    {
+      "plate": 78,
+      "id": "karabuk",
+      "name": "Karabük (Safranbolu)",
+      "region": "Karadeniz",
+      "lat": 41.2061,
+      "lon": 32.6204,
+      "has_airport": false,
+      "has_train": true,
+      "cost_index": 0.9,
+      "description": "UNESCO Dünya Mirası Safranbolu evleri, Kristal Teras ve Yenice Ormanları.",
+      "highlights": [
+        [
+          "Safranbolu Tarihi Çarşı ve Konaklar",
+          "tarih",
+          0,
+          3.5,
+          "UNESCO mirası Osmanlı sivil mimarisi, Cinci Han ve Arasta."
+        ],
+        [
+          "Tokatlı Kanyonu ve Kristal Cam Teras",
+          "doga",
+          120,
+          2.0,
+          "80 metre yüksekten kanyon manzarası ve İncekaya Su Kemeri."
+        ],
+        [
+          "Bulak Mencilis Mağarası",
+          "doga",
+          90,
+          2.0,
+          "Türkiye'nin en uzun mağaralarından biri."
+        ],
+        [
+          "Safranbolu Lokumu ve Safran Çayı",
+          "gastronomi",
+          0,
+          1.5,
+          "Dünyaca ünlü hafif lokum ve safranlı lezzetler."
+        ]
+      ],
+      "local_dishes": [
+        "Safranbolu Bükmesi",
+        "Perohi (Safranbolu Mantısı)",
+        "Kuyu Kebabı",
+        "Safranbolu Lokumu & Safranlı Zerde"
+      ]
+    },
+    {
+      "plate": 79,
+      "id": "kilis",
+      "name": "Kilis",
+      "region": "Güneydoğu Anadolu",
+      "lat": 36.7184,
+      "lon": 37.1212,
+      "has_airport": false,
+      "has_train": false,
+      "cost_index": 0.78,
+      "description": "Ravanda Kalesi, Oylum Höyük ve meşhur Kilis tavası ile sakin gastronomi durağı.",
+      "highlights": [
+        [
+          "Ravanda Kalesi",
+          "tarih",
+          0,
+          2.0,
+          "Polateli'nde yüksek tepeye kurulu tarihi kale."
+        ],
+        [
+          "Oylum Höyük",
+          "tarih",
+          0,
+          1.5,
+          "Bölgenin en büyük arkeolojik höyüklerinden biri."
+        ],
+        [
+          "Tarihi Kilis Evleri ve Tekye Camii",
+          "kultur",
+          0,
+          2.0,
+          "Kesme taşlı geleneksel sokaklar ve eski hamamlar."
+        ],
+        [
+          "Kilis Tavası ve Cennet Çamuru",
+          "gastronomi",
+          0,
+          1.5,
+          "Bol fıstıklı tatlı ve odun fırınında Kilis tavası."
+        ]
+      ],
+      "local_dishes": [
+        "Kilis Tavası",
+        "Oruk & Şıhıl Mahşi",
+        "Ekşili Malhıta",
+        "Cennet Çamuru (Fıstıklı Tatlı)"
+      ]
+    },
+    {
+      "plate": 80,
+      "id": "osmaniye",
+      "name": "Osmaniye",
+      "region": "Akdeniz",
+      "lat": 37.0742,
+      "lon": 36.2478,
+      "has_airport": false,
+      "has_train": true,
+      "cost_index": 0.8,
+      "description": "Karatepe-Aslantaş Açık Hava Müzesi, Kastabala ve yer fıstığıyla Çukurova'nın doğusu.",
+      "highlights": [
+        [
+          "Karatepe-Aslantaş Açık Hava Müzesi",
+          "tarih",
+          150,
+          2.5,
+          "Hitit hiyerogliflerinin çözülmesini sağlayan çift dilli yazıtlar."
+        ],
+        [
+          "Kastabala (Hierapolis) Antik Kenti",
+          "tarih",
+          0,
+          2.0,
+          "Sütunlu cadde, antik tiyatro ve Bodrumkale."
+        ],
+        [
+          "Karaçay Şelalesi",
+          "doga",
+          0,
+          2.0,
+          "Amanos eteklerinde yürüyüş parkuru ve şelale."
+        ],
+        [
+          "Zorkun Yaylası ve Osmaniye Yer Fıstığı",
+          "gastronomi",
+          0,
+          2.0,
+          "Serin yaz yaylası ve taze kavrulmuş yer fıstığı."
+        ]
+      ],
+      "local_dishes": [
+        "Kömbe & Tirşik Çorbası",
+        "Etli Kömbe & Yüksük Çorbası",
+        "Toğga",
+        "Osmaniye Yer Fıstığı & Bayram Kömbesi"
+      ]
+    },
+    {
+      "plate": 81,
+      "id": "duzce",
+      "name": "Düzce",
+      "region": "Karadeniz",
+      "lat": 40.8438,
+      "lon": 31.1565,
+      "has_airport": false,
+      "has_train": false,
+      "cost_index": 0.86,
+      "description": "Güzeldere ve Samandere şelaleleri, Efteni Gölü ve Akçakoca sahiliyle doğa rotası.",
+      "highlights": [
+        [
+          "Güzeldere Şelalesi Tabiat Parkı",
+          "doga",
+          80,
+          2.5,
+          "120 metre yükseklikten dökülen şelale ve orman içi ahşap yürüyüş."
+        ],
+        [
+          "Samandere Şelalesi Tabiat Anıtı",
+          "doga",
+          60,
+          2.0,
+          "Cadı Kazanı ve kayın ormanlarıyla tescilli tabiat anıtı."
+        ],
+        [
+          "Akçakoca Ceneviz Kalesi ve Plajı",
+          "deniz",
+          0,
+          2.5,
+          "UNESCO geçici listesindeki kıyı kalesi ve plaj."
+        ],
+        [
+          "Efteni Gölü ve Konuralp Antik Tiyatrosu",
+          "tarih",
+          0,
+          2.5,
+          "Kuş gözlem gölü ve Batı Karadeniz'in antik tiyatrosu."
+        ]
+      ],
+      "local_dishes": [
+        "Çerkez Tavuğu & Abaza Peyniri",
+        "Boşnak Böreği & Melengücceği Tatlısı",
+        "Kaldırık Dolması",
+        "Konuralp Pilavı"
+      ]
+    }
   ]
 }

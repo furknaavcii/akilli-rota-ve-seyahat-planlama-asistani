@@ -399,9 +399,14 @@ class TravelDataRepository:
                 )
             )
 
-        dishes = _CITY_SPECIFIC_DISHES.get(
-            province.id,
-            _REGION_LOCAL_DISHES.get(province.region, ("Yöresel Kebap", "Ev Yemekleri", "Yöresel Tatlı")),
+        raw_dishes = item.get("local_dishes")
+        dishes = (
+            tuple(raw_dishes)
+            if raw_dishes
+            else _CITY_SPECIFIC_DISHES.get(
+                province.id,
+                _REGION_LOCAL_DISHES.get(province.region, ("Yöresel Ana Yemek", "Ev Yemekleri", "Yöresel Tatlı")),
+            )
         )
         tips = (
             f"{city_label} için en ideal dönemler: {', '.join(_REGION_BEST_SEASONS.get(province.region, ('ilkbahar', 'sonbahar')))}.",
