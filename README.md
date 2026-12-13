@@ -4,9 +4,9 @@ Kullanıcının seçtiği şehre göre gün bazlı gezi rotası oluşturan, Tür
 
 ## Temel Özellikler
 
-- **Türkiye'nin 81 İli + Yurt Dışı Ulaşım Hesaplayıcı:** Türkiye'nin 81 ilinin tamamı arasında (hem çıkış hem hedef şehir olarak) ve 81 ilden popüler yurt dışı destinasyonlara uçak, otobüs, YHT/Doğu Ekspresi ve kişisel araç seçeneklerini Haversine mesafesi ve kürasyonlu tarifelerle karşılaştırır.
+- **Türkiye'nin 81 İli + Yurt Dışı Ulaşım & Firma Seçimi:** Türkiye'nin 81 ilinin tamamı arasında ve 81 ilden yurt dışına **AJet, Pegasus, SunExpress, THY** (havalimanı IATA kodlarıyla), **Kamil Koç, Pamukkale, Metro**, **YHT / Doğu Ekspresi** ve kişisel araç seçeneklerini ayrı ayrı karşılaştırır.
 - **Akıllı Bütçe Planlayıcı & Şehir Bulucu:** Ulaşım, konaklama, yeme-içme, müze/aktivite, şehir içi ulaşım ve %10 beklenmedik gider payını kalem kalem hesaplar; bütçe aşımı durumunda somut tasarruf önerileri üretir ve verilen bütçeye sığan şehirleri otomatik listeler.
-- **Canlı Döviz Kuru ve Hava Durumu (Çevrimdışı Yedekli):** API anahtarı gerektirmeyen ücretsiz servislerden (Open-Meteo ve ExchangeRate API) canlı hava durumu ve güncel döviz kuru çeker; internet olmadığında otomatik olarak yerel verilere geçer.
+- **Canlı Veri Katmanı (Çevrimdışı Yedekli):** API anahtarı gerektirmeyen ücretsiz servislerden **canlı hava durumu (Open-Meteo)**, **canlı döviz kuru (ExchangeRate API)** ve **gerçek otel/mekan isimleri (OpenStreetMap Overpass API)** çeker. Ayrıca yerel `.env` dosyasına opsiyonel ücretsiz `SERPAPI_KEY` tanımlandığında doğrudan **Google Flights ve Google Hotels** üzerinden gerçek zamanlı uçuş ve otel fiyatları çeker.
 - **Otel ve Mekan Öneri Motoru:** Ekonomik, orta ve lüks bütçe profillerine uygun otel ve ilgi alanlarına göre gezilecek yer önerileri sunar.
 - **Günlük Rota Planlayıcı:** Seyahat süresine göre her günü dengeli süre ve coğrafi yakınlık dikkate alınarak planlar.
 - **Rapor Dışa Aktarma:** Oluşturulan seyahat planını Markdown (`.md`) ve görsel HTML (`.html`) formatlarında kaydeder.

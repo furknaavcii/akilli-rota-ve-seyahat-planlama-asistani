@@ -70,6 +70,7 @@ class Hotel:
     district: str
     breakfast_included: bool = False
     amenities: tuple[str, ...] = ()
+    source: str = "yerel"
 
 
 @dataclass(frozen=True)
@@ -154,6 +155,8 @@ class TransportEstimate:
     season_multiplier: float
     per_person_cost_try: float
     total_cost_try: float
+    source: str = "model"
+    details: str = ""
 
 
 @dataclass

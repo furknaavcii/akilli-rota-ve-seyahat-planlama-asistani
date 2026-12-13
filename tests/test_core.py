@@ -138,6 +138,23 @@ class TestTransportCalculator(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.calc.compare_options(kars, "Kars")
 
+    def test_individual_airlines_and_preferred_provider_selection(self) -> None:
+        kars = self.repo.get_city("Kars")
+        ajet = self.calc.select_option(
+            kars, "Ankara", preferred_mode=TransportMode.UCAK, preferred_provider="AJet"
+        )
+        thy = self.calc.select_option(
+            kars, "Ankara", preferred_mode=TransportMode.UCAK, preferred_provider="THY"
+        )
+        self.assertIn("AJet", ajet.provider)
+        self.assertIn("ESB → KSY", ajet.details)
+        self.assertLess(ajet.total_cost_try, thy.total_cost_try)
+
+        kamil = self.calc.select_option(
+            kars, "Ankara", preferred_mode=TransportMode.OTOBUS, preferred_provider="Kamil Koç"
+        )
+        self.assertEqual(kamil.provider, "Kamil Koç")
+
 
 class TestBudgetPlannerAndExporter(unittest.TestCase):
     def setUp(self) -> None:
@@ -333,6 +350,75 @@ class TestLiveTravelDataClient(unittest.TestCase):
             http_get_json=lambda _u, _t: (_ for _ in ()).throw(URLError("no network"))
         )
         self.assertIsNone(offline_client.fetch_city_weather(roma))
+
+    def test_overpass_live_hotels_and_offline_fallback(self) -> None:
+        kars = self.repo.get_city("Kars")
+
+        def fake_overpass(_url: str, _form: dict, _timeout: float) -> dict:
+            return {
+                "elements": [
+                    {"tags": {"name": "Cheltikov Hotel", "tourism": "hotel", "stars": "4", "addr:street": "Kars Merkez"}},
+                    {"tags": {"name": "Grand Ani Hotel", "tourism": "hotel", "stars": "5"}},
+                    {"tags": {"name": "Kars Butik Pansiyon", "tourism": "guest_house"}},
+                ]
+            }
+
+        client = LiveTravelDataClient(http_post_json=fake_overpass, serpapi_key="")
+        hotels, source = client.fetch_live_hotels(kars)
+        self.assertIn("OpenStreetMap", source)
+        self.assertEqual(len(hotels), 3)
+        self.assertTrue(any(h.name == "Cheltikov Hotel" for h in hotels))
+
+        offline = LiveTravelDataClient(
+            http_post_json=lambda _u, _f, _t: (_ for _ in ()).throw(URLError("offline")),
+            serpapi_key="",
+        )
+        fallback_hotels, fallback_source = offline.fetch_live_hotels(kars)
+        self.assertEqual(fallback_source, "Yerel Katalog")
+        self.assertEqual(len(fallback_hotels), len(kars.hotels))
+
+    def test_google_flights_and_hotels_with_serpapi_key(self) -> None:
+        kars = self.repo.get_city("Kars")
+
+        def fake_serpapi(url: str, _timeout: float) -> dict:
+            if "engine=google_flights" in url:
+                return {
+                    "best_flights": [
+                        {
+                            "price": 2450,
+                            "total_duration": 105,
+                            "flights": [
+                                {
+                                    "airline": "AJet",
+                                    "departure_airport": {"time": "2026-12-27 08:20"},
+                                    "arrival_airport": {"time": "2026-12-27 10:05"},
+                                }
+                            ],
+                        }
+                    ]
+                }
+            return {
+                "properties": [
+                    {
+                        "name": "The Kars Park Hotel",
+                        "rate_per_night": {"extracted_lowest": 3250},
+                        "overall_rating": 4.6,
+                        "amenities": ["Ücretsiz kahvaltı", "Wi-Fi"],
+                    }
+                ]
+            }
+
+        client = LiveTravelDataClient(http_get_json=fake_serpapi, serpapi_key="demo-key")
+        flights = client.fetch_live_flights("Ankara", kars, days=3, travelers=2)
+        self.assertEqual(len(flights), 1)
+        self.assertEqual(flights[0].provider, "AJet")
+        self.assertEqual(flights[0].source, "Google Flights (Canlı)")
+        self.assertEqual(flights[0].total_cost_try, 4900.0)
+
+        hotels, source = client.fetch_live_hotels(kars, days=3, travelers=2)
+        self.assertEqual(source, "Google Hotels (Canlı)")
+        self.assertEqual(hotels[0].name, "The Kars Park Hotel")
+        self.assertEqual(hotels[0].nightly_price_try, 3250.0)
 
 
 if __name__ == "__main__":

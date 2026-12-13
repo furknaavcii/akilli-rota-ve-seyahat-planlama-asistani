@@ -1,9 +1,9 @@
-"""Türkiye çıkışlı ulaşım seçeneklerini ve maliyetlerini hesaplayan modül.
+"""Türkiye çıkışlı ulaşım seçeneklerini, havayolu/otobüs firmalarını ve maliyetlerini hesaplayan modül.
 
-Kürasyonlu şehir çiftleri için doğrudan veri setindeki tarifeleri, Türkiye'nin
-diğer tüm 81 il kombinasyonları ve yurt dışı aktarmaları için ise Haversine
-mesafesine dayalı dinamik ulaşım modelini (Uçak, Otobüs, YHT/Doğu Ekspresi,
-Kişisel Araç) kullanır.
+Kürasyonlu şehir çiftleri ve Türkiye'nin tüm 81 il kombinasyonları için
+Haversine mesafesine dayalı dinamik ulaşım modeli sunar; uçaklarda AJet,
+Pegasus, SunExpress ve THY gibi havayollarını, otobüslerde ise Kamil Koç,
+Pamukkale ve Metro gibi firmaları ayrı ayrı karşılaştırmaya ve seçmeye imkan tanır.
 """
 
 from __future__ import annotations
@@ -38,6 +38,89 @@ YHT_CORRIDOR_IDS = {
 
 DOGU_EKSPRESI_IDS = {"ankara", "kirikkale", "kayseri", "sivas", "erzincan", "erzurum", "kars"}
 MAJOR_INTL_HUBS = {"istanbul", "ankara", "izmir", "antalya"}
+SUNEXPRESS_HUBS = {"izmir", "antalya", "mugla", "fethiye", "trabzon", "gaziantep", "kayseri", "adana"}
+
+# Türkiye havalimanları ve yurt dışı destinasyonlar için IATA kodları
+AIRPORT_IATA_CODES: dict[str, str] = {
+    "adana": "COV",
+    "adiyaman": "ADF",
+    "afyonkarahisar": "KZR",
+    "agri": "AJI",
+    "amasya": "MZH",
+    "ankara": "ESB",
+    "antalya": "AYT",
+    "artvin": "RZV",
+    "balikesir": "EDO",
+    "batman": "BAL",
+    "bingol": "BGG",
+    "bursa": "YEI",
+    "canakkale": "CKZ",
+    "denizli": "DNZ",
+    "diyarbakir": "DIY",
+    "elazig": "EZS",
+    "erzincan": "ERC",
+    "erzurum": "ERZ",
+    "eskisehir": "AOE",
+    "fethiye": "DLM",
+    "gaziantep": "GZT",
+    "giresun": "OGU",
+    "hakkari": "YKO",
+    "hatay": "HTY",
+    "igdir": "IGD",
+    "isparta": "ISE",
+    "istanbul": "IST",
+    "izmir": "ADB",
+    "kahramanmaras": "KCM",
+    "kapadokya": "NAV",
+    "kars": "KSY",
+    "kastamonu": "KFS",
+    "kayseri": "ASR",
+    "kocaeli": "KCO",
+    "konya": "KYA",
+    "kutahya": "KZR",
+    "malatya": "MLX",
+    "mardin": "MQM",
+    "mersin": "COV",
+    "mugla": "DLM",
+    "mus": "MSR",
+    "nevsehir": "NAV",
+    "ordu": "OGU",
+    "rize": "RZV",
+    "samsun": "SZF",
+    "sanliurfa": "GNY",
+    "siirt": "SXZ",
+    "sinop": "NOP",
+    "sirnak": "NKT",
+    "sivas": "VAS",
+    "tekirdag": "TEQ",
+    "tokat": "TJK",
+    "trabzon": "TZX",
+    "usak": "USQ",
+    "van": "VAN",
+    "zonguldak": "ONQ",
+    # Yurt dışı destinasyonlar
+    "roma": "FCO",
+    "paris": "CDG",
+    "barselona": "BCN",
+    "prag": "PRG",
+    "viyana": "VIE",
+    "atina": "ATH",
+    "belgrad": "BEG",
+}
+
+# Havayolu bazlı gerçekçi tarife katsayıları ve hizmet notları
+AIRLINE_PROFILES: list[tuple[str, float, str]] = [
+    ("AJet", 0.90, "Ekonomik tarife • 15 kg bagaj dahil"),
+    ("Pegasus", 0.94, "Süper Eko • Kabin bagajı dahil"),
+    ("SunExpress", 0.97, "Standart • 15 kg bagaj dahil"),
+    ("Türk Hava Yolları (THY)", 1.22, "Tam hizmet • 20 kg bagaj + ikram dahil"),
+]
+
+BUS_COMPANY_PROFILES: list[tuple[str, float, str]] = [
+    ("Metro Turizm", 0.94, "2+1 / 2+2 standart şehirlerarası sefer"),
+    ("Kamil Koç", 1.00, "2+1 Rahat Hat • Wi-Fi ve priz"),
+    ("Pamukkale Turizm", 1.06, "2+1 Teknobüs • Ekran ve ikram"),
+]
 
 
 def haversine_km(lat1: float, lon1: float, lat2: float, lon2: float) -> float:
@@ -55,8 +138,14 @@ def haversine_km(lat1: float, lon1: float, lat2: float, lon2: float) -> float:
     return earth_radius_km * c
 
 
+def get_iata_code(city_id_or_name: str) -> Optional[str]:
+    """Şehir adı veya kimliği için IATA havalimanı kodunu döndürür (örn. Kars -> KSY)."""
+    key = normalize_text(city_id_or_name)
+    return AIRPORT_IATA_CODES.get(key)
+
+
 class TransportCalculator:
-    """Seçilen çıkış şehrinden hedef şehre ulaşım maliyetlerini ve sürelerini hesaplar."""
+    """Seçilen çıkış şehrinden hedef şehre ulaşım maliyetlerini ve firma seçeneklerini hesaplar."""
 
     def __init__(self, repository: Optional[TravelDataRepository] = None) -> None:
         self._repository = repository
@@ -66,7 +155,12 @@ class TransportCalculator:
             self._repository = TravelDataRepository()
         return self._repository
 
-    def get_available_routes(self, city: City, departure_city: str) -> list[TransportRoute]:
+    def get_available_routes(
+        self,
+        city: City,
+        departure_city: str,
+        expand_carriers: bool = True,
+    ) -> list[TransportRoute]:
         """Belirtilen çıkış şehrinden hedef şehre mevcut tüm ulaşım hatlarını döndürür."""
         target = normalize_text(departure_city)
         repo = self._get_repository()
@@ -78,22 +172,85 @@ class TransportCalculator:
             raise ValueError(f"Çıkış şehri ile hedef şehir aynı olamaz ({dep_prov.name}).")
 
         # 1. Öncelikle veri setinde kayıtlı doğrudan kürasyonlu hatları kontrol et.
-        curated = [
+        base_routes = [
             route
             for route in city.transport_routes
             if normalize_text(route.departure_city) == target
         ]
-        if curated:
-            return curated
 
         # 2. Kayıtlı hat yoksa Türkiye'nin 81 il koordinatları üzerinden dinamik hesapla.
-        if dep_prov is None:
-            raise ValueError(
-                f"Desteklenmeyen çıkış şehri: '{departure_city}'. "
-                "Türkiye'nin 81 ilinden herhangi birini girebilirsiniz."
+        if not base_routes:
+            if dep_prov is None:
+                raise ValueError(
+                    f"Desteklenmeyen çıkış şehri: '{departure_city}'. "
+                    "Türkiye'nin 81 ilinden herhangi birini girebilirsiniz."
+                )
+            base_routes = self._synthesize_routes(
+                dep_prov=dep_prov, city=city, dest_prov=dest_prov
             )
 
-        return self._synthesize_routes(dep_prov=dep_prov, city=city, dest_prov=dest_prov)
+        if not expand_carriers:
+            return base_routes
+
+        return self._expand_carrier_routes(
+            base_routes=base_routes,
+            dep_id=dep_prov.id if dep_prov else target,
+            city=city,
+        )
+
+    @staticmethod
+    def _expand_carrier_routes(
+        base_routes: list[TransportRoute],
+        dep_id: str,
+        city: City,
+    ) -> list[TransportRoute]:
+        """Genel uçak ve otobüs hatlarını ayrı seçilebilir havayolu ve otobüs firmalarına ayırır."""
+        expanded: list[TransportRoute] = []
+        include_sunexpress = (
+            dep_id in SUNEXPRESS_HUBS or city.id in SUNEXPRESS_HUBS or not city.is_domestic
+        )
+
+        for route in base_routes:
+            if route.mode == TransportMode.UCAK and ("/" in route.provider or "Transfer" not in route.provider):
+                is_transfer = "Transfer" in route.provider
+                is_connecting = "Aktarmalı" in route.provider
+                suffix = " (Aktarmalı)" if is_connecting else ""
+
+                if is_transfer:
+                    expanded.append(route)
+                    continue
+
+                for airline, factor, _note in AIRLINE_PROFILES:
+                    if airline == "SunExpress" and not include_sunexpress:
+                        continue
+                    price = float(round((route.one_way_price_try * factor) / 50) * 50)
+                    expanded.append(
+                        TransportRoute(
+                            departure_city=route.departure_city,
+                            mode=TransportMode.UCAK,
+                            one_way_price_try=price,
+                            duration_hours=route.duration_hours,
+                            distance_km=route.distance_km,
+                            provider=f"{airline}{suffix}",
+                        )
+                    )
+            elif route.mode == TransportMode.OTOBUS and city.is_domestic:
+                for company, factor, _note in BUS_COMPANY_PROFILES:
+                    price = max(250.0, float(round((route.one_way_price_try * factor) / 25) * 25))
+                    expanded.append(
+                        TransportRoute(
+                            departure_city=route.departure_city,
+                            mode=TransportMode.OTOBUS,
+                            one_way_price_try=price,
+                            duration_hours=route.duration_hours,
+                            distance_km=route.distance_km,
+                            provider=company,
+                        )
+                    )
+            else:
+                expanded.append(route)
+
+        return expanded
 
     @staticmethod
     def _synthesize_routes(
@@ -108,7 +265,10 @@ class TransportCalculator:
             routes: list[TransportRoute] = []
 
             # Kişisel araç (yakıt + otoyol)
-            car_price = max(250.0, float(round((road_km * 3.4 + (150 if road_km > 250 else 0)) / 50) * 50))
+            car_price = max(
+                250.0,
+                float(round((road_km * 3.4 + (150 if road_km > 250 else 0)) / 50) * 50),
+            )
             routes.append(
                 TransportRoute(
                     departure_city=dep_prov.name,
@@ -129,7 +289,7 @@ class TransportCalculator:
                     one_way_price_try=bus_price,
                     duration_hours=round(road_km / 68.0 + 0.5, 1),
                     distance_km=road_km,
-                    provider="Şehirlerarası Otobüs (Kamil Koç / Pamukkale / Yerel)",
+                    provider="Şehirlerarası Otobüs",
                 )
             )
 
@@ -183,7 +343,7 @@ class TransportCalculator:
             is_hub = dep_prov.id in MAJOR_INTL_HUBS
             flight_price = float(round((3000 + air_km * 1.95 + (0 if is_hub else 900)) / 100) * 100)
             duration = round(air_km / 740.0 + (0.6 if is_hub else 2.2), 1)
-            provider = "THY / Pegasus / AJet" if is_hub else "THY / Pegasus (İstanbul/Ankara Aktarmalı)"
+            provider = "THY / Pegasus / AJet" if is_hub else "THY / Pegasus / AJet (Aktarmalı)"
         else:
             flight_price = float(round((3600 + air_km * 1.95) / 100) * 100)
             duration = round(air_km / 740.0 + 3.0, 1)
@@ -199,6 +359,22 @@ class TransportCalculator:
                 provider=provider,
             )
         ]
+
+    @staticmethod
+    def _build_details(city: City, route: TransportRoute) -> str:
+        if route.mode == TransportMode.UCAK:
+            dep_iata = get_iata_code(route.departure_city)
+            dest_iata = get_iata_code(city.id)
+            iata_prefix = f"{dep_iata} → {dest_iata} • " if dep_iata and dest_iata else ""
+            for airline, _factor, note in AIRLINE_PROFILES:
+                if airline in route.provider:
+                    return f"{iata_prefix}{note}"
+            return f"{iata_prefix}Uçuş tahmini"
+        if route.mode == TransportMode.OTOBUS:
+            for company, _factor, note in BUS_COMPANY_PROFILES:
+                if company in route.provider:
+                    return note
+        return ""
 
     def estimate_route(
         self,
@@ -239,6 +415,8 @@ class TransportCalculator:
             season_multiplier=season_multiplier,
             per_person_cost_try=per_person_cost,
             total_cost_try=total_cost,
+            source="model",
+            details=self._build_details(city, route),
         )
 
     def compare_options(
@@ -249,9 +427,12 @@ class TransportCalculator:
         round_trip: bool = True,
         season: Season = Season.NORMAL,
         sort_by: str = "price",
+        expand_carriers: bool = True,
     ) -> list[TransportEstimate]:
-        """Mevcut tüm ulaşım seçeneklerini fiyat veya süreye göre sıralı olarak karşılaştırır."""
-        routes = self.get_available_routes(city, departure_city)
+        """Mevcut tüm ulaşım ve firma seçeneklerini fiyat veya süreye göre sıralar."""
+        routes = self.get_available_routes(
+            city, departure_city, expand_carriers=expand_carriers
+        )
         estimates = [
             self.estimate_route(
                 city=city,
@@ -277,8 +458,9 @@ class TransportCalculator:
         travelers: int = 1,
         round_trip: bool = True,
         season: Season = Season.NORMAL,
+        preferred_provider: Optional[str] = None,
     ) -> TransportEstimate:
-        """Kullanıcının tercih ettiği ulaşım türünü veya en ekonomik seçeneği döndürür."""
+        """Kullanıcının tercih ettiği ulaşım türü/firmasını veya en ekonomik seçeneği döndürür."""
         options = self.compare_options(
             city=city,
             departure_city=departure_city,
@@ -288,15 +470,27 @@ class TransportCalculator:
             sort_by="price",
         )
 
-        if preferred_mode is None:
-            return options[0]
+        filtered = options
+        if preferred_mode is not None:
+            filtered = [opt for opt in filtered if opt.mode == preferred_mode]
+            if not filtered:
+                available_modes = ", ".join(sorted({opt.mode.value for opt in options}))
+                raise ValueError(
+                    f"{departure_city} -> {city.name} hattında '{preferred_mode.value}' seçeneği "
+                    f"bulunmuyor. Kullanılabilir seçenekler: {available_modes}"
+                )
 
-        for option in options:
-            if option.mode == preferred_mode:
-                return option
+        if preferred_provider is not None:
+            wanted = normalize_text(preferred_provider)
+            provider_matches = [
+                opt for opt in filtered if wanted in normalize_text(opt.provider)
+            ]
+            if not provider_matches:
+                available_providers = ", ".join(opt.provider for opt in filtered)
+                raise ValueError(
+                    f"'{preferred_provider}' firması bu hatta bulunamadı. "
+                    f"Mevcut seçenekler: {available_providers}"
+                )
+            return provider_matches[0]
 
-        available_modes = ", ".join(opt.mode.value for opt in options)
-        raise ValueError(
-            f"{departure_city} -> {city.name} hattında '{preferred_mode.value}' seçeneği "
-            f"bulunmuyor. Kullanılabilir seçenekler: {available_modes}"
-        )
+        return filtered[0]

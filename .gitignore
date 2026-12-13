@@ -16,6 +16,10 @@ env/
 .DS_Store
 Thumbs.db
 
+# Secrets / local API keys
+.env
+.env.local
+
 # Generated travel reports
 output/
 *.tmp
