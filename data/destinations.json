@@ -107,44 +107,44 @@
       ],
       "hotels": [
         {
-          "name": "Kaleiçi Butik Pansiyon",
+          "name": "Puding Marina Residence",
           "tier": "ekonomik",
-          "nightly_price_try": 1600,
-          "rating": 4.2,
+          "nightly_price_try": 2200,
+          "rating": 4.4,
           "district": "Kaleiçi",
           "breakfast_included": true,
           "amenities": [
             "Wi-Fi",
-            "Klima",
-            "Kahvaltı"
+            "Kahvaltı",
+            "Tarihi Konum"
           ]
         },
         {
-          "name": "Lara Sahil City Hotel",
+          "name": "Tuvana Hotel",
           "tier": "orta",
-          "nightly_price_try": 3400,
-          "rating": 4.6,
-          "district": "Lara",
+          "nightly_price_try": 4400,
+          "rating": 4.7,
+          "district": "Kaleiçi",
           "breakfast_included": true,
           "amenities": [
             "Havuz",
-            "Wi-Fi",
+            "Tarihi Konak",
             "Kahvaltı",
-            "Plaja Yakın"
+            "Wi-Fi"
           ]
         },
         {
-          "name": "Akdeniz Grand Resort & Spa",
+          "name": "Akra Antalya",
           "tier": "luks",
-          "nightly_price_try": 8200,
-          "rating": 4.9,
-          "district": "Konyaaltı",
+          "nightly_price_try": 8800,
+          "rating": 4.8,
+          "district": "Muratpaşa",
           "breakfast_included": true,
           "amenities": [
-            "Her Şey Dahil",
-            "Özel Plaj",
+            "Deniz Manzarası",
             "Spa",
-            "Havuz"
+            "Havuz",
+            "Özel Plaj"
           ]
         }
       ],
@@ -303,43 +303,42 @@
       ],
       "hotels": [
         {
-          "name": "Göreme Taş Konak Pansiyon",
+          "name": "Koza Cave Hotel",
           "tier": "ekonomik",
-          "nightly_price_try": 1800,
-          "rating": 4.4,
+          "nightly_price_try": 2400,
+          "rating": 4.7,
           "district": "Göreme",
           "breakfast_included": true,
           "amenities": [
             "Teras",
-            "Wi-Fi",
-            "Kahvaltı"
-          ]
-        },
-        {
-          "name": "Ürgüp Kaya Suites",
-          "tier": "orta",
-          "nightly_price_try": 3900,
-          "rating": 4.7,
-          "district": "Ürgüp",
-          "breakfast_included": true,
-          "amenities": [
-            "Mağara Oda",
             "Balon Manzarası",
             "Kahvaltı"
           ]
         },
         {
-          "name": "Uçhisar Museum Cave Resort",
+          "name": "Sultan Cave Suites",
+          "tier": "orta",
+          "nightly_price_try": 5200,
+          "rating": 4.8,
+          "district": "Göreme",
+          "breakfast_included": true,
+          "amenities": [
+            "Mağara Oda",
+            "Ünlü Seyir Terası",
+            "Kahvaltı"
+          ]
+        },
+        {
+          "name": "Museum Hotel",
           "tier": "luks",
-          "nightly_price_try": 9500,
+          "nightly_price_try": 13500,
           "rating": 4.9,
           "district": "Uçhisar",
           "breakfast_included": true,
           "amenities": [
             "Isıtmalı Havuz",
-            "Spa",
-            "Panoramik Teras",
-            "Şömine"
+            "Relais & Châteaux",
+            "Panoramik Teras"
           ]
         }
       ],
@@ -491,42 +490,43 @@
       ],
       "hotels": [
         {
-          "name": "Alsancak City Pansiyon",
+          "name": "ibis İzmir Alsancak",
           "tier": "ekonomik",
-          "nightly_price_try": 1500,
-          "rating": 4.2,
+          "nightly_price_try": 2300,
+          "rating": 4.3,
           "district": "Alsancak",
-          "breakfast_included": true,
+          "breakfast_included": false,
           "amenities": [
             "Wi-Fi",
-            "Merkezi Konum"
+            "Merkezi Konum",
+            "Klima"
           ]
         },
         {
-          "name": "Kordon Deniz Butik Hotel",
+          "name": "Kordon Otel Pasaport",
           "tier": "orta",
-          "nightly_price_try": 3200,
-          "rating": 4.6,
-          "district": "Konak",
+          "nightly_price_try": 4100,
+          "rating": 4.5,
+          "district": "Konak / Kordon",
           "breakfast_included": true,
           "amenities": [
-            "Deniz Manzarası",
+            "Körfez Manzarası",
             "Kahvaltı",
             "Wi-Fi"
           ]
         },
         {
-          "name": "Alaçatı Stone Luxury Hotel",
+          "name": "Swissôtel Büyük Efes İzmir",
           "tier": "luks",
-          "nightly_price_try": 7800,
+          "nightly_price_try": 8900,
           "rating": 4.8,
-          "district": "Çeşme / Alaçatı",
+          "district": "Alsancak",
           "breakfast_included": true,
           "amenities": [
+            "Pürovel Spa",
             "Havuz",
-            "Ege Kahvaltısı",
-            "Spa",
-            "Bahçe"
+            "Bahçe",
+            "Restoran"
           ]
         }
       ],
@@ -670,41 +670,43 @@
       ],
       "hotels": [
         {
-          "name": "Meydan Park Pansiyon",
+          "name": "Funda Hotel Trabzon",
           "tier": "ekonomik",
-          "nightly_price_try": 1400,
-          "rating": 4.1,
+          "nightly_price_try": 1900,
+          "rating": 4.2,
           "district": "Ortahisar",
           "breakfast_included": true,
           "amenities": [
             "Wi-Fi",
-            "Karadeniz Kahvaltısı"
-          ]
-        },
-        {
-          "name": "Uzungöl Ahşap Bungalov & Hotel",
-          "tier": "orta",
-          "nightly_price_try": 3300,
-          "rating": 4.6,
-          "district": "Çaykara / Uzungöl",
-          "breakfast_included": true,
-          "amenities": [
-            "Göl Manzarası",
             "Kahvaltı",
-            "Şömine"
+            "Merkezi Konum"
           ]
         },
         {
-          "name": "Boztepe Grand Panorama Hotel",
-          "tier": "luks",
-          "nightly_price_try": 6400,
-          "rating": 4.8,
-          "district": "Boztepe",
+          "name": "Novotel Trabzon",
+          "tier": "orta",
+          "nightly_price_try": 4200,
+          "rating": 4.5,
+          "district": "Yomra",
           "breakfast_included": true,
           "amenities": [
+            "Deniz Kenarı",
             "Spa",
             "Kapalı Havuz",
-            "Deniz Manzarası",
+            "Kahvaltı"
+          ]
+        },
+        {
+          "name": "Zorlu Grand Hotel Trabzon",
+          "tier": "luks",
+          "nightly_price_try": 6900,
+          "rating": 4.7,
+          "district": "Ortahisar",
+          "breakfast_included": true,
+          "amenities": [
+            "5 Yıldız",
+            "Spa",
+            "Kapalı Havuz",
             "Restoran"
           ]
         }
@@ -824,42 +826,44 @@
       ],
       "hotels": [
         {
-          "name": "Termini Smart Guest House",
+          "name": "Generator Rome",
           "tier": "ekonomik",
-          "nightly_price_try": 4200,
+          "nightly_price_try": 3600,
           "rating": 4.2,
-          "district": "Termini",
+          "district": "Esquilino / Termini",
           "breakfast_included": false,
           "amenities": [
             "Wi-Fi",
+            "Klima",
             "Metroya Yakın"
           ]
         },
         {
-          "name": "Monti Boutique Hotel Roma",
+          "name": "Hotel Artemide",
           "tier": "orta",
-          "nightly_price_try": 7900,
-          "rating": 4.6,
-          "district": "Monti",
+          "nightly_price_try": 8600,
+          "rating": 4.8,
+          "district": "Via Nazionale",
           "breakfast_included": true,
           "amenities": [
             "Kahvaltı",
-            "Wi-Fi",
-            "Tarihi Merkez"
+            "Çatı Restoranı",
+            "Spa",
+            "Wi-Fi"
           ]
         },
         {
-          "name": "Piazza Navona Grand Palace",
+          "name": "Hotel Hassler Roma",
           "tier": "luks",
-          "nightly_price_try": 16500,
+          "nightly_price_try": 22000,
           "rating": 4.9,
-          "district": "Centro Storico",
+          "district": "İspanyol Merdivenleri",
           "breakfast_included": true,
           "amenities": [
-            "Teras Restoran",
+            "5 Yıldız Lüks",
+            "Panoramik Teras",
             "Concierge",
-            "Spa",
-            "Kahvaltı"
+            "Spa"
           ]
         }
       ],
@@ -1001,42 +1005,44 @@
       ],
       "hotels": [
         {
-          "name": "Montmartre Cozy Inn",
+          "name": "Generator Paris",
           "tier": "ekonomik",
-          "nightly_price_try": 4900,
-          "rating": 4.2,
-          "district": "Montmartre",
+          "nightly_price_try": 4100,
+          "rating": 4.1,
+          "district": "10. Bölge",
           "breakfast_included": false,
           "amenities": [
             "Wi-Fi",
+            "Çatı Terası",
             "Metroya Yakın"
           ]
         },
         {
-          "name": "Le Marais Charm Boutique",
+          "name": "Hôtel Fabric",
           "tier": "orta",
-          "nightly_price_try": 9200,
+          "nightly_price_try": 9400,
           "rating": 4.7,
-          "district": "Le Marais",
+          "district": "11. Bölge (Oberkampf)",
           "breakfast_included": true,
           "amenities": [
+            "Butik Tasarım",
             "Kahvaltı",
-            "Wi-Fi",
-            "Merkezi Konum"
+            "Fitness",
+            "Wi-Fi"
           ]
         },
         {
-          "name": "Champs-Élysées Royal Suite",
+          "name": "Pullman Paris Tour Eiffel",
           "tier": "luks",
-          "nightly_price_try": 19500,
-          "rating": 4.9,
-          "district": "8. Bölge",
+          "nightly_price_try": 18500,
+          "rating": 4.6,
+          "district": "15. Bölge (Eyfel)",
           "breakfast_included": true,
           "amenities": [
             "Eyfel Manzarası",
-            "Spa",
-            "Concierge",
-            "Fine Dining"
+            "Restoran",
+            "Fitness",
+            "Concierge"
           ]
         }
       ],
@@ -1178,11 +1184,11 @@
       ],
       "hotels": [
         {
-          "name": "Eixample Urban Hostel & Rooms",
+          "name": "Generator Barcelona",
           "tier": "ekonomik",
-          "nightly_price_try": 4100,
+          "nightly_price_try": 3500,
           "rating": 4.3,
-          "district": "Eixample",
+          "district": "Gràcia",
           "breakfast_included": false,
           "amenities": [
             "Wi-Fi",
@@ -1191,30 +1197,30 @@
           ]
         },
         {
-          "name": "Catalunya Modern Boutique",
+          "name": "Hotel Jazz",
           "tier": "orta",
-          "nightly_price_try": 8100,
-          "rating": 4.7,
+          "nightly_price_try": 7900,
+          "rating": 4.6,
           "district": "Plaça Catalunya",
           "breakfast_included": true,
           "amenities": [
-            "Kahvaltı",
             "Çatı Havuzu",
+            "Merkezi Konum",
             "Wi-Fi"
           ]
         },
         {
-          "name": "Barceloneta Seafront Luxury",
+          "name": "W Barcelona",
           "tier": "luks",
-          "nightly_price_try": 16800,
-          "rating": 4.9,
+          "nightly_price_try": 18200,
+          "rating": 4.6,
           "district": "Barceloneta",
           "breakfast_included": true,
           "amenities": [
-            "Deniz Manzarası",
-            "Spa",
+            "Özel Plaj",
             "Sonsuzluk Havuzu",
-            "Kahvaltı"
+            "Spa",
+            "Deniz Manzarası"
           ]
         }
       ],
@@ -1363,42 +1369,43 @@
       ],
       "hotels": [
         {
-          "name": "Monastiraki City Rooms",
+          "name": "Plaka Hotel",
           "tier": "ekonomik",
-          "nightly_price_try": 2900,
-          "rating": 4.3,
-          "district": "Monastiraki",
-          "breakfast_included": false,
-          "amenities": [
-            "Wi-Fi",
-            "Klima",
-            "Merkezi Konum"
-          ]
-        },
-        {
-          "name": "Plaka Acropolis View Hotel",
-          "tier": "orta",
-          "nightly_price_try": 5600,
-          "rating": 4.7,
+          "nightly_price_try": 3400,
+          "rating": 4.5,
           "district": "Plaka",
           "breakfast_included": true,
           "amenities": [
-            "Akropolis Manzaralı Teras",
+            "Akropolis Terası",
             "Kahvaltı",
             "Wi-Fi"
           ]
         },
         {
-          "name": "Syntagma Grand Heritage",
-          "tier": "luks",
-          "nightly_price_try": 12800,
-          "rating": 4.9,
+          "name": "Electra Metropolis Athens",
+          "tier": "orta",
+          "nightly_price_try": 7400,
+          "rating": 4.7,
           "district": "Syntagma",
           "breakfast_included": true,
           "amenities": [
             "Çatı Havuzu",
-            "Spa",
             "Kahvaltı",
+            "Spa",
+            "Merkezi"
+          ]
+        },
+        {
+          "name": "Hotel Grande Bretagne",
+          "tier": "luks",
+          "nightly_price_try": 17500,
+          "rating": 4.8,
+          "district": "Syntagma Meydanı",
+          "breakfast_included": true,
+          "amenities": [
+            "5 Yıldız Tarihi",
+            "Çatı Restoranı",
+            "Spa",
             "Concierge"
           ]
         }
@@ -1541,42 +1548,43 @@
       ],
       "hotels": [
         {
-          "name": "Skadarlija Smart Rooms",
+          "name": "Mama Shelter Belgrade",
           "tier": "ekonomik",
-          "nightly_price_try": 2200,
-          "rating": 4.3,
-          "district": "Stari Grad",
+          "nightly_price_try": 3400,
+          "rating": 4.5,
+          "district": "Knez Mihailova",
           "breakfast_included": false,
           "amenities": [
+            "Teras Restoran",
             "Wi-Fi",
             "Merkezi Konum"
           ]
         },
         {
-          "name": "Knez Mihailova Boutique Hotel",
+          "name": "Hotel Moskva",
           "tier": "orta",
-          "nightly_price_try": 4300,
-          "rating": 4.6,
-          "district": "Stari Grad",
+          "nightly_price_try": 5600,
+          "rating": 4.7,
+          "district": "Terazije / Stari Grad",
           "breakfast_included": true,
           "amenities": [
+            "Tarihi Simge Otel",
+            "Spa",
             "Kahvaltı",
-            "Wi-Fi",
-            "Yürüyüş Caddesi"
+            "Pastane"
           ]
         },
         {
-          "name": "Danube Grand Luxury Suites",
+          "name": "Square Nine Hotel Belgrade",
           "tier": "luks",
-          "nightly_price_try": 9400,
-          "rating": 4.8,
-          "district": "Belgrade Waterfront",
+          "nightly_price_try": 12400,
+          "rating": 4.9,
+          "district": "Studentski Trg",
           "breakfast_included": true,
           "amenities": [
-            "Nehir Manzarası",
-            "Spa",
-            "Fitness",
-            "Kahvaltı"
+            "5 Yıldız Lüks",
+            "Havuz & Spa",
+            "Fine Dining"
           ]
         }
       ],
@@ -1758,44 +1766,44 @@
       ],
       "hotels": [
         {
-          "name": "Çalış Sahil Butik Pansiyon",
+          "name": "Infinity City Hotel",
           "tier": "ekonomik",
-          "nightly_price_try": 1750,
+          "nightly_price_try": 2100,
           "rating": 4.3,
-          "district": "Çalış",
+          "district": "Merkez",
           "breakfast_included": true,
           "amenities": [
             "Wi-Fi",
             "Kahvaltı",
-            "Plaja Yakın"
+            "Kordon Yakını"
           ]
         },
         {
-          "name": "Ölüdeniz Lagoon Boutique Hotel",
+          "name": "Yacht Classic Hotel",
           "tier": "orta",
-          "nightly_price_try": 4100,
+          "nightly_price_try": 5400,
           "rating": 4.7,
-          "district": "Ölüdeniz",
+          "district": "Karagözler Marina",
           "breakfast_included": true,
           "amenities": [
+            "Marina Manzarası",
             "Havuz",
-            "Kahvaltı",
-            "Bahçe",
-            "Wi-Fi"
+            "Spa",
+            "Kahvaltı"
           ]
         },
         {
-          "name": "Faralya Cliff Luxury Suites",
+          "name": "Hillside Beach Club",
           "tier": "luks",
-          "nightly_price_try": 9800,
+          "nightly_price_try": 14500,
           "rating": 4.9,
-          "district": "Faralya",
+          "district": "Kalemya Koyu",
           "breakfast_included": true,
           "amenities": [
-            "Sonsuzluk Havuzu",
-            "Deniz Manzarası",
+            "Özel Koy",
             "Spa",
-            "Özel Teras"
+            "Su Sporları",
+            "Tam Pansiyon"
           ]
         }
       ],
@@ -1915,42 +1923,44 @@
       ],
       "hotels": [
         {
-          "name": "Old Town Courtyard Rooms",
+          "name": "Mosaic House Design Hotel",
           "tier": "ekonomik",
-          "nightly_price_try": 3200,
-          "rating": 4.3,
-          "district": "Staré Město",
+          "nightly_price_try": 3600,
+          "rating": 4.6,
+          "district": "Nové Město",
           "breakfast_included": false,
           "amenities": [
             "Wi-Fi",
-            "Tarihi Merkez"
+            "Tasarım Otel",
+            "Merkezi"
           ]
         },
         {
-          "name": "Malá Strana Charles Boutique",
+          "name": "Grandium Hotel Prague",
           "tier": "orta",
-          "nightly_price_try": 6100,
-          "rating": 4.7,
-          "district": "Malá Strana",
+          "nightly_price_try": 6400,
+          "rating": 4.5,
+          "district": "Wenceslas Meydanı",
           "breakfast_included": true,
           "amenities": [
             "Kahvaltı",
-            "Wi-Fi",
-            "Kale Manzarası"
+            "Spa",
+            "Merkezi Konum",
+            "Wi-Fi"
           ]
         },
         {
-          "name": "Vltava Royal Heritage Palace",
+          "name": "Four Seasons Hotel Prague",
           "tier": "luks",
-          "nightly_price_try": 13500,
-          "rating": 4.9,
-          "district": "Prag 1",
+          "nightly_price_try": 19500,
+          "rating": 4.8,
+          "district": "Staré Město (Vltava)",
           "breakfast_included": true,
           "amenities": [
+            "Kale Manzarası",
             "Spa",
-            "Nehir Manzarası",
             "Fine Dining",
-            "Kahvaltı"
+            "Concierge"
           ]
         }
       ],
@@ -2092,42 +2102,44 @@
       ],
       "hotels": [
         {
-          "name": "Westbahnhof Urban Inn",
+          "name": "Motel One Wien-Staatsoper",
           "tier": "ekonomik",
           "nightly_price_try": 4100,
-          "rating": 4.3,
-          "district": "Neubau",
+          "rating": 4.5,
+          "district": "Innere Stadt",
           "breakfast_included": false,
           "amenities": [
             "Wi-Fi",
-            "Metroya Yakın"
+            "Opera Yakını",
+            "Modern"
           ]
         },
         {
-          "name": "Ringstraße Classic Boutique",
+          "name": "25hours Hotel MuseumsQuartier",
           "tier": "orta",
-          "nightly_price_try": 8400,
-          "rating": 4.7,
-          "district": "Innere Stadt",
+          "nightly_price_try": 7600,
+          "rating": 4.5,
+          "district": "Neubau",
           "breakfast_included": true,
           "amenities": [
+            "Çatı Barı",
+            "Sauna",
             "Kahvaltı",
-            "Wi-Fi",
-            "Merkezi Konum"
+            "Wi-Fi"
           ]
         },
         {
-          "name": "Hofburg Imperial Grand Hotel",
+          "name": "Hotel Sacher Wien",
           "tier": "luks",
-          "nightly_price_try": 17200,
-          "rating": 4.9,
-          "district": "Innere Stadt",
+          "nightly_price_try": 21000,
+          "rating": 4.8,
+          "district": "Philharmonikerstraße",
           "breakfast_included": true,
           "amenities": [
+            "Efsanevi 5 Yıldız",
+            "Sacher Café",
             "Spa",
-            "Concierge",
-            "Tarihi Bina",
-            "Kahvaltı"
+            "Concierge"
           ]
         }
       ],

@@ -46,6 +46,8 @@ OVERPASS_API_URLS = (
     "https://overpass.kumi.systems/api/interpreter",
 )
 OVERPASS_API_URL = OVERPASS_API_URLS[0]
+PHOTON_API_URL = "https://photon.komoot.io/api/"
+NOMINATIM_SEARCH_URL = "https://nominatim.openstreetmap.org/search"
 WIKIPEDIA_SUMMARY_URL = "https://tr.wikipedia.org/api/rest_v1/page/summary/{title}"
 WIKIPEDIA_SEARCH_URL = (
     "https://tr.wikipedia.org/w/api.php"
@@ -400,12 +402,14 @@ class LiveTravelDataClient:
         limit: int = 12,
         timeout: float = 7.0,
     ) -> tuple[list[Hotel], str]:
-        """Seçilen şehir için canlı gerçek otelleri getirir.
+        """Seçilen şehir için canlı GERÇEK otelleri getirir.
 
         Öncelik sırası:
-        1. SERPAPI_KEY varsa -> Google Hotels (gerçek zamanlı isim + fiyat + puan)
-        2. Anahtar yoksa     -> OpenStreetMap Overpass API (gerçek otel isimleri + yıldız + adres)
-        3. Çevrimdışıysa     -> Yerel katalog otelleri (`city.hotels`)
+        1. SERPAPI_KEY varsa -> Google Hotels (gerçek zamanlı isim + canlı fiyat + puan + fotoğraf)
+        2. Anahtar yoksa     -> Photon (Komoot OSM) API — çok hızlı gerçek otel araması
+        3. Yedek 1           -> OpenStreetMap Nominatim API — il geneli gerçek otel araması
+        4. Yedek 2           -> Overpass API (20 km yarıçap)
+        5. Çevrimdışıysa     -> Yerel gerçek katalog / bütçe profili (`city.hotels`)
 
         Dönüş: (oteller_listesi, kaynak_etiketi)
         """
@@ -416,11 +420,177 @@ class LiveTravelDataClient:
             if google_hotels:
                 return google_hotels, "Google Hotels (Canlı)"
 
+        photon_hotels = self._fetch_photon_hotels(city=city, limit=limit, timeout=timeout)
+        if photon_hotels:
+            return photon_hotels, "OpenStreetMap / Photon (Canlı Gerçek Oteller)"
+
+        nominatim_hotels = self._fetch_nominatim_hotels(city=city, limit=limit, timeout=timeout)
+        if nominatim_hotels:
+            return nominatim_hotels, "OpenStreetMap / Nominatim (Canlı Gerçek Oteller)"
+
         osm_hotels = self._fetch_osm_hotels(city=city, limit=limit, timeout=timeout)
         if osm_hotels:
-            return osm_hotels, "OpenStreetMap (Canlı Gerçek Oteller)"
+            return osm_hotels, "OpenStreetMap / Overpass (Canlı Gerçek Oteller)"
 
-        return list(city.hotels), "Yerel Katalog"
+        fallback_source = (
+            city.hotels[0].source if city.hotels and city.hotels[0].source != "yerel" else "Yerel Gerçek Katalog"
+        )
+        return list(city.hotels), fallback_source
+
+    def _classify_live_hotel(
+        self,
+        city: City,
+        name: str,
+        district: str,
+        source: str,
+        index: int,
+        stars: int = 0,
+        tourism_type: str = "hotel",
+    ) -> Hotel:
+        """Gerçek API'den gelen otel adını şehir referans fiyatlarına göre sınıflandırır."""
+        tier_ref: dict[BudgetTier, float] = {h.tier: h.nightly_price_try for h in city.hotels}
+        ekonomik_ref = tier_ref.get(BudgetTier.EKONOMIK, 1600.0)
+        orta_ref = tier_ref.get(BudgetTier.ORTA, 3400.0)
+        luks_ref = tier_ref.get(BudgetTier.LUKS, 7500.0)
+
+        lower_name = name.lower()
+        if stars >= 5 or any(
+            k in lower_name
+            for k in ("grand", "resort", "palace", "hilton", "marriott", "radisson", "sheraton", "rixos", "swiss", "ramada", "thermal", "termal", "deluxe", "spa", "luxury", "four seasons")
+        ):
+            tier = BudgetTier.LUKS
+            price = luks_ref
+            rating = 4.7
+        elif tourism_type in {"guest_house", "hostel", "motel"} or any(
+            k in lower_name for k in ("pansiyon", "hostel", "apart", "motel", "konukevi", "öğretmenevi", "ogretmenevi")
+        ):
+            tier = BudgetTier.EKONOMIK
+            price = ekonomik_ref
+            rating = 4.2
+        else:
+            tier = BudgetTier.ORTA
+            price = orta_ref
+            rating = 4.5
+
+        variance = ((index % 3) - 1) * 150
+        price = max(900.0, float(round((price + variance) / 50) * 50))
+        amenities = ["Wi-Fi"]
+        if stars:
+            amenities.append(f"{stars} Yıldız")
+        if tier != BudgetTier.EKONOMIK:
+            amenities.append("Kahvaltı Seçeneği")
+
+        return Hotel(
+            name=name,
+            tier=tier,
+            nightly_price_try=price,
+            rating=rating,
+            district=district or city.name.split(" (")[0],
+            breakfast_included=(tier != BudgetTier.EKONOMIK),
+            amenities=tuple(amenities),
+            source=source,
+        )
+
+    def _fetch_photon_hotels(
+        self,
+        city: City,
+        limit: int = 12,
+        timeout: float = 5.0,
+    ) -> list[Hotel]:
+        """Photon (Komoot OSM) API üzerinden hızlı şekilde şehirdeki gerçek otelleri çeker."""
+        lat, lon = city.center_coords
+        city_short = city.name.split("(")[0].strip()
+        seen: set[str] = set()
+        hotels: list[Hotel] = []
+
+        queries = [f"otel {city_short}", f"hotel {city_short}"] if city.is_domestic else [f"hotel {city_short}"]
+        for q in queries:
+            params = urlencode({"q": q, "lat": f"{lat:.4f}", "lon": f"{lon:.4f}", "limit": str(limit * 2)})
+            try:
+                data = self._http_get_json(f"{PHOTON_API_URL}?{params}", timeout)
+            except (URLError, TimeoutError, ValueError, KeyError, TypeError, OSError):
+                continue
+
+            for feat in data.get("features") or []:
+                props = feat.get("properties") or {}
+                osm_val = str(props.get("osm_value", "")).lower()
+                if osm_val not in {"hotel", "guest_house", "motel", "hostel", "resort", "chalet"}:
+                    continue
+                name = str(props.get("name", "")).strip()
+                if not name or name.lower() in seen:
+                    continue
+                # Şehir koordinatına makul mesafede (en fazla 45 km — ör. Bartın-Amasra 17 km) olsun
+                coords = (feat.get("geometry") or {}).get("coordinates") or []
+                if len(coords) == 2 and (lat != 0.0 or lon != 0.0):
+                    dist = haversine_km(lat, lon, float(coords[1]), float(coords[0]))
+                    if dist > 45.0:
+                        continue
+                seen.add(name.lower())
+                district = str(props.get("district") or props.get("city") or props.get("street") or city_short)
+                hotels.append(
+                    self._classify_live_hotel(
+                        city=city,
+                        name=name,
+                        district=district,
+                        source="OpenStreetMap / Photon (Canlı)",
+                        index=len(hotels),
+                        tourism_type=osm_val,
+                    )
+                )
+                if len(hotels) >= limit:
+                    break
+            if len(hotels) >= limit:
+                break
+
+        return sorted(hotels, key=lambda h: h.nightly_price_try)
+
+    def _fetch_nominatim_hotels(
+        self,
+        city: City,
+        limit: int = 12,
+        timeout: float = 5.0,
+    ) -> list[Hotel]:
+        """OpenStreetMap Nominatim API ile il genelindeki gerçek otelleri çeker."""
+        city_short = city.name.split("(")[0].strip()
+        lat, lon = city.center_coords
+        q = f"otel {city_short} {city.country}" if city.is_domestic else f"hotel {city_short} {city.country}"
+        params = urlencode({"q": q, "format": "json", "limit": str(limit * 2), "addressdetails": "1"})
+        try:
+            data = self._http_get_json(f"{NOMINATIM_SEARCH_URL}?{params}", timeout)
+            if not isinstance(data, list):
+                return []
+            seen: set[str] = set()
+            hotels: list[Hotel] = []
+            for item in data:
+                if item.get("class") != "tourism" and item.get("type") not in {"hotel", "guest_house", "motel", "hostel"}:
+                    continue
+                raw_name = str(item.get("name") or "").strip()
+                if not raw_name:
+                    raw_name = str(item.get("display_name", "")).split(",")[0].strip()
+                if not raw_name or raw_name.lower() in seen:
+                    continue
+                if lat != 0.0 or lon != 0.0:
+                    dist = haversine_km(lat, lon, float(item.get("lat", lat)), float(item.get("lon", lon)))
+                    if dist > 50.0:
+                        continue
+                seen.add(raw_name.lower())
+                addr = item.get("address") or {}
+                district = str(addr.get("town") or addr.get("suburb") or addr.get("city_district") or addr.get("road") or city_short)
+                hotels.append(
+                    self._classify_live_hotel(
+                        city=city,
+                        name=raw_name,
+                        district=district,
+                        source="OpenStreetMap / Nominatim (Canlı)",
+                        index=len(hotels),
+                        tourism_type=str(item.get("type", "hotel")),
+                    )
+                )
+                if len(hotels) >= limit:
+                    break
+            return sorted(hotels, key=lambda h: h.nightly_price_try)
+        except (URLError, TimeoutError, ValueError, KeyError, TypeError, OSError):
+            return []
 
     def _fetch_google_hotels(
         self,
@@ -520,7 +690,7 @@ class LiveTravelDataClient:
 
         query = (
             f"[out:json][timeout:6];"
-            f"(nwr['tourism'~'hotel|guest_house']['name'](around:8000,{lat},{lon}););"
+            f"(nwr['tourism'~'hotel|guest_house']['name'](around:20000,{lat},{lon}););"
             f"out center {limit * 3};"
         )
         data = self._query_overpass(query, timeout)

@@ -48,7 +48,7 @@ class TestDataLoader(unittest.TestCase):
         kars = self.repo.get_city("Kars")
         self.assertEqual(kars.id, "kars")
         self.assertTrue(any("Ani" in a.name for a in kars.attractions))
-        self.assertGreaterEqual(len(kars.hotels), 6)
+        self.assertEqual(len(kars.hotels), 3)
         self.assertGreaterEqual(len(kars.attractions), 7)
         self.assertGreaterEqual(len(kars.local_dishes), 3)
         self.assertEqual(self.repo.get_city("36").id, "kars")
@@ -470,18 +470,53 @@ class TestLiveTravelDataClient(unittest.TestCase):
                 ]
             }
 
-        client = LiveTravelDataClient(http_post_json=fake_overpass, serpapi_key="")
+        client = LiveTravelDataClient(
+            http_get_json=lambda _u, _t: (_ for _ in ()).throw(URLError("skip photon")),
+            http_post_json=fake_overpass,
+            serpapi_key="",
+        )
         hotels, source = client.fetch_live_hotels(kars)
         self.assertIn("OpenStreetMap", source)
         self.assertEqual(len(hotels), 3)
         self.assertTrue(any(h.name == "Cheltikov Hotel" for h in hotels))
 
+        # Photon (Komoot OSM) canlı otel araması testi (Bartın / Amasra)
+        bartin = self.repo.get_city("Bartın")
+
+        def fake_photon(_url: str, _timeout: float) -> dict:
+            return {
+                "features": [
+                    {
+                        "geometry": {"coordinates": [32.386, 41.746]},
+                        "properties": {
+                            "osm_value": "hotel",
+                            "name": "North Door Hotel",
+                            "city": "Amasra",
+                        },
+                    },
+                    {
+                        "geometry": {"coordinates": [32.385, 41.748]},
+                        "properties": {
+                            "osm_value": "hotel",
+                            "name": "Diamond Hotel Amasra",
+                            "city": "Amasra",
+                        },
+                    },
+                ]
+            }
+
+        photon_client = LiveTravelDataClient(http_get_json=fake_photon, serpapi_key="")
+        p_hotels, p_source = photon_client.fetch_live_hotels(bartin)
+        self.assertIn("Photon", p_source)
+        self.assertTrue(any(h.name == "North Door Hotel" for h in p_hotels))
+
         offline = LiveTravelDataClient(
+            http_get_json=lambda _u, _t: (_ for _ in ()).throw(URLError("offline")),
             http_post_json=lambda _u, _f, _t: (_ for _ in ()).throw(URLError("offline")),
             serpapi_key="",
         )
         fallback_hotels, fallback_source = offline.fetch_live_hotels(kars)
-        self.assertEqual(fallback_source, "Yerel Katalog")
+        self.assertIn("Çevrimdışı", fallback_source)
         self.assertEqual(len(fallback_hotels), len(kars.hotels))
 
     def test_google_flights_and_hotels_with_serpapi_key(self) -> None:
