@@ -359,46 +359,6 @@ class TravelDataRepository:
                 )
             )
 
-        # 3-5 günlük seyahatlerde her günün dolu geçmesi için il merkezine özgü 3 tamamlayıcı durak
-        supplementary = [
-            (
-                f"{city_label} Kent Müzesi ve Tarihi Çarşı",
-                "kultur",
-                60.0,
-                2.0,
-                f"{city_label} tarihini, el sanatlarını ve yerel yaşam kültürünü yakından tanıma yürüyüşü.",
-            ),
-            (
-                f"{city_label} Yöresel Lezzetler ve Kahve Molası",
-                "gastronomi",
-                0.0,
-                2.0,
-                f"{province.region} mutfağının öne çıkan yemeklerini ve yerel tatlılarını tatma durağı.",
-            ),
-            (
-                f"{city_label} Panoramik Seyir ve Akşam Yürüyüşü",
-                "doga",
-                0.0,
-                1.5,
-                f"Gün batımında {city_label} manzarasını izleyip fotoğraf çekmek için keyifli akşam rotası.",
-            ),
-        ]
-        for j, (s_name, s_cat, s_fee, s_dur, s_desc) in enumerate(supplementary, start=len(attractions)):
-            dlat, dlon = offsets[j % len(offsets)]
-            attractions.append(
-                Attraction(
-                    name=s_name,
-                    category=s_cat,
-                    entry_fee_try=s_fee,
-                    duration_hours=s_dur,
-                    rating=4.5,
-                    district=city_label,
-                    lat=round(province.lat + dlat, 4),
-                    lon=round(province.lon + dlon, 4),
-                    description=s_desc,
-                )
-            )
-
         raw_dishes = item.get("local_dishes")
         dishes = (
             tuple(raw_dishes)

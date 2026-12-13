@@ -39,6 +39,20 @@
           0,
           2.0,
           "Geleneksel Adana kebabı, şalgam ve bici bici tadımı."
+        ],
+        [
+          "Kapıkaya Kanyonu",
+          "doga",
+          0,
+          2.5,
+          "Karaisalı'da Çakıt Suyu boyunca uzanan doğa yürüyüşü kanyonu."
+        ],
+        [
+          "Anavarza Antik Kenti",
+          "tarih",
+          120,
+          2.5,
+          "Kozan'da dev zafer takı ve sarp kayalık üzerindeki antik kale."
         ]
       ],
       "local_dishes": [
@@ -87,6 +101,20 @@
           0,
           1.0,
           "Kommagene kraliyet kadınlarına ait anıt mezar ve sütunlar."
+        ],
+        [
+          "Perre Antik Kenti",
+          "tarih",
+          100,
+          2.0,
+          "Kaya oyma mezarları ve Roma çeşmesiyle Kommagene şehri."
+        ],
+        [
+          "Yeni Kale (Kahta Kalesi)",
+          "tarih",
+          0,
+          1.5,
+          "Memlük ve Kommagene izlerini taşıyan vadiye hakim kale."
         ]
       ],
       "local_dishes": [
@@ -135,6 +163,20 @@
           0,
           1.5,
           "UNESCO gastronomi şehrinin yöresel lezzet durakları."
+        ],
+        [
+          "Emre Gölü ve Kral Kaya Mezarı",
+          "doga",
+          0,
+          2.0,
+          "Frig Vadisi içinde göl kenarında kayaya oyulmuş antik eserler."
+        ],
+        [
+          "Gazlıgöl Termal Kaplıcaları",
+          "doga",
+          200,
+          2.5,
+          "Antik çağdan beri şifa kaynağı olarak bilinen termal tesisler."
         ]
       ],
       "local_dishes": [
@@ -183,6 +225,20 @@
           0,
           1.5,
           "Telçeker köyü yakınlarında doğal jeolojik oluşum."
+        ],
+        [
+          "Balık Gölü",
+          "doga",
+          0,
+          2.5,
+          "Türkiye'nin en yüksek rakımlı göllerinden biri ve alabalık kıyısı."
+        ],
+        [
+          "Diyadin Kanyonu ve Kaplıcaları",
+          "doga",
+          0,
+          2.0,
+          "Murat Nehri'nin şekillendirdiği kanyon ve doğal sıcak sular."
         ]
       ],
       "local_dishes": [
@@ -231,6 +287,20 @@
           60,
           1.5,
           "Amasya'da valilik yapmış Osmanlı şehzadelerinin sergisi."
+        ],
+        [
+          "Borabay Gölü Tabiat Parkı",
+          "doga",
+          80,
+          2.5,
+          "Taşova'da kayın ormanlarıyla çevrili zümrüt yeşili krater gölü."
+        ],
+        [
+          "II. Bayezid Külliyesi ve Sabuncuoğlu Tıp Müzesi",
+          "tarih",
+          80,
+          2.0,
+          "Osmanlı dönemi şifahanesi ve tarihi tıp cerrahisi sergisi."
         ]
       ],
       "local_dishes": [
@@ -279,6 +349,27 @@
           120,
           2.0,
           "Şehri 360 derece gören seyir kulesi ve keyifli yürüyüş parkı."
+        ],
+        [
+          "Rahmi M. Koç Müzesi (Çengelhan)",
+          "kultur",
+          200,
+          2.0,
+          "Ankara Kalesi girişinde tarihi handa kurulu sanayi ve ulaşım müzesi."
+        ],
+        [
+          "Eymir Gölü",
+          "doga",
+          0,
+          2.5,
+          "ODTÜ ormanı içinde bisiklet ve doğa yürüyüşü gölü."
+        ],
+        [
+          "Beypazarı Tarihi Çarşı ve İnözü Vadisi",
+          "kultur",
+          0,
+          3.0,
+          "Geleneksel Osmanlı konakları, telkari çarşısı ve yöresel lezzetler."
         ]
       ],
       "local_dishes": [
@@ -327,6 +418,20 @@
           350,
           2.5,
           "Akustiğiyle dünyaca ünlü Roma tiyatrosu."
+        ],
+        [
+          "Perge Antik Kenti",
+          "tarih",
+          350,
+          2.5,
+          "Sütunlu caddesi, stadyumu ve hamamlarıyla görkemli Pamfilya kenti."
+        ],
+        [
+          "Olympos ve Yanartaş (Chimaera)",
+          "doga",
+          250,
+          3.5,
+          "Antik liman kalıntıları ve kayalardan binlerce yıldır çıkan doğal alevler."
         ]
       ],
       "local_dishes": [
@@ -375,6 +480,20 @@
           0,
           1.5,
           "Çoruh Vadisi'ne hakim panoramik seyir noktası."
+        ],
+        [
+          "Cehennem Deresi Kanyonu",
+          "doga",
+          0,
+          2.5,
+          "Ardanuç'ta dünyanın en dar ve sarp kanyon geçişlerinden biri."
+        ],
+        [
+          "Hatila Vadisi Milli Parkı ve Cam Teras",
+          "doga",
+          100,
+          2.5,
+          "220 metre yüksekte vadiye bakan cam seyir terası."
         ]
       ],
       "local_dishes": [
@@ -423,6 +542,20 @@
           0,
           1.5,
           "Kuşadası'nın simgesi tarihi deniz kalesi."
+        ],
+        [
+          "Priene ve Milet Antik Kentleri",
+          "tarih",
+          250,
+          3.0,
+          "Izgara şehir planının ilk örneği Priene ve filozof Thales'in kenti Milet."
+        ],
+        [
+          "Arapapıştı Kanyonu",
+          "doga",
+          200,
+          3.0,
+          "Bozdoğan'da Kemer Barajı sularında tekneyle gezilen etkileyici kanyon."
         ]
       ],
       "local_dishes": [
@@ -471,6 +604,20 @@
           0,
           1.5,
           "Zeytinyağlı Ege mutfağı ve sakızlı dondurma deneyimi."
+        ],
+        [
+          "Manyas Kuş Cenneti Milli Parkı",
+          "doga",
+          80,
+          2.5,
+          "Yüzlerce göçmen kuş türünü gözlem kulelerinden izleme noktası."
+        ],
+        [
+          "Sarımsaklı Plajı ve Badavut",
+          "deniz",
+          0,
+          3.0,
+          "Ayvalık'ta ince altın kumlu uzun Ege plajı."
         ]
       ],
       "local_dishes": [
@@ -519,6 +666,20 @@
           0,
           1.5,
           "Açık hava tarih müzesi ve seyir alanı."
+        ],
+        [
+          "Pelitözü Göleti",
+          "doga",
+          0,
+          2.0,
+          "Çam ağaçları çevresinde yürüyüş, bisiklet ve dinlenme göleti."
+        ],
+        [
+          "Metristepe Zafer Anıtı",
+          "tarih",
+          0,
+          1.5,
+          "İnönü Muharebeleri'nin kazanıldığı tarihi stratejik tepe."
         ]
       ],
       "local_dishes": [
@@ -567,6 +728,20 @@
           0,
           2.0,
           "Murat Nehri kenarında çok katlı kaya oyma yerleşim."
+        ],
+        [
+          "Çır Şelalesi",
+          "doga",
+          0,
+          2.0,
+          "Ilıcalar bölgesinde 50 metre yükseklikten dökülen görkemli şelale."
+        ],
+        [
+          "Kiğı Kalesi ve Sütaş Yaylası",
+          "tarih",
+          0,
+          2.5,
+          "Sarp kaya üzerine kurulu tarihi kale ve serin yayla manzarası."
         ]
       ],
       "local_dishes": [
@@ -615,6 +790,20 @@
           0,
           1.5,
           "Kuyu ateşinde pişen meşhur Bitlis büryanı."
+        ],
+        [
+          "Tatvan Sahili ve Van Gölü Kıyısı",
+          "doga",
+          0,
+          2.0,
+          "Van Gölü'nün batı kıyısında yürüyüş yolu ve feribot iskelesi."
+        ],
+        [
+          "El-Aman Hanı Kervansarayı",
+          "tarih",
+          0,
+          1.5,
+          "Rahva Yaylası'nda Anadolu'nun en büyük kervansaraylarından biri."
         ]
       ],
       "local_dishes": [
@@ -663,6 +852,20 @@
           0,
           2.0,
           "Sakin şehir unvanlı Osmanlı sivil mimarisi."
+        ],
+        [
+          "Kartalkaya ve Aladağ Yaylaları",
+          "doga",
+          0,
+          3.0,
+          "Köroğlu Dağları'nda kışın kayak, yazın serin yayla rotası."
+        ],
+        [
+          "Mudurnu Tarihi Evleri ve Armutçular Konağı",
+          "kultur",
+          0,
+          2.0,
+          "Ahilik geleneğinin yaşadığı tarihi İpek Yolu kasabası."
         ]
       ],
       "local_dishes": [
@@ -711,6 +914,20 @@
           100,
           1.5,
           "Sagalassos ve Kibyra'dan çıkan devasa imparator heykelleri."
+        ],
+        [
+          "Kibyra Antik Kenti",
+          "tarih",
+          200,
+          2.5,
+          "Gölhisar'da gladyatör stadyumu ve Medusa mozaiğiyle ünlü antik kent."
+        ],
+        [
+          "Lisinia Doğa ve Yaban Hayatı Parkı",
+          "doga",
+          0,
+          2.0,
+          "Burdur Gölü kenarında lavanta bahçeleri ve rehabilitasyon merkezi."
         ]
       ],
       "local_dishes": [
@@ -759,6 +976,27 @@
           0,
           1.5,
           "Bursa'nın dünyaca ünlü mutfak mirası."
+        ],
+        [
+          "Yeşil Türbe ve Yeşil Cami",
+          "tarih",
+          0,
+          2.0,
+          "Turkuaz çinileriyle Bursa'nın simgesi erken Osmanlı başyapıtı."
+        ],
+        [
+          "Gölyazı (Apolyont) ve Ağlayan Çınar",
+          "doga",
+          0,
+          3.0,
+          "Uluabat Gölü ortasında köprüyle bağlanan tarihi balıkçı yarımadası."
+        ],
+        [
+          "Trilye (Zeytinbağı) Sahil Kasabası",
+          "kultur",
+          0,
+          2.5,
+          "Mudanya'da tarihi taş evler, zeytinlikler ve sahil restoranları."
         ]
       ],
       "local_dishes": [
@@ -807,6 +1045,20 @@
           180,
           2.5,
           "Midilli manzaralı antik tapınak ve taş liman."
+        ],
+        [
+          "Aynalı Çarşı ve Kordon Truva Atı",
+          "kultur",
+          0,
+          2.0,
+          "Türkülere konu olmuş tarihi çarşı ve filmde kullanılan Truva Atı."
+        ],
+        [
+          "Gökçeada (İmroz) Zeytinliköy",
+          "deniz",
+          150,
+          4.0,
+          "Türkiye'nin en büyük adasında tarihi Rum köyleri ve bakir koylar."
         ]
       ],
       "local_dishes": [
@@ -855,6 +1107,20 @@
           0,
           1.5,
           "Şehre hakim seyir tepesi ve tarihi kalıntılar."
+        ],
+        [
+          "Tarihi Çamaşırhane ve Buğday Pazarı Medresesi",
+          "kultur",
+          0,
+          1.5,
+          "Restore edilmiş Osmanlı dönemi sosyal yaşam yapıları."
+        ],
+        [
+          "Alpsarı Göleti",
+          "doga",
+          0,
+          2.0,
+          "Korgun'da sakin doğa yürüyüşü ve piknik göleti."
         ]
       ],
       "local_dishes": [
@@ -903,6 +1169,20 @@
           80,
           2.0,
           "Hitit vazoları sergisi ve taze kavrulmuş Çorum leblebisi."
+        ],
+        [
+          "Osmancık Koyunbaba Köprüsü ve Kandiber Kalesi",
+          "tarih",
+          0,
+          2.0,
+          "Kızılırmak üzerindeki 15. yüzyıl Osmanlı taş köprüsü."
+        ],
+        [
+          "Kargı Yaylası",
+          "doga",
+          0,
+          2.5,
+          "Çam ormanları içinde serin Karadeniz-İç Anadolu geçiş yaylası."
         ]
       ],
       "local_dishes": [
@@ -951,6 +1231,20 @@
           120,
           2.5,
           "Serin yayla havası ve panoramik şehir manzarası."
+        ],
+        [
+          "Tripolis Antik Kenti",
+          "tarih",
+          100,
+          2.0,
+          "Buldan'da Büyük Menderes kıyısında gün yüzüne çıkarılan antik kent."
+        ],
+        [
+          "Buldan Tarihi Dokuma Sokakları",
+          "alisveris",
+          0,
+          2.0,
+          "Asırlık el tezgahı bezleri ve cumbalı tarihi Ege evleri."
         ]
       ],
       "local_dishes": [
@@ -999,6 +1293,20 @@
           150,
           2.0,
           "Arkeoloji müzesi ve tarihi konakların bulunduğu merkez."
+        ],
+        [
+          "Zerzevan Kalesi ve Mithras Tapınağı",
+          "tarih",
+          250,
+          3.0,
+          "Roma İmparatorluğu'nun sınır garnizonu ve dünyadaki son Mithras tapınağı."
+        ],
+        [
+          "Cahit Sıtkı Tarancı Kültür Müzesi",
+          "kultur",
+          80,
+          1.5,
+          "Diyarbakır bazalt taş mimarisinin en güzel avlu örneği."
         ]
       ],
       "local_dishes": [
@@ -1047,6 +1355,20 @@
           0,
           1.5,
           "Şehrin meşhur lezzet durakları ve Alipaşa Çarşısı."
+        ],
+        [
+          "Saros Körfezi ve Erikli Sahili",
+          "deniz",
+          0,
+          3.0,
+          "Kendi kendini temizleyen berrak Ege denizi koyları."
+        ],
+        [
+          "Üç Şerefeli Cami ve Eski Cami",
+          "tarih",
+          0,
+          1.5,
+          "Hat yazıları ve çokgen minareleriyle Osmanlı başkentinin simgeleri."
         ]
       ],
       "local_dishes": [
@@ -1095,6 +1417,20 @@
           0,
           1.5,
           "Cevizli sucuk (orcik), ağın leblebisi ve yöresel tatlar."
+        ],
+        [
+          "Buzluk Mağarası",
+          "doga",
+          0,
+          1.5,
+          "Harput'ta yazın doğal buz sarkıtları oluşturan ilginç jeolojik mağara."
+        ],
+        [
+          "Keban Baraj Gölü ve Çırçır Şelalesi",
+          "doga",
+          0,
+          2.5,
+          "Fırat suları kenarında alabalık restoranları ve şelale manzarası."
         ]
       ],
       "local_dishes": [
@@ -1143,6 +1479,20 @@
           0,
           1.5,
           "El işçiliği bakır ürünler ve meşhur Erzincan tulumu."
+        ],
+        [
+          "Ekşisu Mesire Alanı ve Doğal Maden Suyu",
+          "doga",
+          0,
+          1.5,
+          "Doğal maden suyu kaynakları ve yeşil dinlenme parkı."
+        ],
+        [
+          "Altıntepe Urartu Kalesi",
+          "tarih",
+          0,
+          1.5,
+          "Urartu döneminden kalma tapınak ve saray kalıntıları."
         ]
       ],
       "local_dishes": [
@@ -1191,6 +1541,20 @@
           0,
           1.5,
           "Erzurum mutfağının vazgeçilmez iki lezzeti."
+        ],
+        [
+          "Yakutiye Medresesi ve Üç Kümbetler",
+          "tarih",
+          100,
+          2.0,
+          "İlhanlı taş oymacılığı ve Anadolu Selçuklu anıt mezarları."
+        ],
+        [
+          "Narman Peri Bacaları (Kırmızı Periler Diyarı)",
+          "doga",
+          0,
+          3.0,
+          "Kızıl renkli doğal kanyon ve peri bacası oluşumları."
         ]
       ],
       "local_dishes": [
@@ -1239,6 +1603,20 @@
           0,
           1.5,
           "Tatar mutfağı mirası çıtır çibörek tadımı."
+        ],
+        [
+          "Kurşunlu Camii, Külliyesi ve Lületaşı Müzesi",
+          "kultur",
+          60,
+          2.0,
+          "Dünyanın ilk lületaşı müzesi ve el sanatları atölyeleri."
+        ],
+        [
+          "Kentpark ve Yapay Plaj",
+          "doga",
+          0,
+          2.0,
+          "Porsuk kıyısında gölet, binicilik alanı ve yürüyüş parkuru."
         ]
       ],
       "local_dishes": [
@@ -1287,6 +1665,20 @@
           0,
           2.5,
           "UNESCO gastronomi şehrinin sabah katmerden akşam kebaba lezzet şöleni."
+        ],
+        [
+          "Gaziantep Kalesi ve Panorama Müzesi",
+          "tarih",
+          120,
+          2.0,
+          "Şehir merkezindeki antik kale ve Antep savunması müzesi."
+        ],
+        [
+          "Emine Göğüş Mutfak Müzesi ve Bey Mahallesi",
+          "kultur",
+          80,
+          2.5,
+          "Türkiye'nin ilk mutfak müzesi ve tarihi taş konak sokakları."
         ]
       ],
       "local_dishes": [
@@ -1335,6 +1727,20 @@
           180,
           2.0,
           "Doğu Karadeniz'in yaşanabilir tek adası ve mitolojik kalıntılar."
+        ],
+        [
+          "Zeytinlik Mahallesi Tarihi Evleri",
+          "kultur",
+          0,
+          1.5,
+          "Giresun Kalesi eteklerinde koruma altındaki ahşap-taş konaklar."
+        ],
+        [
+          "Tirebolu Kalesi ve Çay Bahçeleri",
+          "tarih",
+          0,
+          2.0,
+          "Denize uzanan yarımada kalesi ve Karadeniz manzarası."
         ]
       ],
       "local_dishes": [
@@ -1383,6 +1789,20 @@
           0,
           2.5,
           "Tarihi taş yerleşim ve yöresel pestil-köme tadımı."
+        ],
+        [
+          "Süleymaniye Mahallesi (Eski Gümüşhane)",
+          "tarih",
+          0,
+          2.0,
+          "Tarihi cami, kilise, hamam ve taş konakların bir arada olduğu eski merkez."
+        ],
+        [
+          "Tomara Şelalesi Tabiat Parkı",
+          "doga",
+          60,
+          2.5,
+          "Şiran'da kayalardan kırk göz halinde fışkıran doğal şelale."
         ]
       ],
       "local_dishes": [
@@ -1431,6 +1851,20 @@
           0,
           1.5,
           "Sarp dağlar arasından akan Zap Suyu manzarası."
+        ],
+        [
+          "Berçelan Yaylası",
+          "doga",
+          0,
+          3.0,
+          "Yaz aylarında bile kar lekeleri görülen yüksek rakımlı yayla."
+        ],
+        [
+          "Tarihi Taş Köprü (Şemdinli)",
+          "tarih",
+          0,
+          1.5,
+          "Şemdinli Çayı üzerinde yüksek tek kemerli tarihi taş köprü."
         ]
       ],
       "local_dishes": [
@@ -1479,6 +1913,20 @@
           0,
           2.0,
           "Tepsi kebabı, humus, zahter salatası ve közde künefe."
+        ],
+        [
+          "Hatay Arkeoloji Müzesi",
+          "kultur",
+          300,
+          2.5,
+          "Dünyanın en büyük Roma dönemi mozaik sergilerinden biri."
+        ],
+        [
+          "Harbiye Şelaleleri",
+          "doga",
+          0,
+          2.0,
+          "Defne ağaçları arasından akan şelaleler ve yöresel sofralar."
         ]
       ],
       "local_dishes": [
@@ -1527,6 +1975,20 @@
           0,
           1.5,
           "Doğal gül suyu ve yöresel fırın kebabı."
+        ],
+        [
+          "Kovada Gölü Milli Parkı",
+          "doga",
+          80,
+          2.5,
+          "Zengin biyolojik çeşitliliği ve sonbahar renkleriyle göl parkı."
+        ],
+        [
+          "Antiocheia (Yalvaç) Antik Kenti",
+          "tarih",
+          120,
+          2.5,
+          "Pisidia bölgesinin başkenti, Augustus Tapınağı ve su kemerleri."
         ]
       ],
       "local_dishes": [
@@ -1575,6 +2037,20 @@
           0,
           1.5,
           "Sıcak tantuni ve köpüklü kerebiç tatlısı."
+        ],
+        [
+          "Kanlıdivane Antik Kenti",
+          "tarih",
+          150,
+          2.0,
+          "Derin doğal obruk çevresine kurulu antik kent ve kaya kabartmaları."
+        ],
+        [
+          "Yerköprü Şelalesi Tabiat Anıtı",
+          "doga",
+          80,
+          3.0,
+          "Mut'ta turkuaz su göleti ve ahşap köprüsüyle masalsı şelale."
         ]
       ],
       "local_dishes": [
@@ -1623,6 +2099,34 @@
           0,
           3.0,
           "Tarihi çarşılar ve Anadolu Yakası lezzet durakları."
+        ],
+        [
+          "Yerebatan Sarnıcı",
+          "tarih",
+          600,
+          1.5,
+          "Bizans döneminden kalma Medusa başlı sütunlu görkemli yeraltı sarnıcı."
+        ],
+        [
+          "Dolmabahçe Sarayı",
+          "tarih",
+          650,
+          2.5,
+          "Boğaz kıyısında Osmanlı'nın son dönem ihtişamlı sarayı ve kristal merdiveni."
+        ],
+        [
+          "Kız Kulesi ve Üsküdar Sahili",
+          "kultur",
+          400,
+          2.0,
+          "İstanbul Boğazı'nın simgesi tarihi kule ve Salacak gün batımı manzarası."
+        ],
+        [
+          "Balat ve Fener Tarihi Sokakları",
+          "kultur",
+          0,
+          2.5,
+          "Renkli cumbalı evler, antikacılar, kahveciler ve Fener Rum Lisesi."
         ]
       ],
       "local_dishes": [
@@ -1671,6 +2175,20 @@
           0,
           3.5,
           "Taş sokaklar, Ege sahilleri ve yöresel lezzetler."
+        ],
+        [
+          "Pergamon (Bergama) Antik Kenti ve Akropol",
+          "tarih",
+          400,
+          3.5,
+          "UNESCO mirası dik tiyatro, Zeus Sunağı alanı ve Asklepion."
+        ],
+        [
+          "Foça Eski Liman ve Siren Kayalıkları",
+          "deniz",
+          0,
+          3.0,
+          "Akdeniz foklarının yaşam alanı, taş evler ve sakin Ege limanı."
         ]
       ],
       "local_dishes": [
@@ -1719,6 +2237,27 @@
           80,
           2.5,
           "Dünyanın ilk tematik peynir müzesi, gravyer tadımı ve meşhur Kars kazı."
+        ],
+        [
+          "Kafkas Cephesi Harp Tarihi Müzesi (Kanlı Tabya)",
+          "tarih",
+          100,
+          2.0,
+          "1800'lerden kalma tabyada sesli-görsel canlandırmalı modern harp müzesi."
+        ],
+        [
+          "Sarıkamış Kayak Merkezi ve Katerina Av Köşkü",
+          "doga",
+          200,
+          3.5,
+          "Kristal karıyla ünlü sarıçam ormanları ve Baltık ahşap köşkü."
+        ],
+        [
+          "Kars Baltık Mimarisi Yürüyüş Rotası (Fethiye Camii & Taş Köprü)",
+          "kultur",
+          0,
+          2.0,
+          "19. yüzyıl kesme taş konakları, Kars Çayı ve tarihi hamamlar."
         ]
       ],
       "local_dishes": [
@@ -1767,6 +2306,20 @@
           0,
           1.5,
           "Daday ve Kastamonu mutfağının meşhur lezzetleri."
+        ],
+        [
+          "Küre Dağları Milli Parkı (Çatak Kanyonu Cam Teras)",
+          "doga",
+          100,
+          2.5,
+          "Azdavay'da 450 metre yüksekte nefes kesen kanyon cam terası."
+        ],
+        [
+          "Mahmut Bey Camii (Kasaba Köyü)",
+          "tarih",
+          0,
+          1.5,
+          "UNESCO Dünya Mirası listesindeki çivisiz ahşap ve kök boya nakışlı cami."
         ]
       ],
       "local_dishes": [
@@ -1815,6 +2368,20 @@
           0,
           1.5,
           "Kaşığa 40 tane sığan mantı ve tarihi çarşı alışverişi."
+        ],
+        [
+          "Soğanlı Vadisi ve Kaya Kiliseleri",
+          "tarih",
+          120,
+          3.0,
+          "Yeşilhisar'da Kapadokya uzantısı vadi, güvercinlikler ve bez bebekler."
+        ],
+        [
+          "Sultan Sazlığı Milli Parkı",
+          "doga",
+          80,
+          2.5,
+          "Erciyes manzaralı sazlıklar, sandal turu ve yüzlerce kuş türü."
         ]
       ],
       "local_dishes": [
@@ -1863,6 +2430,20 @@
           0,
           1.5,
           "Coğrafi işaretli üzüm içeceği ve yerel lezzetler."
+        ],
+        [
+          "Vize Küçük Ayasofya ve Antik Tiyatro",
+          "tarih",
+          0,
+          2.0,
+          "Sakin şehir Vize'de Trakya'nın bilinen tek antik Roma tiyatrosu."
+        ],
+        [
+          "Aşağı Pınar Açık Hava Köy Müzesi",
+          "kultur",
+          60,
+          1.5,
+          "8000 yıllık Neolitik dönem yaşamının canlandırıldığı arkeopark."
         ]
       ],
       "local_dishes": [
@@ -1911,6 +2492,27 @@
           0,
           1.5,
           "Bozkırın Tezenesi'nin hatırasını yaşatan kültür durağı."
+        ],
+        [
+          "Kaman Kalehöyük Arkeoloji Müzesi ve Japon Bahçesi",
+          "kultur",
+          120,
+          2.5,
+          "Höyük şeklinde tasarlanan ödüllü müze ve Türkiye'nin en büyük Japon bahçesi."
+        ],
+        [
+          "Mucur Yeraltı Şehri",
+          "tarih",
+          80,
+          1.5,
+          "Erken Hristiyanlık dönemine ait çok katlı kaya oyma yeraltı yerleşimi."
+        ],
+        [
+          "Kırşehir Terme Kaplıcaları ve Aşıkpaşa Tabiat Parkı",
+          "doga",
+          100,
+          2.0,
+          "Şifalı termal sular ve şehir içi doğa yürüyüş parkı."
         ]
       ],
       "local_dishes": [
@@ -1959,6 +2561,20 @@
           0,
           2.5,
           "Karadeniz kıyısında dalgaların şekillendirdiği doğal kayalıklar."
+        ],
+        [
+          "Eskihisar Kalesi ve Osman Hamdi Bey Müzesi",
+          "tarih",
+          80,
+          2.0,
+          "Gebze sahilinde tarihi Bizans kalesi ve ünlü ressamın köşkü."
+        ],
+        [
+          "Ballıkayalar Tabiat Parkı",
+          "doga",
+          80,
+          2.5,
+          "Kanyon yürüyüşü, kaya tırmanışı ve şelalelerle doğa alanı."
         ]
       ],
       "local_dishes": [
@@ -2007,6 +2623,20 @@
           0,
           1.5,
           "Meşhur taş fırın lezzetleri ve bamya çorbası."
+        ],
+        [
+          "Karatay Medresesi (Çini Eserler) ve İnce Minareli Medrese",
+          "tarih",
+          150,
+          2.0,
+          "Anadolu Selçuklu çini ve taş oymacılığının başyapıt müzeleri."
+        ],
+        [
+          "Beyşehir Gölü ve Eşrefoğlu Camii",
+          "tarih",
+          0,
+          3.5,
+          "UNESCO mirası ahşap direkli cami ve Türkiye'nin en büyük tatlı su gölü."
         ]
       ],
       "local_dishes": [
@@ -2055,6 +2685,20 @@
           150,
           2.5,
           "Şifalı sıcak sularla dinlenme molası."
+        ],
+        [
+          "Frig Vadisi (Dumlupınar ve Yenice Çiftliği)",
+          "tarih",
+          0,
+          2.5,
+          "Kaya anıtları, peribacaları ve Başkomutan Tarihi Milli Parkı."
+        ],
+        [
+          "Döner Gazino ve Hıdırlık Seyir Tepesi",
+          "doga",
+          0,
+          1.5,
+          "Çam ormanları içinden tüm Kütahya'yı izleme noktası."
         ]
       ],
       "local_dishes": [
@@ -2103,6 +2747,20 @@
           0,
           1.5,
           "Gün kurusu kayısı, analizli yöresel tatlar ve kağıt kebabı."
+        ],
+        [
+          "Battalgazi Ulu Camii ve Silahtar Mustafa Paşa Kervansarayı",
+          "tarih",
+          0,
+          2.0,
+          "Eski Malatya'da Selçuklu tuğla-çini mimarisi ve Osmanlı hanı."
+        ],
+        [
+          "Orduzu Pınarbaşı ve Gelincik Tepesi",
+          "doga",
+          0,
+          2.0,
+          "Gölet kenarında yürüyüş ve şehir manzarası."
         ]
       ],
       "local_dishes": [
@@ -2151,6 +2809,20 @@
           0,
           1.5,
           "Odun ateşinde Manisa kebabı ve tarihi şifa geleneği."
+        ],
+        [
+          "Aigai Antik Kenti",
+          "tarih",
+          150,
+          2.5,
+          "Yunt Dağı zirvesinde kurulmuş etkileyici Aiolya kenti."
+        ],
+        [
+          "Muradiye Camii ve Tarihi Kula Evleri",
+          "kultur",
+          0,
+          2.5,
+          "Mimar Sinan'ın Ege'deki eseri ve koruma altındaki ahşap Kula sokakları."
         ]
       ],
       "local_dishes": [
@@ -2199,6 +2871,20 @@
           0,
           1.5,
           "Keçi sütlü dövme dondurma ve yöresel et yemekleri."
+        ],
+        [
+          "Germanicia Antik Kenti Mozaikleri",
+          "tarih",
+          100,
+          2.0,
+          "Roma dönemine ait şehir içi açık hava mozaik kalıntıları."
+        ],
+        [
+          "Yeşilgöz Obruğu",
+          "doga",
+          0,
+          2.0,
+          "Tekir'de zümrüt yeşili berrak su kaynağı ve mesire alanı."
         ]
       ],
       "local_dishes": [
@@ -2247,6 +2933,20 @@
           60,
           3.0,
           "Gümüş telkari sanatı, Süryani çöreği ve badem şekeri."
+        ],
+        [
+          "Kasımiye Medresesi",
+          "tarih",
+          80,
+          2.0,
+          "Eyvanı, havuzu ve Mezopotamya manzarasıyla Artuklu-Akkoyunlu eseri."
+        ],
+        [
+          "Mor Gabriel Manastırı ve Beyazsu",
+          "kultur",
+          150,
+          3.0,
+          "Dünyanın ayakta duran en eski Süryani Ortodoks manastırlarından biri."
         ]
       ],
       "local_dishes": [
@@ -2295,6 +2995,20 @@
           200,
           3.0,
           "Ege ve Akdeniz'in birleştiği yarımada ucunda antik kent."
+        ],
+        [
+          "Dalyan Kaya Mezarları ve İztuzu Plajı",
+          "deniz",
+          250,
+          4.0,
+          "Caretta caretta kaplumbağalarının yuvası kumsal ve sazlık tekne turu."
+        ],
+        [
+          "Saklıkent Kanyonu ve Kayaköy",
+          "doga",
+          250,
+          3.5,
+          "Buz gibi kanyon yürüyüşü ve tarihi taş hayalet köy."
         ]
       ],
       "local_dishes": [
@@ -2343,6 +3057,20 @@
           0,
           2.0,
           "Tarihi kalıntılar ve yöresel çorti aşı ile Muş köftesi."
+        ],
+        [
+          "Haspet Kalesi",
+          "tarih",
+          0,
+          1.5,
+          "Urartu döneminden kalma Muş Ovası'na hakim kale kalıntıları."
+        ],
+        [
+          "Kayalıdere Antik Kenti",
+          "tarih",
+          0,
+          2.0,
+          "Varto'da Urartu kaya mezarları ve tapınak kalıntıları."
         ]
       ],
       "local_dishes": [
@@ -2391,6 +3119,20 @@
           150,
           2.5,
           "Kızılırmak kiliyle çömlek deneyimi ve yöresel mutfak."
+        ],
+        [
+          "Paşabağları (Rahipler Vadisi) ve Zelve",
+          "doga",
+          280,
+          2.5,
+          "Üç başlı dev peri bacaları ve eski kaya yerleşimi."
+        ],
+        [
+          "Kızılçukur Vadisi Gün Batımı",
+          "doga",
+          100,
+          2.0,
+          "Güneş batarken kızaran tüf kayalarıyla Kapadokya'nın en güzel seyir noktası."
         ]
       ],
       "local_dishes": [
@@ -2439,6 +3181,20 @@
           0,
           2.0,
           "Kalp şeklindeki termal volkanik göl."
+        ],
+        [
+          "Niğde Kalesi, Saat Kulesi ve Alaeddin Camii",
+          "tarih",
+          0,
+          2.0,
+          "Taç kapısındaki taçlı kadın gölgesiyle ünlü Selçuklu camisi."
+        ],
+        [
+          "Çiniligöl ve Karagöl (Bolkar Dağları)",
+          "doga",
+          0,
+          3.5,
+          "Yüksek rakımlı buzul gölleri ve doğa yürüyüşü."
         ]
       ],
       "local_dishes": [
@@ -2487,6 +3243,20 @@
           60,
           2.5,
           "Gölköy'de sakin orman yürüyüşü ve fotoğraf rotası."
+        ],
+        [
+          "Çambaşı Yaylası ve Doğa Tesisi",
+          "doga",
+          0,
+          3.0,
+          "2000 metre rakımda yazın yayla, kışın Karadeniz'in en yakın kayak merkezi."
+        ],
+        [
+          "Hoynat Adası ve Kurul Kalesi",
+          "tarih",
+          0,
+          2.0,
+          "Kibele heykelinin bulunduğu antik kale ve kuş adası."
         ]
       ],
       "local_dishes": [
@@ -2535,6 +3305,20 @@
           0,
           2.0,
           "Çeçeva (Haremtepe) çay terasları ve muhlama tadımı."
+        ],
+        [
+          "Elevit, Gito ve Badara Yaylaları",
+          "doga",
+          0,
+          3.5,
+          "Kaçkar eteklerinde bulutların üstünde doğa ve fotoğraf rotası."
+        ],
+        [
+          "Rize Kalesi ve Ziraat Çay Bahçesi",
+          "kultur",
+          0,
+          1.5,
+          "Şehre tepeden bakan tarihi kale ve bahçede taze Rize çayı."
         ]
       ],
       "local_dishes": [
@@ -2583,6 +3367,20 @@
           0,
           1.5,
           "Bizans taş köprüsü ve meşhur Sakarya ıslama köftesi."
+        ],
+        [
+          "Maden Deresi ve Şelalesi",
+          "doga",
+          0,
+          2.5,
+          "Kocaali'de eski maden tünelleri arasından kanyon yürüyüşü."
+        ],
+        [
+          "Poyrazlar Gölü Tabiat Parkı",
+          "doga",
+          80,
+          2.0,
+          "Orman içinde sakin göl kenarı yürüyüşü ve bisiklet."
         ]
       ],
       "local_dishes": [
@@ -2631,6 +3429,20 @@
           0,
           3.0,
           "UNESCO aday sulak alan ve çıtır Samsun pidesi."
+        ],
+        [
+          "Kabaceviz Şelaleleri",
+          "doga",
+          60,
+          2.5,
+          "Çarşamba'da üç kademeli doğa harikası şelale yürüyüşü."
+        ],
+        [
+          "Gazi Müzesi ve Tütün İskelesi",
+          "tarih",
+          0,
+          2.0,
+          "Atatürk'ün Samsun'a çıktığı tarihi iskele ve kaldığı Mantıka Palas."
         ]
       ],
       "local_dishes": [
@@ -2679,6 +3491,20 @@
           0,
           1.5,
           "Bölgeye özgü enfes sofra lezzetleri."
+        ],
+        [
+          "Siirt Ulu Camii ve Çinili Minare",
+          "tarih",
+          0,
+          1.5,
+          "Selçuklu döneminden kalma eşsiz eğik çinili minare."
+        ],
+        [
+          "Sağlarca (Billoris) Kaplıcası",
+          "doga",
+          100,
+          2.0,
+          "Botan Çayı kenarında doğal kükürtlü sıcak su kaynağı."
         ]
       ],
       "local_dishes": [
@@ -2727,6 +3553,20 @@
           0,
           2.0,
           "En kuzey noktası ziyareti ve cevizli-yoğurtlu Sinop mantısı."
+        ],
+        [
+          "Sinop Kalesi ve Aşıklar Caddesi",
+          "tarih",
+          0,
+          2.0,
+          "Antik surlar üzerinde deniz manzaralı yürüyüş."
+        ],
+        [
+          "Sarıkum Gölü Tabiat Koruma Alanı",
+          "doga",
+          0,
+          2.0,
+          "Deniz, kumul, orman ve gölün birleştiği nadir ekosistem."
         ]
       ],
       "local_dishes": [
@@ -2775,6 +3615,20 @@
           80,
           3.0,
           "Gürün'de akvaryum berraklığında turkuaz göl ve yöresel lezzetler."
+        ],
+        [
+          "Kangal Balıklı Kaplıca",
+          "doga",
+          250,
+          2.5,
+          "Dünyaca ünlü doktor balıklı doğal şifa kaplıcası."
+        ],
+        [
+          "Şifaiye Medresesi ve Buruciye Medresesi",
+          "tarih",
+          0,
+          1.5,
+          "Anadolu'nun en büyük Selçuklu şifahanesi ve tarihi meydan."
         ]
       ],
       "local_dishes": [
@@ -2823,6 +3677,20 @@
           0,
           1.5,
           "Meşhur köfte, acı sos ve tahinli tatlı keyfi."
+        ],
+        [
+          "Hora Feneri (Hoşköy)",
+          "kultur",
+          0,
+          1.5,
+          "1861 yapımı tarihi deniz feneri ve Marmara manzarası."
+        ],
+        [
+          "Kumbağ Sahili ve Çamlıköy",
+          "deniz",
+          0,
+          2.5,
+          "Ganos eteklerinde sakin plaj ve doğa kamp alanı."
         ]
       ],
       "local_dishes": [
@@ -2871,6 +3739,20 @@
           0,
           1.5,
           "Özel dikey ocakta pişen sebzeli Tokat kebabı."
+        ],
+        [
+          "Niksar Kalesi ve Yağıbasan Medresesi",
+          "tarih",
+          0,
+          2.5,
+          "Anadolu'nun ilk tıp medresesi ve Danişmendli başkenti kalesi."
+        ],
+        [
+          "Kaz Gölü Kuş Cenneti ve Zile Kalesi",
+          "doga",
+          0,
+          2.5,
+          "Sezar'ın 'Veni Vidi Vici' dediği Zile Kalesi ve sulak alan."
         ]
       ],
       "local_dishes": [
@@ -2919,6 +3801,20 @@
           50,
           2.0,
           "Semaverde çay, tereyağlı kuymak ve Akçaabat köftesi."
+        ],
+        [
+          "Çal Mağarası",
+          "doga",
+          120,
+          2.0,
+          "Düzköy'de içinden dere ve şelale akan dünyanın en uzun mağaralarından biri."
+        ],
+        [
+          "Hıdırnebi Yaylası ve Sera Gölü",
+          "doga",
+          60,
+          3.0,
+          "Sis denizi manzaralı yayla ve göl kenarı kahvaltı durağı."
         ]
       ],
       "local_dishes": [
@@ -2967,6 +3863,20 @@
           0,
           2.5,
           "Doğal şelale duvarları ve serin vadi rotası."
+        ],
+        [
+          "Bağın Kalesi ve Kaplıcaları",
+          "tarih",
+          0,
+          2.0,
+          "Mazgirt'te Peri Suyu kıyısında Urartu kalesi ve sıcak sular."
+        ],
+        [
+          "Dereova (Gelin Pınarı) Şelalesi",
+          "doga",
+          0,
+          1.5,
+          "Nazımiye'de üç ayrı koldan akan doğa harikası şelale."
         ]
       ],
       "local_dishes": [
@@ -3015,6 +3925,20 @@
           100,
           3.0,
           "Konik kerpiç evler, çiğ köfte ve şıllık tatlısı."
+        ],
+        [
+          "Karahantepe Ören Yeri",
+          "tarih",
+          250,
+          2.5,
+          "Taş Tepeler projesinin Göbeklitepe ile çağdaş dev Neolitik yerleşimi."
+        ],
+        [
+          "Şanlıurfa Arkeoloji ve Haleplibahçe Mozaik Müzesi",
+          "kultur",
+          300,
+          2.5,
+          "Türkiye'nin en büyük arkeoloji müzesi ve Amazon Kraliçeleri mozaikleri."
         ]
       ],
       "local_dishes": [
@@ -3063,6 +3987,20 @@
           0,
           2.0,
           "Üç yanı kanyonla çevrili etkileyici antik kent."
+        ],
+        [
+          "Taşyaran Vadisi Tabiat Parkı",
+          "doga",
+          60,
+          2.0,
+          "Su ve rüzgarın mermer kayaları oyduğu renkli doğal vadi."
+        ],
+        [
+          "Atatürk ve Etnografya Müzesi",
+          "kultur",
+          0,
+          1.5,
+          "Kurtuluş Savaşı karargahı olarak kullanılan tarihi Uşak konağı."
         ]
       ],
       "local_dishes": [
@@ -3111,6 +4049,20 @@
           0,
           2.0,
           "Otlu peynir, murtuğa, kavut ve bal-kaymaklı dev kahvaltı sofrası."
+        ],
+        [
+          "Hoşap Kalesi",
+          "tarih",
+          0,
+          2.0,
+          "Gürpınar'da sarp kaya kütlesi üzerine kurulu masalsı Osmanlı kalesi."
+        ],
+        [
+          "Van Müzesi ve Çavuştepe Urartu Kalesi",
+          "tarih",
+          200,
+          2.5,
+          "Urartu medeniyetinin çivi yazılı eserleri ve modern müze."
         ]
       ],
       "local_dishes": [
@@ -3159,6 +4111,20 @@
           0,
           1.5,
           "Yozgat'a özgü yöresel lezzetler."
+        ],
+        [
+          "Kazankaya Kanyonu",
+          "doga",
+          0,
+          3.0,
+          "Aydıncık'ta Çekerek Irmağı boyunca 10 km uzunluğunda kanyon."
+        ],
+        [
+          "Kerkenez Harabeleri (Pteria Antik Kenti)",
+          "tarih",
+          0,
+          2.0,
+          "Demir Çağı'nın Anadolu'daki en büyük kayıp şehir kalıntısı."
         ]
       ],
       "local_dishes": [
@@ -3207,6 +4173,20 @@
           0,
           2.5,
           "Karadeniz kıyısında kazıları süren antik liman kenti."
+        ],
+        [
+          "Harmankaya Şelaleleri",
+          "doga",
+          0,
+          2.5,
+          "Şehir merkezine yakın kanyon içi doğa yürüyüşü ve şelaleler."
+        ],
+        [
+          "Varagel Tüneli ve Kozlu Sahili",
+          "kultur",
+          0,
+          1.5,
+          "Karadeniz kıyısında yürüyüş tüneli ve deniz manzarası."
         ]
       ],
       "local_dishes": [
@@ -3255,6 +4235,20 @@
           0,
           1.5,
           "Ayna gibi yansıma veren bembeyaz tuz düzlüğü."
+        ],
+        [
+          "Hasan Dağı ve Helvadere",
+          "doga",
+          0,
+          2.5,
+          "3268 metrelik sönmüş volkan eteklerinde serin yayla ve antik Nora kalıntıları."
+        ],
+        [
+          "Eğri Minare ve Zinciriye Medresesi",
+          "tarih",
+          0,
+          1.5,
+          "Selçuklu döneminden kalma kızıl tuğlalı eğik minare."
         ]
       ],
       "local_dishes": [
@@ -3303,6 +4297,20 @@
           0,
           1.5,
           "Şehir merkezi yürüyüşü ve yöresel lor dolması."
+        ],
+        [
+          "Sırakayalar Şelalesi",
+          "doga",
+          0,
+          2.0,
+          "Sarp kayalardan iki ayrı koldan dökülen serin şelale."
+        ],
+        [
+          "Dede Korkut Kümbeti ve Kop Dağı",
+          "kultur",
+          0,
+          2.0,
+          "Masat Köyü'ndeki tarihi anıt ve yüksek dağ geçidi."
         ]
       ],
       "local_dishes": [
@@ -3351,6 +4359,20 @@
           0,
           2.5,
           "Karadağ eteklerinde erken Bizans dönemi taş yapıları."
+        ],
+        [
+          "Ermenek Turkuaz Baraj Gölü ve Tol Medrese",
+          "doga",
+          0,
+          3.0,
+          "Toroslar arasında tekne turu yapılan turkuaz kanyon gölü."
+        ],
+        [
+          "Aktekke (Mader-i Mevlana) Camii",
+          "kultur",
+          0,
+          1.5,
+          "Mevlana'nın annesi ve ailesinin türbesinin bulunduğu tarihi külliye."
         ]
       ],
       "local_dishes": [
@@ -3399,6 +4421,20 @@
           0,
           1.5,
           "Kızılırmak kenarında dinlenme alanı."
+        ],
+        [
+          "Karaahmetli Tabiat Parkı (Kapulukaya)",
+          "doga",
+          60,
+          2.5,
+          "Baraj gölü kıyısında doğa yürüyüşü ve kuş gözlem parkı."
+        ],
+        [
+          "Ceride ve Koçubaba Türbesi",
+          "kultur",
+          0,
+          1.5,
+          "Bölgenin köklü kültür ve tarih mirası."
         ]
       ],
       "local_dishes": [
@@ -3447,6 +4483,20 @@
           0,
           1.5,
           "Yöresel Güneydoğu mutfağı deneyimi."
+        ],
+        [
+          "Mor Aho Manastırı ve Hızır Bey Camii",
+          "kultur",
+          0,
+          1.5,
+          "Sason ve Hasankeyf çevresindeki tarihi taş yapılar."
+        ],
+        [
+          "Sason Mereto Dağı ve Yaylaları",
+          "doga",
+          0,
+          3.0,
+          "Yüksek dağ manzarası ve doğal yayla rotası."
         ]
       ],
       "local_dishes": [
@@ -3495,6 +4545,20 @@
           0,
           2.5,
           "İdil'de el değmemiş vadi ve doğa manzarası."
+        ],
+        [
+          "Finik Ören Yeri ve Kalesi",
+          "tarih",
+          0,
+          2.0,
+          "Güçlükonak'ta Dicle kıyısında kaya mezarları ve antik kale."
+        ],
+        [
+          "Nuh Peygamber Türbesi ve Cizre Surları",
+          "kultur",
+          0,
+          1.5,
+          "Cizre merkezinde binlerce yıllık inanç ve tarih durağı."
         ]
       ],
       "local_dishes": [
@@ -3543,6 +4607,34 @@
           0,
           1.5,
           "Otuz çeşit sebzeyle yapılan meşhur Amasra salatası."
+        ],
+        [
+          "Ulukaya Şelalesi ve Kanyonu",
+          "doga",
+          0,
+          2.5,
+          "Ulus'ta 20 metre yükseklikten dökülen efsanevi şelale ve kanyon yürüyüşü."
+        ],
+        [
+          "Kuşkayası Yol Anıtı",
+          "tarih",
+          0,
+          1.5,
+          "Roma İmparatoru Claudius döneminden kalma Anadolu'daki tek kayaya oyulmuş yol anıtı."
+        ],
+        [
+          "Amasra Müzesi ve Çekiciler Çarşısı",
+          "kultur",
+          100,
+          2.0,
+          "Roma-Bizans eserleri müzesi ve el oyması şimşir ahşap çarşısı."
+        ],
+        [
+          "Küre Dağları Milli Parkı (Bartın-Arıt Kapısı)",
+          "doga",
+          60,
+          3.0,
+          "Zengin orman ekosistemi, şelaleler ve doğa yürüyüşü parkurları."
         ]
       ],
       "local_dishes": [
@@ -3591,6 +4683,20 @@
           0,
           2.5,
           "Sarıçam ormanları arasında kayak ve doğa yürüyüşü."
+        ],
+        [
+          "Çıldır Akçakale ve Kuş Adası",
+          "doga",
+          0,
+          2.0,
+          "Neolitik kalıntılar taşıyan göl adası ve kuş gözlem alanı."
+        ],
+        [
+          "Posof Ilgar Dağı ve Badela Ormanları",
+          "doga",
+          0,
+          2.5,
+          "Sınır ilçesi Posof'ta bakir ormanlar ve elma bahçeleri."
         ]
       ],
       "local_dishes": [
@@ -3639,6 +4745,20 @@
           0,
           1.5,
           "İpek Yolu üzerindeki tarihi Selçuklu kervansarayı."
+        ],
+        [
+          "Koçbaşı Mezarları ve Meteoroloji Tepesi",
+          "tarih",
+          0,
+          1.5,
+          "Karakoyunlu dönemine ait taş koç heykelli tarihi mezarlık."
+        ],
+        [
+          "Aras Kuş Cenneti",
+          "doga",
+          0,
+          2.0,
+          "Tuzluca'da yüzlerce göçmen kuş türünün halkalandığı doğa istasyonu."
         ]
       ],
       "local_dishes": [
@@ -3687,6 +4807,20 @@
           100,
           2.0,
           "Binlerce bitki türüne ev sahipliği yapan canlı ağaç müzesi."
+        ],
+        [
+          "Delmece Yaylası ve Dipsiz Göl",
+          "doga",
+          0,
+          3.0,
+          "Çınarcık üstünde çam ve kestane ormanlarıyla çevrili serin yayla."
+        ],
+        [
+          "Erikli Şelalesi (Çifte Şelale)",
+          "doga",
+          60,
+          2.5,
+          "Teşvikiye'de kamp ve doğa yürüyüşü için popüler ikiz şelale."
         ]
       ],
       "local_dishes": [
@@ -3735,6 +4869,20 @@
           0,
           1.5,
           "Dünyaca ünlü hafif lokum ve safranlı lezzetler."
+        ],
+        [
+          "Yenice Ormanları ve Şeker Kanyonu",
+          "doga",
+          0,
+          3.0,
+          "WWF tarafından koruma öncelikli seçilen anıt ağaç ormanları ve kanyon."
+        ],
+        [
+          "Yörük Köyü",
+          "kultur",
+          0,
+          2.0,
+          "Safranbolu'ya 11 km mesafede bozulmamış tarihi Bektaşi-Türkmen köyü."
         ]
       ],
       "local_dishes": [
@@ -3783,6 +4931,20 @@
           0,
           1.5,
           "Bol fıstıklı tatlı ve odun fırınında Kilis tavası."
+        ],
+        [
+          "Söğütlüdere Mesire Alanı",
+          "doga",
+          0,
+          1.5,
+          "Şehir dışında serin çamlık ve dinlenme alanı."
+        ],
+        [
+          "Tarihi Salih Ağa Kasteli ve Eski Hamamlar",
+          "tarih",
+          0,
+          1.5,
+          "Kilis'in taş su mimarisi ve tarihi çarşı kültürü."
         ]
       ],
       "local_dishes": [
@@ -3831,6 +4993,20 @@
           0,
           2.0,
           "Serin yaz yaylası ve taze kavrulmuş yer fıstığı."
+        ],
+        [
+          "Toprakkale Kalesi",
+          "tarih",
+          0,
+          1.5,
+          "Çukurova geçiş yolunu kontrol eden siyah bazalt taşlı antik kale."
+        ],
+        [
+          "Maksutoğlu Yaylası ve Sabun Çayı Şelalesi",
+          "doga",
+          0,
+          2.5,
+          "Düziçi'nde serin yayla ve şelale yürüyüşü."
         ]
       ],
       "local_dishes": [
@@ -3879,6 +5055,20 @@
           0,
           2.5,
           "Kuş gözlem gölü ve Batı Karadeniz'in antik tiyatrosu."
+        ],
+        [
+          "Aydınpınar Şelaleleri Tabiat Parkı",
+          "doga",
+          80,
+          2.5,
+          "Beş ayrı kümeden oluşan serin şelale ve yürüyüş yolu."
+        ],
+        [
+          "Fakıllı Mağarası ve Topuk Yaylası",
+          "doga",
+          80,
+          3.0,
+          "Akçakoca'da sarkıtlı mağara ve gölet kenarı çam yaylası."
         ]
       ],
       "local_dishes": [

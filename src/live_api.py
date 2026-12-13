@@ -21,6 +21,7 @@ from urllib.error import URLError
 from urllib.parse import quote, quote_plus, urlencode
 from urllib.request import Request, urlopen
 
+from src.data_loader import normalize_text
 from src.models import (
     Attraction,
     BudgetTier,
@@ -320,6 +321,13 @@ class LiveTravelDataClient:
         """Seçilen şehir için doğrudan Google Hotels arama bağlantısı oluşturur."""
         query = quote_plus(f"{destination_city} otelleri")
         return f"https://www.google.com/travel/hotels?q={query}&curr=TRY&hl=tr"
+
+    @staticmethod
+    def build_obilet_bus_url(departure_city: str, destination_city: str) -> str:
+        """Yurt içi iki şehir için doğrudan Obilet sefer arama bağlantısı oluşturur."""
+        dep_slug = normalize_text(departure_city.split("(")[0]).replace(" ", "-")
+        dest_slug = normalize_text(destination_city.split("(")[0]).replace(" ", "-")
+        return f"https://www.obilet.com/otobus-bileti/{dep_slug}-{dest_slug}"
 
     def fetch_exchange_rates(
         self,
@@ -686,18 +694,18 @@ class LiveTravelDataClient:
     def fetch_live_attractions(
         self,
         city: City,
-        limit: int = 8,
+        limit: int = 5,
         timeout: float = 7.0,
     ) -> list[Attraction]:
-        """OpenStreetMap Overpass API üzerinden şehirdeki ek gerçek mekanları getirir."""
+        """OpenStreetMap Overpass API üzerinden yalnızca Wikipedia/Wikidata onaylı simge yapıları ekler."""
         lat, lon = city.center_coords
         if lat == 0.0 and lon == 0.0:
             return list(city.attractions)
 
         query = (
             f"[out:json][timeout:6];"
-            f"(nwr['tourism'~'museum|attraction']['name'](around:8000,{lat},{lon});"
-            f"nwr['historic'~'castle|monument|ruins']['name'](around:8000,{lat},{lon}););"
+            f"(nwr['tourism'~'museum|attraction']['wikipedia'](around:8000,{lat},{lon});"
+            f"nwr['historic'~'castle|monument|ruins']['wikipedia'](around:8000,{lat},{lon}););"
             f"out center {limit * 2};"
         )
         data = self._query_overpass(query, timeout)
@@ -708,32 +716,41 @@ class LiveTravelDataClient:
             if not isinstance(elements, list) or not elements:
                 return list(city.attractions)
 
-            existing_names = {a.name.lower() for a in city.attractions}
+            existing_names = {normalize_text(a.name) for a in city.attractions}
             merged = list(city.attractions)
 
             for elem in elements:
                 tags = elem.get("tags") or {}
                 name = str(tags.get("name", "")).strip()
-                if not name or name.lower() in existing_names:
+                norm_name = normalize_text(name)
+                if not name or norm_name in existing_names:
                     continue
-                existing_names.add(name.lower())
+                if any(norm_name in ex or ex in norm_name for ex in existing_names):
+                    continue
+                existing_names.add(norm_name)
 
                 center = elem.get("center") or elem
                 e_lat = float(center.get("lat") or lat)
                 e_lon = float(center.get("lon") or lon)
+                is_museum = tags.get("tourism") == "museum"
                 category = "tarih" if "historic" in tags else "kultur"
+                desc = (
+                    f"{city.name.split(' (')[0]} bölgesinde Wikipedia kayıtlı tarihi ve kültürel müze."
+                    if is_museum
+                    else f"{city.name.split(' (')[0]} bölgesinde Wikipedia kayıtlı tarihi simge yapı."
+                )
 
                 merged.append(
                     Attraction(
                         name=name,
                         category=category,
-                        entry_fee_try=100.0 if tags.get("tourism") == "museum" else 0.0,
+                        entry_fee_try=100.0 if is_museum else 0.0,
                         duration_hours=1.5,
-                        rating=4.5,
+                        rating=4.6,
                         district=city.name.split(" (")[0],
                         lat=round(e_lat, 4),
                         lon=round(e_lon, 4),
-                        description="OpenStreetMap üzerinden canlı bulunan turistik nokta.",
+                        description=desc,
                     )
                 )
                 if len(merged) >= len(city.attractions) + limit:

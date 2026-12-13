@@ -68,6 +68,15 @@ class TestDataLoader(unittest.TestCase):
         for prov in self.repo.list_provinces():
             city = self.repo.get_city(prov.id)
             self.assertGreaterEqual(len(city.local_dishes), 3)
+            self.assertGreaterEqual(len(city.attractions), 6)
+            self.assertFalse(
+                any("Panoramik Seyir ve Akşam Yürüyüşü" in a.name for a in city.attractions)
+            )
+
+        bartin = self.repo.get_city("Bartın")
+        self.assertGreaterEqual(len(bartin.attractions), 8)
+        self.assertTrue(any("Amasra" in a.name for a in bartin.attractions))
+        self.assertTrue(any("Ulukaya" in a.name for a in bartin.attractions))
 
     def test_turkish_character_normalization_lookup(self) -> None:
         self.assertEqual(normalize_text("İstanbul"), "istanbul")
@@ -185,6 +194,29 @@ class TestTransportCalculator(unittest.TestCase):
         self.assertGreaterEqual(kamil.one_way_per_person_try, 550.0)
         self.assertLessEqual(kamil.one_way_per_person_try, 680.0)
         self.assertAlmostEqual(kamil.total_cost_try, kamil.one_way_per_person_try * 4, places=2)
+
+    def test_kayseri_bartin_and_europe_2026_calibration(self) -> None:
+        bartin = self.repo.get_city("Bartın")
+        kamil = self.calc.select_option(
+            bartin, "Kayseri", preferred_mode=TransportMode.OTOBUS, preferred_provider="Kamil Koç"
+        )
+        # 2026 Obilet referansı: Kayseri-Bartın aktarmalı/ara hat ~1.700-2.300 TL ve ~9.5-11 saat
+        self.assertGreaterEqual(kamil.one_way_per_person_try, 1600.0)
+        self.assertLessEqual(kamil.one_way_per_person_try, 2300.0)
+        self.assertGreaterEqual(kamil.one_way_duration_hours, 9.0)
+
+        viyana = self.repo.get_city("Viyana")
+        ajet_vie = self.calc.select_option(
+            viyana, "İstanbul", preferred_mode=TransportMode.UCAK, preferred_provider="AJet", round_trip=True
+        )
+        # 2026 İstanbul-Viyana gidiş-dönüş ~4.000-8.500 TL
+        self.assertGreaterEqual(ajet_vie.per_person_cost_try, 4000.0)
+        self.assertLessEqual(ajet_vie.per_person_cost_try, 8500.0)
+
+        self.assertEqual(
+            LiveTravelDataClient.build_obilet_bus_url("Kayseri", "Bartın"),
+            "https://www.obilet.com/otobus-bileti/kayseri-bartin",
+        )
 
 
 class TestBudgetPlannerAndExporter(unittest.TestCase):
