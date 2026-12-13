@@ -330,9 +330,11 @@ class TripExporter:
                 fee = "Ücretsiz" if p.entry_fee_try == 0 else self._format_try(p.entry_fee_try)
                 maps_link = self._maps_url(p.name, p.lat, p.lon)
                 img_block = (
-                    f"<img class='place-img' src='{esc(p.image_url)}' alt='{esc(p.name)}' loading='lazy' />"
+                    f"<img class='place-img' src='{esc(p.image_url)}' alt='{esc(p.name)}' "
+                    f"loading='lazy' referrerpolicy='no-referrer' "
+                    f"onerror=\"this.style.display='none'\" />"
                     if p.image_url
-                    else "<div class='place-img placeholder'>📍</div>"
+                    else "<div class='place-img placeholder'>🗺️</div>"
                 )
                 place_cards.append(
                     f"""

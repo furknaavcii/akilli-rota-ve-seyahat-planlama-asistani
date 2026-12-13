@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import json
 import os
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import replace
 from datetime import date, timedelta
 from pathlib import Path
@@ -48,8 +49,21 @@ WIKIPEDIA_SUMMARY_URL = "https://tr.wikipedia.org/api/rest_v1/page/summary/{titl
 WIKIPEDIA_SEARCH_URL = (
     "https://tr.wikipedia.org/w/api.php"
     "?action=query&format=json&prop=pageimages&piprop=thumbnail&pithumbsize=640"
-    "&generator=search&gsrlimit=1&gsrsearch={query}"
+    "&generator=search&gsrlimit=3&gsrsearch={query}"
 )
+COMMONS_IMAGE_SEARCH_URL = (
+    "https://commons.wikimedia.org/w/api.php"
+    "?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=4"
+    "&prop=imageinfo&iiprop=url|mime&iiurlwidth=640&gsrsearch={query}"
+)
+CATEGORY_PHOTO_KEYWORDS: dict[str, str] = {
+    "tarih": "tarihi kale cami",
+    "kultur": "müze tarihi çarşı",
+    "doga": "doğa manzara park",
+    "deniz": "sahil plaj deniz",
+    "gastronomi": "yemek restoran kahve",
+    "alisveris": "çarşı sokak",
+}
 SERPAPI_SEARCH_URL = "https://serpapi.com/search.json"
 
 DEFAULT_ENV_PATH = Path(__file__).resolve().parent.parent / ".env"
@@ -172,55 +186,124 @@ class LiveTravelDataClient:
             parts.append("Kar yağışı bekleniyor; su geçirmez ve kaymaz tabanlı bot tercih edin.")
         return " ".join(parts)
 
-    def fetch_wikipedia_image(self, query: str, timeout: float = 3.5) -> str:
-        """Wikipedia REST/Search API üzerinden şehir veya mekanın gerçek fotoğraf URL'sini çeker."""
-        cleaned = query.split("(")[0].strip()
-        if not cleaned:
-            return ""
-
-        # 1. Doğrudan Türkçe Wikipedia sayfa özeti dene
-        title_encoded = quote(cleaned.replace(" ", "_"), safe="")
+    def _search_commons_image(self, query: str, timeout: float = 3.5) -> str:
+        """Wikimedia Commons üzerinden gerçek JPEG/PNG fotoğraf URL'si arar."""
         try:
-            data = self._http_get_json(WIKIPEDIA_SUMMARY_URL.format(title=title_encoded), timeout)
-            thumb = (data.get("thumbnail") or {}).get("source")
-            if isinstance(thumb, str) and thumb.startswith("http"):
-                return thumb
-        except (URLError, TimeoutError, ValueError, KeyError, TypeError, OSError):
-            pass
-
-        # 2. Başlık tam eşleşmediyse Türkçe Wikipedia arama + pageimages dene
-        try:
-            search_url = WIKIPEDIA_SEARCH_URL.format(query=quote_plus(cleaned))
-            data = self._http_get_json(search_url, timeout)
+            url = COMMONS_IMAGE_SEARCH_URL.format(query=quote_plus(query))
+            data = self._http_get_json(url, timeout)
             pages = (data.get("query") or {}).get("pages") or {}
             for page in pages.values():
-                thumb = (page.get("thumbnail") or {}).get("source")
+                infos = page.get("imageinfo") or []
+                if not infos:
+                    continue
+                info = infos[0]
+                mime = str(info.get("mime", "")).lower()
+                if mime not in {"image/jpeg", "image/png", "image/webp"}:
+                    continue
+                thumb = info.get("thumburl") or info.get("url")
                 if isinstance(thumb, str) and thumb.startswith("http"):
                     return thumb
         except (URLError, TimeoutError, ValueError, KeyError, TypeError, OSError):
             pass
+        return ""
+
+    def fetch_wikipedia_image(
+        self,
+        query: str,
+        timeout: float = 3.5,
+        city_context: str = "",
+        category: str = "",
+    ) -> str:
+        """4 aşamalı (Wikipedia özet → Wikipedia arama → Commons → Şehir+kategori) fotoğraf çözücü."""
+        cleaned = query.split("(")[0].split("&")[0].strip()
+        if not cleaned:
+            return ""
+
+        # "Galata Kulesi ve İstiklal Caddesi" gibi birleşik adlarda ilk bölümü de dene
+        candidates = [cleaned]
+        if " ve " in cleaned:
+            candidates.append(cleaned.split(" ve ")[0].strip())
+
+        # 1. Doğrudan Türkçe Wikipedia sayfa özeti
+        for cand in candidates:
+            title_encoded = quote(cand.replace(" ", "_"), safe="")
+            try:
+                data = self._http_get_json(WIKIPEDIA_SUMMARY_URL.format(title=title_encoded), timeout)
+                thumb = (data.get("thumbnail") or {}).get("source")
+                if isinstance(thumb, str) and thumb.startswith("http"):
+                    return thumb
+            except (URLError, TimeoutError, ValueError, KeyError, TypeError, OSError):
+                pass
+
+        # 2. Türkçe Wikipedia arama (şehir bağlamıyla birlikte)
+        search_queries = []
+        city_short = city_context.split("(")[0].strip()
+        if city_short and city_short.lower() not in cleaned.lower():
+            search_queries.append(f"{candidates[0]} {city_short}")
+        search_queries.append(candidates[-1])
+
+        for sq in search_queries:
+            try:
+                search_url = WIKIPEDIA_SEARCH_URL.format(query=quote_plus(sq))
+                data = self._http_get_json(search_url, timeout)
+                pages = (data.get("query") or {}).get("pages") or {}
+                for page in pages.values():
+                    thumb = (page.get("thumbnail") or {}).get("source")
+                    if isinstance(thumb, str) and thumb.startswith("http"):
+                        return thumb
+            except (URLError, TimeoutError, ValueError, KeyError, TypeError, OSError):
+                pass
+
+        # 3. Wikimedia Commons gerçek fotoğraf araması
+        commons_query = f"{candidates[-1]} {city_short}".strip() if city_short else candidates[-1]
+        img = self._search_commons_image(commons_query, timeout=timeout)
+        if img:
+            return img
+
+        # 4. Küçük/genel yerel mekanlar için şehir + kategori bazlı gerçek Commons fotoğrafı
+        if city_short and category:
+            cat_kw = CATEGORY_PHOTO_KEYWORDS.get(category, "turizm")
+            img = self._search_commons_image(f"{city_short} {cat_kw}", timeout=timeout)
+            if img:
+                return img
 
         return ""
 
     def enrich_city_media(
         self,
         city: City,
-        max_attraction_photos: int = 8,
-        timeout: float = 3.0,
+        max_attraction_photos: int = 20,
+        timeout: float = 3.5,
     ) -> City:
-        """Şehir ve gezilecek mekanlara canlı Wikipedia fotoğrafları ekleyip yeni City döndürür."""
-        city_img = city.image_url or self.fetch_wikipedia_image(city.name, timeout=timeout)
+        """Şehir ve tüm gezilecek mekanlara paralel olarak canlı fotoğraflar ekler."""
+        city_short = city.name.split("(")[0].strip()
 
-        enriched_attractions: list[Attraction] = []
-        for idx, attr in enumerate(city.attractions):
+        def _resolve_city() -> str:
+            return city.image_url or self.fetch_wikipedia_image(city_short, timeout=timeout)
+
+        def _resolve_attr(idx_attr: tuple[int, Attraction]) -> Attraction:
+            idx, attr = idx_attr
             if attr.image_url or idx >= max_attraction_photos:
-                enriched_attractions.append(attr)
-                continue
-            search_term = attr.name.split("&")[0].split("(")[0].strip()
-            img = self.fetch_wikipedia_image(search_term, timeout=timeout)
-            enriched_attractions.append(replace(attr, image_url=img) if img else attr)
+                return attr
+            img = self.fetch_wikipedia_image(
+                attr.name,
+                timeout=timeout,
+                city_context=city_short,
+                category=attr.category,
+            )
+            return replace(attr, image_url=img) if img else attr
 
-        return replace(city, image_url=city_img, attractions=tuple(enriched_attractions))
+        with ThreadPoolExecutor(max_workers=6) as pool:
+            city_future = pool.submit(_resolve_city)
+            attr_results = list(pool.map(_resolve_attr, enumerate(city.attractions)))
+            city_img = city_future.result()
+
+        # Herhangi bir mekan hâlâ boş kaldıysa (çevrimiçi şehir fotoğrafı varsa) şehir fotoğrafıyla tamamla
+        final_attrs = [
+            replace(a, image_url=city_img) if (not a.image_url and city_img) else a
+            for a in attr_results
+        ]
+        return replace(city, image_url=city_img, attractions=tuple(final_attrs))
 
     @staticmethod
     def build_google_flights_url(

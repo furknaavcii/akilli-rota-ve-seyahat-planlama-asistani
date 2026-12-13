@@ -104,6 +104,19 @@ _REGION_LOCAL_DISHES: dict[str, tuple[str, ...]] = {
 }
 
 _CITY_SPECIFIC_DISHES: dict[str, tuple[str, ...]] = {
+    "istanbul": ("Eminönü Balık Ekmek", "Sultanahmet Köftesi", "Ortaköy Kumpiri & Waffle", "Türk Kahvesi, Boza & Lokum"),
+    "ankara": ("Ankara Tavası", "Aspava & Yaprak Döner", "Beypazarı Kurusu & Güveç", "Çubuk Turşusu & Kokoreç"),
+    "bursa": ("Tarihi Bursa İskender Kebabı", "Pideli Köfte", "Cantık", "Kestane Şekeri & Kemalpaşa"),
+    "adana": ("Zırh Kıyması Adana Kebabı", "Şalgam & Ciğer", "Şırdan", "Bici Bici & Halka Tatlısı"),
+    "hatay": ("Közde Antakya Künefesi", "Tepsi & Kağıt Kebabı", "Humus, Babagannuş & Muhammara", "Oruk & Zahter Salatası"),
+    "konya": ("Taş Fırın Etli Ekmek", "Konya Fırın Kebabı", "Bamya Çorbası", "Saç Arası Tatlısı"),
+    "van": ("Meşhur Serpme Van Kahvaltısı", "Otlu Peynir & Murtuğa", "Kavut", "İnci Kefali Izgara"),
+    "erzurum": ("Oltu Cağ Kebabı", "Ayran Aşı Çorbası", "Lor Dolması", "Kadayıf Dolması"),
+    "kayseri": ("El Açması Kayseri Mantısı", "Pastırma & Sucuk", "Yağlama", "Nevzine Tatlısı"),
+    "rize": ("Tereyağlı Muhlama", "Rize Kavurması", "Karalahana Sarması", "Laz Böreği & Rize Çayı"),
+    "diyarbakir": ("Diyarbakır Ciğer Kebabı", "Kaburga Dolması", "Meftune", "Burma Kadayıf"),
+    "mugla": ("Çökertme Kebabı", "Kabak Çiçeği Dolması", "Taze Ege Balıkları", "Muğla Saraylısı"),
+    "canakkale": ("Bozcaada Deniz Ürünleri", "Sardalya Izgara", "Ezine Peyniri", "Peynir Helvası"),
     "antalya": ("Tahinli Antalya Piyazı", "Şiş Köfte", "Hibeş", "Yanıksı Dondurma & Kabak Tatlısı"),
     "kapadokya": ("Çömlekte Testi Kebabı", "Nevşehir Tavası", "Düğü Çorbası", "Ürgüp Köftür & Kabak Çekirdeği"),
     "izmir": ("Sıcak Boyoz & Yumurta", "Çeşme Kumrusu", "İzmir Bomba", "Zeytinyağlı Enginar & Deniz Ürünleri"),
