@@ -90,6 +90,15 @@ class City:
     hotels: tuple[Hotel, ...]
     attractions: tuple[Attraction, ...]
 
+    @property
+    def center_coords(self) -> tuple[float, float]:
+        """Şehirdeki mekanların ortalama enlem ve boylam koordinatını döndürür."""
+        if not self.attractions:
+            return (0.0, 0.0)
+        avg_lat = sum(a.lat for a in self.attractions) / len(self.attractions)
+        avg_lon = sum(a.lon for a in self.attractions) / len(self.attractions)
+        return (round(avg_lat, 4), round(avg_lon, 4))
+
 
 @dataclass
 class TripRequest:
@@ -162,6 +171,29 @@ class BudgetBreakdown:
     savings_tips: list[str] = field(default_factory=list)
 
 
+@dataclass(frozen=True)
+class WeatherSummary:
+    """Canlı hava durumu API'sinden çekilen anlık ve kısa vadeli özet bilgi."""
+
+    city_name: str
+    temperature_c: float
+    condition_tr: str
+    wind_kmh: float
+    min_temp_c: float
+    max_temp_c: float
+
+
+@dataclass(frozen=True)
+class AffordableCityOption:
+    """Kullanıcının bütçesine uygun bulunan bir şehir özeti."""
+
+    city: City
+    transport: TransportEstimate
+    hotel: Hotel
+    budget: BudgetBreakdown
+    remaining_budget_try: float
+
+
 @dataclass
 class TripPlan:
     """Tüm modüllerin birleştirilmesiyle ortaya çıkan nihai seyahat planı."""
@@ -172,3 +204,5 @@ class TripPlan:
     hotel: Hotel
     daily_plans: list[DailyPlan]
     budget: BudgetBreakdown
+    exchange_rates_try: dict[str, float] = field(default_factory=dict)
+    weather: Optional[WeatherSummary] = None
