@@ -107,8 +107,8 @@ class TripExporter:
                 [
                     "",
                     "### Tüm Ulaşım Alternatifleri Karşılaştırması",
-                    "| Tür | Firma | Süre | Toplam Tutar | Not |",
-                    "| :--- | :--- | :---: | ---: | :--- |",
+                    "| Tür | Firma | Süre | Tek Yön / Kişi | Toplam Tutar | Not |",
+                    "| :--- | :--- | :---: | ---: | ---: | :--- |",
                 ]
             )
             for opt in plan.all_transport_options:
@@ -116,6 +116,7 @@ class TripExporter:
                 lines.append(
                     f"| {MODE_LABELS.get(opt.mode.value, opt.mode.value)} | "
                     f"{opt.provider}{marker} | {opt.one_way_duration_hours:.1f} sa | "
+                    f"{self._format_try(opt.one_way_per_person_try)} | "
                     f"{self._format_try(opt.total_cost_try)} | {opt.details or '-'} |"
                 )
 
@@ -284,8 +285,9 @@ class TripExporter:
                 f"<td>{esc(MODE_LABELS.get(o.mode.value, o.mode.value))}</td>"
                 f"<td><strong>{esc(o.provider)}</strong>{' <span class=\"pill\">Seçildi</span>' if (o.provider == t.provider and o.mode == t.mode) else ''}</td>"
                 f"<td>{o.one_way_duration_hours:.1f} sa</td>"
-                f"<td>{esc(o.details or '-')}</td>"
+                f"<td style='text-align:right'>{self._format_try(o.one_way_per_person_try)}</td>"
                 f"<td style='text-align:right'><strong>{self._format_try(o.total_cost_try)}</strong></td>"
+                f"<td>{esc(o.details or '-')}</td>"
                 f"</tr>"
                 for o in plan.all_transport_options
             )
@@ -293,7 +295,7 @@ class TripExporter:
             <section class="card">
               <h2>Ulaşım & Firma Karşılaştırması ({esc(t.departure_city)} → {esc(plan.city.name)})</h2>
               <table>
-                <thead><tr><th>Tür</th><th>Firma</th><th>Süre</th><th>Detay</th><th style="text-align:right">Toplam</th></tr></thead>
+                <thead><tr><th>Tür</th><th>Firma</th><th>Süre</th><th style="text-align:right">Tek Yön / Kişi</th><th style="text-align:right">Toplam</th><th>Detay</th></tr></thead>
                 <tbody>{rows}</tbody>
               </table>
             </section>
@@ -398,6 +400,11 @@ class TripExporter:
         dual_total_str = self._format_dual_currency(b.total_try, plan)
         flights_url = f"https://www.google.com/travel/flights?q={quote_plus(f'Flights from {t.departure_city} to {plan.city.name}')}&curr=TRY&hl=tr"
         hotels_url = f"https://www.google.com/travel/hotels?q={quote_plus(f'{plan.city.name} otelleri')}&curr=TRY&hl=tr"
+        obilet_btn = (
+            f"<a class='btn secondary' style='background:#b91c1c' href='https://www.obilet.com/otobus-bileti' target='_blank' rel='noopener'>Obilet'te Otobüs Saatlerini Gör</a>"
+            if plan.city.is_domestic
+            else ""
+        )
 
         return f"""<!DOCTYPE html>
 <html lang="tr">
@@ -495,6 +502,7 @@ class TripExporter:
       <div class="actions">
         <a class="btn" href="{esc(flights_url)}" target="_blank" rel="noopener">Google Flights'ta Güncel Biletleri Gör</a>
         <a class="btn secondary" href="{esc(hotels_url)}" target="_blank" rel="noopener">Google Hotels'te Güncel Otelleri Gör</a>
+        {obilet_btn}
       </div>
     </section>
 

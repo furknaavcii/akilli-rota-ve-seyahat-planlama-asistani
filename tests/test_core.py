@@ -61,6 +61,14 @@ class TestDataLoader(unittest.TestCase):
             self.assertGreaterEqual(len(featured.hotels), 6)
             self.assertGreaterEqual(len(featured.local_dishes), 3)
 
+        # Kırşehir ve tüm 81 ilin kendine özgü yöresel yemekleri olmalı (başka ilin yemeği çıkmamalı)
+        kirsehir = self.repo.get_city("Kırşehir")
+        self.assertTrue(any("Çullama" in d for d in kirsehir.local_dishes))
+        self.assertFalse(any("Kayseri Mantısı" in d for d in kirsehir.local_dishes))
+        for prov in self.repo.list_provinces():
+            city = self.repo.get_city(prov.id)
+            self.assertGreaterEqual(len(city.local_dishes), 3)
+
     def test_turkish_character_normalization_lookup(self) -> None:
         self.assertEqual(normalize_text("İstanbul"), "istanbul")
         self.assertEqual(normalize_text("İZMİR"), "izmir")
@@ -162,6 +170,21 @@ class TestTransportCalculator(unittest.TestCase):
             kars, "Ankara", preferred_mode=TransportMode.OTOBUS, preferred_provider="Kamil Koç"
         )
         self.assertEqual(kamil.provider, "Kamil Koç")
+
+    def test_kayseri_kirsehir_realistic_2026_bus_tariff(self) -> None:
+        kirsehir = self.repo.get_city("Kırşehir")
+        kamil = self.calc.select_option(
+            kirsehir,
+            "Kayseri",
+            preferred_mode=TransportMode.OTOBUS,
+            preferred_provider="Kamil Koç",
+            travelers=2,
+            round_trip=True,
+        )
+        # 2026 Obilet referansı: Kayseri-Kırşehir tek yön ~600-650 TL
+        self.assertGreaterEqual(kamil.one_way_per_person_try, 550.0)
+        self.assertLessEqual(kamil.one_way_per_person_try, 680.0)
+        self.assertAlmostEqual(kamil.total_cost_try, kamil.one_way_per_person_try * 4, places=2)
 
 
 class TestBudgetPlannerAndExporter(unittest.TestCase):

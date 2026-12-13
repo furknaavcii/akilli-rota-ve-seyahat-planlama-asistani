@@ -163,6 +163,11 @@ class TransportEstimate:
     source: str = "model"
     details: str = ""
 
+    @property
+    def one_way_per_person_try(self) -> float:
+        """Tek yön kişi başı bilet/ulaşım maliyetini döndürür."""
+        return round(self.per_person_cost_try / (2 if self.round_trip else 1), 2)
+
 
 @dataclass
 class DailyPlan:
