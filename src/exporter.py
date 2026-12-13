@@ -22,6 +22,20 @@ class TripExporter:
     def _format_try(amount: float) -> str:
         return f"{amount:,.0f} TL".replace(",", ".")
 
+    @classmethod
+    def _format_dual_currency(cls, amount_try: float, plan: TripPlan) -> str:
+        """Yurt dışı gezilerde TL tutarının yanında hedef para birimi karşılığını gösterir."""
+        base = cls._format_try(amount_try)
+        target_code = plan.city.currency.upper()
+        if target_code == "TRY":
+            return base
+        rate = plan.exchange_rates_try.get(target_code)
+        if rate and rate > 0:
+            converted = amount_try / rate
+            formatted = f"{converted:,.0f}".replace(",", ".")
+            return f"{base} (~{formatted} {target_code})"
+        return base
+
     def to_markdown(self, plan: TripPlan) -> str:
         """Seyahat planını Markdown metni olarak üretir."""
         b = plan.budget
@@ -43,23 +57,38 @@ class TripExporter:
             f"- **Kişi Sayısı:** {plan.request.travelers}",
             f"- **Bütçe Seviyesi:** {plan.request.budget_tier.value.capitalize()}",
             f"- **Vize Durumu:** {visa_text}",
-            "",
-            "## Ulaşım Bilgisi",
-            f"- **Tür:** {mode_label} ({trip_type})",
-            f"- **Sağlayıcı:** {t.provider}",
-            f"- **Tek Yön Süre / Mesafe:** {t.one_way_duration_hours:.1f} saat / {t.distance_km} km",
-            f"- **Kişi Başı / Toplam:** {self._format_try(t.per_person_cost_try)} / "
-            f"**{self._format_try(t.total_cost_try)}**",
-            "",
-            "## Konaklama Önerisi",
-            f"- **Otel:** {h.name} ({h.tier.value.capitalize()} — {h.rating}/5.0)",
-            f"- **Bölge:** {h.district}",
-            f"- **Gecelik Oda Fiyatı:** {self._format_try(h.nightly_price_try)}",
-            f"- **Kahvaltı:** {'Dahil' if h.breakfast_included else 'Hariç'}",
-            f"- **Olanaklar:** {', '.join(h.amenities) if h.amenities else '-'}",
-            "",
-            "## Günlük Gezi Rotası",
         ]
+        if plan.weather is not None:
+            w = plan.weather
+            lines.extend(
+                [
+                    "",
+                    "## Güncel Hava Durumu (Canlı)",
+                    f"- **Anlık Durum:** {w.temperature_c:.1f}°C, {w.condition_tr} (Rüzgar: {w.wind_kmh:.1f} km/sa)",
+                    f"- **3 Günlük Sıcaklık Aralığı:** {w.min_temp_c:.1f}°C – {w.max_temp_c:.1f}°C",
+                ]
+            )
+
+        lines.extend(
+            [
+                "",
+                "## Ulaşım Bilgisi",
+                f"- **Tür:** {mode_label} ({trip_type})",
+                f"- **Sağlayıcı:** {t.provider}",
+                f"- **Tek Yön Süre / Mesafe:** {t.one_way_duration_hours:.1f} saat / {t.distance_km} km",
+                f"- **Kişi Başı / Toplam:** {self._format_try(t.per_person_cost_try)} / "
+                f"**{self._format_try(t.total_cost_try)}**",
+                "",
+                "## Konaklama Önerisi",
+                f"- **Otel:** {h.name} ({h.tier.value.capitalize()} — {h.rating}/5.0)",
+                f"- **Bölge:** {h.district}",
+                f"- **Gecelik Oda Fiyatı:** {self._format_try(h.nightly_price_try)}",
+                f"- **Kahvaltı:** {'Dahil' if h.breakfast_included else 'Hariç'}",
+                f"- **Olanaklar:** {', '.join(h.amenities) if h.amenities else '-'}",
+                "",
+                "## Günlük Gezi Rotası",
+            ]
+        )
 
         if plan.daily_plans:
             for day in plan.daily_plans:
@@ -94,10 +123,10 @@ class TripExporter:
                 f"| Müze & Aktiviteler | {self._format_try(b.activities_try)} |",
                 f"| Şehir İçi Ulaşım | {self._format_try(b.local_transport_try)} |",
                 f"| Beklenmedik Gider Payı (%10) | {self._format_try(b.contingency_try)} |",
-                f"| **GENEL TOPLAM** | **{self._format_try(b.total_try)}** |",
+                f"| **GENEL TOPLAM** | **{self._format_dual_currency(b.total_try, plan)}** |",
                 "",
-                f"- **Kişi Başı Toplam:** {self._format_try(b.per_person_try)}",
-                f"- **Günlük Ortalama:** {self._format_try(b.daily_average_try)}",
+                f"- **Kişi Başı Toplam:** {self._format_dual_currency(b.per_person_try, plan)}",
+                f"- **Günlük Ortalama:** {self._format_dual_currency(b.daily_average_try, plan)}",
             ]
         )
 
@@ -177,6 +206,20 @@ class TripExporter:
             items = "".join(f"<li>{esc(tip)}</li>" for tip in b.savings_tips)
             tips_html = f"<section class='card'><h2>Öneriler ve Notlar</h2><ul>{items}</ul></section>"
 
+        weather_card_html = ""
+        if plan.weather is not None:
+            w = plan.weather
+            weather_card_html = (
+                "<div class='card'>"
+                "<h2>Güncel Hava Durumu</h2>"
+                f"<p><strong>{w.temperature_c:.1f}°C</strong> — {esc(w.condition_tr)}</p>"
+                f"<div class='muted'>3 günlük aralık: {w.min_temp_c:.1f}°C / {w.max_temp_c:.1f}°C • "
+                f"Rüzgar: {w.wind_kmh:.1f} km/sa</div>"
+                "</div>"
+            )
+
+        dual_total_str = self._format_dual_currency(b.total_try, plan)
+
         return f"""<!DOCTYPE html>
 <html lang="tr">
 <head>
@@ -212,9 +255,10 @@ class TripExporter:
     <div class="grid">
       <div class="card">
         <h2>Toplam Bütçe</h2>
-        <div class="big-num">{self._format_try(b.total_try)}</div>
-        <div class="muted">Kişi başı: {self._format_try(b.per_person_try)} • Günlük ort.: {self._format_try(b.daily_average_try)}</div>
+        <div class="big-num">{esc(dual_total_str)}</div>
+        <div class="muted">Kişi başı: {esc(self._format_dual_currency(b.per_person_try, plan))} • Günlük ort.: {esc(self._format_dual_currency(b.daily_average_try, plan))}</div>
       </div>
+      {weather_card_html}
       <div class="card">
         <h2>Ulaşım</h2>
         <p><strong>{esc(mode_label)}</strong> — {esc(t.provider)}</p>
