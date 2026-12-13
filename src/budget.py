@@ -6,6 +6,7 @@ import math
 from typing import Optional
 
 from src.models import (
+    AffordableCityOption,
     BudgetBreakdown,
     BudgetTier,
     City,
@@ -226,3 +227,79 @@ class BudgetPlanner:
         if rate <= 0:
             raise ValueError(f"Geçersiz döviz kuru: {rate}")
         return round(amount_try / rate, 2)
+
+    def find_affordable_cities(
+        self,
+        cities: list[City],
+        departure_city: str,
+        max_budget_try: float,
+        days: int,
+        travelers: int = 1,
+        budget_tier: BudgetTier = BudgetTier.ORTA,
+        season: Season = Season.NORMAL,
+        round_trip: bool = True,
+        domestic_only: Optional[bool] = None,
+        visa_free_only: bool = False,
+    ) -> list[AffordableCityOption]:
+        """Belirtilen bütçeye sığan şehirleri en ekonomik olandan başlayarak sıralar."""
+        if max_budget_try <= 0:
+            raise ValueError("Maksimum bütçe sıfırdan büyük olmalıdır.")
+
+        affordable: list[AffordableCityOption] = []
+        for city in cities:
+            if domestic_only is True and not city.is_domestic:
+                continue
+            if domestic_only is False and city.is_domestic:
+                continue
+            if visa_free_only and city.visa_required:
+                continue
+            if not city.hotels:
+                continue
+
+            try:
+                transport = self.transport_calculator.select_option(
+                    city=city,
+                    departure_city=departure_city,
+                    preferred_mode=None,
+                    travelers=travelers,
+                    round_trip=round_trip,
+                    season=season,
+                )
+            except ValueError:
+                continue
+
+            tier_hotels = [h for h in city.hotels if h.tier == budget_tier]
+            hotel = (
+                max(tier_hotels, key=lambda h: h.rating)
+                if tier_hotels
+                else min(city.hotels, key=lambda h: h.nightly_price_try)
+            )
+
+            request = TripRequest(
+                departure_city=departure_city,
+                destination_id=city.id,
+                days=days,
+                travelers=travelers,
+                budget_tier=budget_tier,
+                season=season,
+                max_budget_try=max_budget_try,
+                round_trip=round_trip,
+            )
+            breakdown = self.calculate_breakdown(
+                request=request,
+                city=city,
+                transport=transport,
+                hotel=hotel,
+            )
+            if breakdown.is_within_budget:
+                affordable.append(
+                    AffordableCityOption(
+                        city=city,
+                        transport=transport,
+                        hotel=hotel,
+                        budget=breakdown,
+                        remaining_budget_try=breakdown.budget_difference_try,
+                    )
+                )
+
+        return sorted(affordable, key=lambda item: item.budget.total_try)

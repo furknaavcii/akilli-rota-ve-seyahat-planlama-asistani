@@ -5,10 +5,12 @@ from __future__ import annotations
 import tempfile
 import unittest
 from pathlib import Path
+from urllib.error import URLError
 
 from src.budget import BudgetPlanner
 from src.data_loader import TravelDataRepository, normalize_text
 from src.exporter import TripExporter
+from src.live_api import LiveTravelDataClient
 from src.models import (
     BudgetTier,
     DailyPlan,
@@ -16,6 +18,7 @@ from src.models import (
     TransportMode,
     TripPlan,
     TripRequest,
+    WeatherSummary,
 )
 from src.transport import TransportCalculator
 
@@ -26,10 +29,12 @@ class TestDataLoader(unittest.TestCase):
 
     def test_cities_loaded_and_filtered(self) -> None:
         all_cities = self.repo.list_cities()
-        self.assertGreaterEqual(len(all_cities), 8)
+        self.assertEqual(len(all_cities), 12)
 
         domestic = self.repo.list_cities(domestic_only=True)
         international = self.repo.list_cities(domestic_only=False)
+        self.assertEqual(len(domestic), 5)
+        self.assertEqual(len(international), 7)
         self.assertTrue(all(c.is_domestic for c in domestic))
         self.assertTrue(all(not c.is_domestic for c in international))
         self.assertEqual(len(domestic) + len(international), len(all_cities))
@@ -171,6 +176,124 @@ class TestBudgetPlannerAndExporter(unittest.TestCase):
             self.assertIn("GENEL TOPLAM", md_text)
             self.assertIn("<!DOCTYPE html>", html_text)
             self.assertIn("Göreme Açık Hava Müzesi", html_text)
+
+    def test_find_affordable_cities_filters_and_sorts(self) -> None:
+        all_cities = self.repo.list_cities()
+        options = self.planner.find_affordable_cities(
+            cities=all_cities,
+            departure_city="İstanbul",
+            max_budget_try=25000.0,
+            days=3,
+            travelers=2,
+            budget_tier=BudgetTier.EKONOMIK,
+        )
+        self.assertGreaterEqual(len(options), 3)
+        totals = [opt.budget.total_try for opt in options]
+        self.assertEqual(totals, sorted(totals))
+        self.assertTrue(all(opt.remaining_budget_try >= 0 for opt in options))
+
+        visa_free_abroad = self.planner.find_affordable_cities(
+            cities=all_cities,
+            departure_city="İstanbul",
+            max_budget_try=45000.0,
+            days=3,
+            travelers=1,
+            domestic_only=False,
+            visa_free_only=True,
+        )
+        self.assertEqual([opt.city.id for opt in visa_free_abroad], ["belgrad"])
+
+    def test_dual_currency_and_weather_in_exports(self) -> None:
+        city = self.repo.get_city("prag")
+        request = TripRequest(
+            departure_city="İstanbul",
+            destination_id="prag",
+            days=3,
+            travelers=1,
+            budget_tier=BudgetTier.ORTA,
+        )
+        transport = self.calc.select_option(city, request.departure_city, travelers=1)
+        hotel = next(h for h in city.hotels if h.tier == BudgetTier.ORTA)
+        budget = self.planner.calculate_breakdown(request, city, transport, hotel)
+        plan = TripPlan(
+            request=request,
+            city=city,
+            transport=transport,
+            hotel=hotel,
+            daily_plans=[],
+            budget=budget,
+            exchange_rates_try=self.repo.exchange_rates_try,
+            weather=WeatherSummary(
+                city_name="Prag",
+                temperature_c=16.5,
+                condition_tr="Az Bulutlu",
+                wind_kmh=11.2,
+                min_temp_c=9.0,
+                max_temp_c=19.0,
+            ),
+        )
+        md_text = self.exporter.to_markdown(plan)
+        html_text = self.exporter.to_html(plan)
+
+        self.assertIn("CZK)", md_text)
+        self.assertIn("Güncel Hava Durumu (Canlı)", md_text)
+        self.assertIn("16.5°C", html_text)
+        self.assertIn("CZK)", html_text)
+
+
+class TestLiveTravelDataClient(unittest.TestCase):
+    def setUp(self) -> None:
+        self.repo = TravelDataRepository()
+
+    def test_live_exchange_rates_success(self) -> None:
+        def fake_get(_url: str, _timeout: float) -> dict:
+            return {"result": "success", "rates": {"EUR": 0.025, "USD": 0.028}}
+
+        client = LiveTravelDataClient(http_get_json=fake_get)
+        rates, is_live = client.fetch_exchange_rates({"TRY": 1.0, "EUR": 38.5, "USD": 35.8})
+        self.assertTrue(is_live)
+        self.assertAlmostEqual(rates["EUR"], 40.0, places=2)
+        self.assertAlmostEqual(rates["USD"], 1.0 / 0.028, places=2)
+
+    def test_live_exchange_rates_offline_fallback(self) -> None:
+        def failing_get(_url: str, _timeout: float) -> dict:
+            raise URLError("offline")
+
+        client = LiveTravelDataClient(http_get_json=failing_get)
+        fallback = {"TRY": 1.0, "EUR": 38.5, "USD": 35.8}
+        rates, is_live = client.fetch_exchange_rates(fallback)
+        self.assertFalse(is_live)
+        self.assertEqual(rates, fallback)
+
+    def test_live_weather_success_and_fallback(self) -> None:
+        roma = self.repo.get_city("roma")
+
+        def fake_weather(_url: str, _timeout: float) -> dict:
+            return {
+                "current": {
+                    "temperature_2m": 21.4,
+                    "weather_code": 0,
+                    "wind_speed_10m": 8.5,
+                },
+                "daily": {
+                    "temperature_2m_min": [14.0, 13.5, 15.0],
+                    "temperature_2m_max": [23.0, 24.5, 22.0],
+                },
+            }
+
+        client = LiveTravelDataClient(http_get_json=fake_weather)
+        summary = client.fetch_city_weather(roma)
+        self.assertIsNotNone(summary)
+        assert summary is not None
+        self.assertEqual(summary.temperature_c, 21.4)
+        self.assertEqual(summary.condition_tr, "Açık ve Güneşli")
+        self.assertEqual(summary.min_temp_c, 13.5)
+        self.assertEqual(summary.max_temp_c, 24.5)
+
+        offline_client = LiveTravelDataClient(
+            http_get_json=lambda _u, _t: (_ for _ in ()).throw(URLError("no network"))
+        )
+        self.assertIsNone(offline_client.fetch_city_weather(roma))
 
 
 if __name__ == "__main__":

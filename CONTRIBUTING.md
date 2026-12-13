@@ -44,7 +44,8 @@ Aşağıdaki taslak dosyalar projeye hazır olarak eklenmiştir ve mevcut Aşama
 
 3. **`src/cli.py` ve `main.py`**
    - Kullanıcıdan seyahat tercihlerini (çıkış şehri, hedef şehir, gün, kişi sayısı, bütçe seviyesi, sezon, ilgi alanları, hedef bütçe) adım adım alır.
-   - `TransportCalculator`, `TravelRecommender`, `RoutePlanner`, `BudgetPlanner` ve `TripExporter` sınıflarını bir araya getirerek sonucu ekranda gösterir ve isteğe bağlı olarak `output/` klasörüne `.md` / `.html` raporu kaydeder.
+   - `TransportCalculator`, `TravelRecommender`, `RoutePlanner`, `BudgetPlanner`, `LiveTravelDataClient` (canlı kur ve hava durumu) ve `TripExporter` sınıflarını bir araya getirerek sonucu ekranda gösterir ve isteğe bağlı olarak `output/` klasörüne `.md` / `.html` raporu kaydeder.
+   - İsteğe bağlı olarak "Bütçeme Göre Şehir Öner" menü seçeneğinde `BudgetPlanner.find_affordable_cities(...)` metodunu kullanabilir.
 
 4. **`tests/test_route_and_recommender.py`**
    - Otel/mekan öneri ve günlük rota planlama fonksiyonları için birim testleri eklenir.
