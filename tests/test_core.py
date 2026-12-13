@@ -28,16 +28,30 @@ class TestDataLoader(unittest.TestCase):
         self.repo = TravelDataRepository()
 
     def test_cities_loaded_and_filtered(self) -> None:
-        all_cities = self.repo.list_cities()
-        self.assertEqual(len(all_cities), 12)
+        featured = self.repo.list_cities(featured_only=True)
+        self.assertEqual(len(featured), 12)
 
+        provinces = self.repo.list_provinces()
+        self.assertEqual(len(provinces), 81)
+        self.assertEqual(len(self.repo.departure_cities), 81)
+
+        all_cities = self.repo.list_cities()
         domestic = self.repo.list_cities(domestic_only=True)
         international = self.repo.list_cities(domestic_only=False)
-        self.assertEqual(len(domestic), 5)
+        self.assertGreaterEqual(len(domestic), 81)
         self.assertEqual(len(international), 7)
         self.assertTrue(all(c.is_domestic for c in domestic))
         self.assertTrue(all(not c.is_domestic for c in international))
         self.assertEqual(len(domestic) + len(international), len(all_cities))
+
+    def test_kars_plate_and_alias_lookups(self) -> None:
+        kars = self.repo.get_city("Kars")
+        self.assertEqual(kars.id, "kars")
+        self.assertTrue(any("Ani" in a.name for a in kars.attractions))
+        self.assertEqual(self.repo.get_city("36").id, "kars")
+        self.assertEqual(self.repo.get_city("Urfa").id, "sanliurfa")
+        self.assertEqual(self.repo.get_city("Safranbolu").id, "karabuk")
+        self.assertEqual(self.repo.resolve_departure_city("eskisehir"), "Eskişehir")
 
     def test_turkish_character_normalization_lookup(self) -> None:
         self.assertEqual(normalize_text("İstanbul"), "istanbul")
@@ -98,6 +112,31 @@ class TestTransportCalculator(unittest.TestCase):
         paris = self.repo.get_city("paris")
         with self.assertRaises(ValueError):
             self.calc.select_option(paris, "İstanbul", preferred_mode=TransportMode.TREN)
+
+    def test_dynamic_routes_for_kars_and_dogu_ekspresi(self) -> None:
+        kars = self.repo.get_city("Kars")
+        options = self.calc.compare_options(kars, "Ankara", travelers=2, sort_by="price")
+        modes = {opt.mode for opt in options}
+        self.assertEqual(
+            modes,
+            {TransportMode.UCAK, TransportMode.OTOBUS, TransportMode.TREN, TransportMode.ARAC},
+        )
+        train_opt = next(opt for opt in options if opt.mode == TransportMode.TREN)
+        self.assertIn("Doğu Ekspresi", train_opt.provider)
+
+    def test_dynamic_yht_and_abroad_from_any_province(self) -> None:
+        ankara = self.repo.get_city("Ankara")
+        yht = self.calc.select_option(ankara, "Eskişehir", preferred_mode=TransportMode.TREN)
+        self.assertIn("YHT", yht.provider)
+
+        roma = self.repo.get_city("Roma")
+        bursa_roma = self.calc.select_option(roma, "Bursa", preferred_mode=TransportMode.UCAK)
+        self.assertGreater(bursa_roma.total_cost_try, 0)
+
+    def test_same_departure_and_destination_raises(self) -> None:
+        kars = self.repo.get_city("Kars")
+        with self.assertRaises(ValueError):
+            self.calc.compare_options(kars, "Kars")
 
 
 class TestBudgetPlannerAndExporter(unittest.TestCase):
