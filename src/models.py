@@ -33,6 +33,21 @@ class Season(str, Enum):
 
 
 @dataclass(frozen=True)
+class ProvinceInfo:
+    """Türkiye'deki bir ilin coğrafi ve ulaşım altyapısı özeti."""
+
+    plate: int
+    id: str
+    name: str
+    region: str
+    lat: float
+    lon: float
+    has_airport: bool
+    has_train: bool
+    cost_index: float
+
+
+@dataclass(frozen=True)
 class TransportRoute:
     """Türkiye'deki bir çıkış şehrinden hedef şehre tek yön ulaşım seçeneği."""
 
