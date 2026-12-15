@@ -1,0 +1,1 @@
+# Bu proje yalnizca Python 3.10+ standart kutuphanelerini kullanir; harici paket gerektirmez.
