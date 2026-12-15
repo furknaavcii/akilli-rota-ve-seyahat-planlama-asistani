@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: akilli-rota-ve-seyahat-planlama-asistani
+    runtime: python
+    plan: free
+    buildCommand: ""
+    startCommand: python main.py --web --host 0.0.0.0 --no-browser
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.7
